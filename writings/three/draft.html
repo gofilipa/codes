@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2026-11-13 Fri 12:28 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="fcalado" />
+<meta name="generator" content="Org Mode" />
+<style>
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#orgbaa07bc">1. you remember that landscape of mine?</a></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgbaa07bc" class="outline-2">
+<h2 id="orgbaa07bc"><span class="section-number-2">1.</span> you remember that landscape of mine?</h2>
+<div class="outline-text-2" id="text-1">
+<p>
+My final example concerns a longer passage that was heavily revised in
+the manuscript. The treatment of this passage crystallizes the various
+patterns of revision seen so far—&#x2013;diminishing signs of intimacy,
+passion, and references to Basil’s fatalism.
+</p>
+
+<p>
+The passage in the manuscript bears quoting in full. Prior to any
+revisions, it reads:
+</p>
+<blockquote>
+<p>
+“You remember that landscape of mine… It is one of the best things I
+have ever done. And why is it so? Because, while I was painting it,
+Dorian Gray sat beside me, and as he leaned across to look at it, his
+cheek just brushed my cheek. The world becomes young to me when I hold
+his hand, as when I see him, the centuries yield up all their
+secrets!”
+</p>
+
+<p>
+“Basil, this is [illegible] you must not talk [illegible] [illegible]
+his power, [indecipherable] to make yourself the [illegible] slave! It
+is worse than wicked, it is silly. I hate Dorian Gray.”
+</p>
+
+<p>
+Hallward got up from the seat, and walked up and down the garden. A
+curious smile curled his lips. He seemed like a man in a dream. After
+some time he came back. “You don’t understand, Harry…” he said.
+“Dorian Gray is merely to me a motive in art. He is never more present
+in my work then when no image of him is there. He is simply a
+suggestion, as I have said, of a new manner. I see him in the curves
+of certain lines, in the loveliness and subtleties of certain colours.
+That is all.”
+</p>
+
+<p>
+“Then why won’t you exhibit his picture?” “Because I have put into it
+the romance of which I have never dared to speak to him. He knows
+nothing about it, but the world might guess it, where there is merely
+love, they would see something evil, where there is spectacular
+passion, they would suggest something vile.”
+</p>
+</blockquote>
+<p>
+The TEI is effective for indicating some of the layers of revision
+within this passage.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-xml">&lt;p&gt;[....] You remember that landscape of mine, for which Agnew offered
+    me such
+    &lt;gap reason="illegible"/&gt; a
+    &lt;gap reason="illegible"/&gt;
+    &lt;add place="above"&gt; huge &lt;/add&gt;
+    price, but which I would not part with? It is one of the best
+    things I have ever done. And why is it so? Because, while I was
+    painting it, Dorian Gray sat beside me.
+         &lt;del rend="strikethrough" theme="passion" strokes=1&gt; and as
+         he leaned across to look at it, his
+             &lt;mod type="subst"&gt;
+                 &lt;del theme="intimacy" strokes="1"&gt;cheek just brushed
+                 my cheek.&lt;/del&gt;
+                 &lt;add place="above"&gt; hair just touched my hand.&lt;/add&gt;
+             &lt;/mod&gt;
+         The world becomes young to me when I hold his hand, as when I
+         see him, the centuries yield up all their secrets!"
+         &lt;/del&gt;
+      &lt;/quote&gt;
+&lt;/p&gt;
+</pre>
+</div>
+
+<p>
+In the first paragraph, Wilde eliminates a span of text from “and as
+he leaned” to “secrets!”. Within this span, Wilde makes additional
+changes, adding text such as “hair just touched my hand,” which
+replaces “cheek just brushed my cheek.” Due to its physical nature,
+this particular phrase fits with the theme of “intimacy” in the TEI,
+while the longer section fits with that of “passion,” which denotes
+the nature of the other revisions within the same sentence, like “The
+world becomes young to me when I hold his hand.” The TEI's nested
+structure here enables a layered approach to markup, where one
+thematic may be neatly contained within another.
+</p>
+
+<p>
+The next paragraph of the passage, which is almost completely blotted
+out, consists of Lord Henry’s condemnatory and jealous protestations:
+“his power,” “to make yourself the … slave!” and “I hate Dorian Gray.”
+Here, Wilde obscures the fatalistic connotations of Basil’s passion,
+which exasperate Lord Henry. Accordingly, I labelled the @theme with
+label “fatality” and the @strokes with the value “inconclusive.”
+</p>
+
+<div class="org-src-container">
+<pre class="src src-xml">&lt;p&gt;
+    &lt;quote&gt; "Basil, this is
+        &lt;mod type="subst"&gt;
+            &lt;del rend="strikethrough" theme="fatality"
+            strokes="inconclusive"&gt;
+            &lt;gap reason="illegible"/&gt; you must not talk
+            &lt;gap reason="illegible"/&gt; his power, you
+            &lt;gap reason="illegible"/&gt; to make yourself the
+            &lt;gap reason="illegible"/&gt; slave! It is worse than wicked,
+            it is silly. I hate Dorian Gray." &lt;/del&gt;
+            &lt;add place="above"&gt;quite wonderful. I must see Dorian Gray.
+            &lt;/add&gt;
+        &lt;/mod&gt;
+    &lt;/quote&gt;
+&lt;/p&gt;
+</pre>
+</div>
+
+<p>
+Most of the third and fourth paragraphs remains unrevised, presumably
+for how it furthers Dorian’s aestheticization as a muse for Basil’s
+painting.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-xml">&lt;p&gt; Hallward got up from the seat, and walked up and down the garden.
+    &lt;del rend="strikethrough"&gt; A curious smile curled his lips. He
+    seemed like a man in a dream. &lt;/del&gt;
+    After some time he came back.
+    &lt;quote&gt; "You don't understand, Harry..." he said. "Dorian Gray is
+            merely to me a motive in art. He is never more present in
+            my work then when no image of him is there. He is simply
+            a suggestion, as I have said, of a new manner. I see him
+            in the curves of certain lines, in the loveliness and
+            subtleties of certain colours. That is all." &lt;/quote&gt;
+&lt;/p&gt;
+&lt;p&gt;
+    &lt;quote&gt; "Then why won't you exhibit his
+    &lt;mod type=subst&gt;
+        &lt;del rend="strikethrough"&gt;picture?&lt;/del&gt;
+        &lt;add place="above"&gt;portrait?&lt;/add?
+    &lt;/mod&gt;
+    &lt;/quote&gt;
+&lt;/p&gt;
+</pre>
+</div>
+
+<p>
+The pen strokes across the fifth paragraph, however, obscure much of
+its language, which revolves around the themes of passion and
+fatality.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-xml">&lt;p&gt;
+    &lt;quote&gt; "Because I have put into it
+    &lt;add place="above"&gt;all&lt;/add&gt; the
+    &lt;add place="above"&gt;extraordinary&lt;/add&gt;
+    romance of which,
+    &lt;add place="above"&gt;of course,&lt;/add&gt;
+    I have never dared to speak to him. He knows nothing about it,
+    &lt;add place="above"&gt;he will never know anything about it,&lt;/add&gt;
+    but the world
+        &lt;mod type="subst"&gt;
+            &lt;del rend="strikethrough"&gt;would&lt;/del&gt;
+            &lt;add place="above"&gt;might&lt;/add&gt;
+      &lt;/mod&gt; guess it,
+    &lt;add place="above"&gt;and&lt;/add&gt;
+    &lt;del rend="strikethrough" strokes="2" theme="passion"&gt; where
+    there is merely love, they would see something evil, where
+    there is spectacular passion they would suggest something
+    vile. &lt;/del&gt;
+    I will not bear my soul to their shallow
+    &lt;add place="above"&gt;prying&lt;/add&gt; eyes. My heart shall
+        &lt;mod type="subst"&gt;
+            &lt;del rend="strikethrough" strokes="1" theme="passion"&gt;
+            not be made their mockery &lt;/del&gt;
+            &lt;add place="above"&gt;never be put under their microscope.
+            &lt;/add&gt;
+        &lt;/mod&gt;
+    There is too much of myself in
+    &lt;gap reason="illegible"/&gt;
+    &lt;add place="above"&gt;the thing,&lt;/add&gt;
+    Harry, too much of myself! &lt;/quote&gt;
+&lt;/p&gt;
+</pre>
+</div>
+
+<p>
+On the theme of fatality, the small adjustment of “would” to “might”
+eliminates a sense of inevitability about Basil’s feelings for Dorian.
+On the theme of passion, the revelatory line: “where there is merely
+love, they would see something evil, where there is spectacular
+passion, they would suggest something vile” is completely struck out.
+This statement clarifies Dorian’s importance for Basil as the source
+of a powerful beauty that suffuses Basil’s art. Notably, the strokes
+over the phrase “suggest something vile” are doubled, which cannot be
+encoded in the TEI without separating the revision of the entire
+sentence into two instances. As withe previous revision to “look of
+pain” (9), marking each element here with precision would require
+separating into distinct entities what is in fact one act of revision
+that contains plural themes. It would involve resolving Wilde’s
+perhaps indeterminate motives into a single intention.
+</p>
+
+<p>
+On one level, the TEI encoding reinforces the claims by Lawler,
+Frankel, and Bristow that Wilde diminishes the homoerotic elements by
+transforming Dorian from an erotic into an aesthetic object. This goal
+is achieved in three ways: first, by easing the tension surrounding
+his dialogue with Lord Henry; second, by emphasizing Dorian as an
+ideal subject for art; and finally, by removing the destructive
+connotations of Basil’s attachment to Dorian. On a deeper level,
+however, the existing textual scholarship has yet to contend with the
+complex ways in which Wilde’s intentionality is distributed among the
+revisions. To resolve some of the difficulty with encoding this text,
+one might employ more precise qualitative markers such as “tension” in
+addition to “intimacy,” or “ardor” and “devotion,” in addition to
+“passion,” for example. At the same time, however, creating more tags
+(and using the TEI in this way) runs the risk of diluting the
+analytical utility of the tagset. With too many tags, the
+relationships between them may be more difficult to analyze. Part of
+working with the TEI involves thinking carefully about how much
+description is too much, and many TEI projects (like the one on
+Michael Fields, for example) do succeed in striking this balance.
+</p>
+
+<p>
+For this project, however, my TEI customization reveals that the
+themes of intimacy, beauty, passion, and fatality operate in
+inscrutable ways: They may be plural, co-existing within a single line
+of text; they may be inextricable, with one enabling the other, like
+intimacy and passion, which enable fatality; or they might enfold one
+within the other, encompassing a plurality of intentions. My
+customization of the TEI surfaces how these themes work together in
+ways that cannot be captured by its data structure and its need for
+strict disambiguation.
+</p>
+
+<p>
+Wilde again alters this passage for DG91. This time, he focuses on
+portraying Dorian as an aesthetic subject by reframing the terms of
+Basil’s devotion. In the following excerpt, all relevant additions are
+written in italics and deletions are indicated with a strikethrough:
+</p>
+<blockquote>
+<p>
+‘You remember that landscape of mine, for which Agnew offered me such
+a huge price, but which I would not part with? It is one of the best
+things I have ever done. And why is it so? Because, while I was
+painting, it, Dorian Gray sat beside me. <i>Some subtle influence passed
+from him to me, and for the first time in my life I saw in the plain
+woodland the wonder I had always looked for, always missed.</i>
+</p>
+
+<p>
+Basil, this is extraordinary! I must see Dorian Gray.’
+</p>
+
+<p>
+Hallward got up from his seat, and walked up and down the garden.
+After some time he came back. ‘You don’t understand, Harry,’ he said.
+‘Dorian Gray is merely to me a motive in art. <i>You might see nothing
+in him. I see everything in him.</i> He is never more present in my work
+than when no image of him is there. He is simply a suggestion, as I
+have said, of a new manner. I find him in the curves of certain lines,
+in the loveliness and the subtleties of certain colours. That is all.
+</p>
+
+<p>
+‘Then why won’t you exhibit his portrait?’ asked Lord Henry. ‘
+</p>
+
+<p>
+Because, <i>without intending it,</i> I have put into it <span class="underline">all the
+extraordinary romance</span> <i>some expression of all this curious artistic
+idolatry,</i> of which, of course, I have never cared to speak to him. He
+knows nothing about it. He shall never know anything about it. But the
+world might guess it; and I will not bear my soul to their shallow,
+prying eyes.’ (Gillespie, 13-14, 193)
+</p>
+</blockquote>
+<p>
+Before turning to the revisions for the DG91 version, I will first
+acknowledge a couple of significant changes from the manuscript that
+have a bearing on the more recent ones. First, in deleting evidence of
+physical intimacy, Wilde retains the line, “Dorian Gray sat beside
+me”, maintaining the influence of Dorian’s physical presence on
+Basil’s painting. Second, Wilde completely removes indications of Lord
+Henry’s jealousy and disapproval; he now responds to Basil’s admission
+with wonder and interest, “This is extraordinary! I must see Dorian
+Gray.” The decision moves the attention from Lord Henry, and redirects
+it to Basil and his explanation, to which Wilde adds significant
+lines. The addition in the first paragraph—“Some subtle influence
+passed from him to me, and for the first time in my life I saw in the
+plain woodland the wonder I had always looked for, always
+missed”—serves to concretize the nature Dorian’s influence with an
+example, by which Basil explains how Dorian’s mere presence can affect
+his art by permeating beauty. The addition in the third paragraph—“You
+might see nothing in him. I see everything in him”—elevates Dorian to
+the abstract. The possibility that Lord Henry might see nothing in
+Dorian implies that Dorian’s influence is beyond the visible, and has
+a spiritual significance. The additions in the final paragraph define
+the nature Basil’s of worship expressed by the painting. Rather than
+portray an “extraordinary romance,” the painting expresses a “curious
+artistic idolatry”, which Basil betrays “without intending it”. The
+revisions here reinforce Basil’s devotion as an aesthetic and
+accidental one, a creative impulse beyond his control. They reframe
+Dorian from a painter’s perspective, as an ideal object. Together, the
+revisions work to fully sever the erotic from the aesthetic, which
+were inseparable prior to revision in the manuscript.
+</p>
+
+<p>
+Together, the changes between the different textual witnesses suggest
+that Wilde had a deliberate purpose in revising the first chapter of
+the story. It appears that the revisions work to obscure or diminish
+the homosexual and homoerotic elements by turning Dorian into an
+aesthetic object. They achieve this goal in three ways: first, by
+removing the negative connotations of Basil’s attachment to Dorian,
+particularly the consuming intensity of his devotion; second, by
+easing the tension surrounding his dialogue with Lord Henry, sometimes
+lightening the heavier moments with a touch of comedy; and finally, by
+emphasizing Dorian as an ideal subject for art, expanding his appeal
+from the romantic and the physical toward a spiritual influence that
+inflects his surroundings. In these ways, the revisions turn something
+troubling and potentially fatal into a celebration of ideal beauty.
+</p>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: fcalado</p>
+<p class="date">Created: 2026-11-13 Fri 12:28</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

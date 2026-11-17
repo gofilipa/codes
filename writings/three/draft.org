@@ -1,0 +1,1850 @@
+* draft - three
+- tasks:
+  - [X] go through kaye paper
+  - [X] go through dissertation chapter. remaining sections:
+    - [X] Textual Scholarship and Queer Historiography
+    - [X] TEI
+    - [X] introduction
+  - [X] go through re-encoding paper
+  - [ ] read liat's research
+** outline
+** analog
+*** first reading
+- reading a book can be a form of disidentification
+- disidentification as reformatting
+- the two morals of the story
+- first reading's focus on the aesthetic
+
+Getting the book was fate. It was gifted me on my 15th birthday by my
+father, who couldn't have known the effect it would have on me, or he
+wouldn't have given it---for his own sake. The introduction to
+decadence which would accelerate my inevitable rebellion, which was
+only inevitable because all closeted queers must be rebel in some way
+in order to survive.
+
+The first time I read the book was at an all-girls summer camp (I
+know). The best time to read was during our daily "rest hour," which
+spanned the two hours immediately after lunch, the hottest time of the
+Texas summer. We crawled into our wooden bunks in the low-ceilinged
+cabins. Those of us who had fans ran them in our faces. I still
+remember exactly which my bunk was, the one on top against the farest
+wall, all the way at the back of the cabin. I still remember the way
+my body was lying on my stomach, propped up on my elbows, when I read
+those fateful pages. I still remember how it felt to read them in a
+cabin full of hot, sleeping women turning slowly in their beds.
+
+My marginal annotations over the first two chapters contain the
+following lines:
+#+begin_quote
+"I have shown the secret of my own soul." (7)
+
+Henry + daisy = henry is a little girl, naive and innocent. (9)
+
+Faggot. (9)
+
+Awesome speech. (11)
+
+Truth is objective. (11)
+
+Portrait of Dorian is against what he thinks art should be. (13)
+
+"To influence... his sins, are borrowed. (20)
+
+Lord Henry influence Gray. (22)
+
+FAV QUOTE. (25)
+
+The world belongs to you for a season. (25)
+
+The end. (25)
+
+Would give his soul to stay young. (28)
+#+end_quote
+
+Reading the annotations, some twenty years later, is embarassing. On
+page 25, next to the passage where Lord Henry claims, "We degenerate
+into hideous puppets, haunted by the passions of which we were too
+much afraid, and the exquisite temptations that we had not the courage
+to yield to," I wrote, in all capital letters, /FAV QUOTE/. Other
+annotations are more than embarrasing, are downright reprehensible. On
+page 9, when Basil relates the first time he met Dorian Gray, a tense
+moment where he and Dorian "were quite close, almost touching," I
+scrawled, in big blue letters next to the passage, /Faggot/.
+
+This term was one that I used to describe same-sex relations between
+men, something that was unusal for my traditionally Texan milieu.
+While it is technically a derogatory term, it was less so than the
+other term that was used to describe these relations, /gay/. /Gay/ was
+the more potent term, and depending on how it was used, much more
+offensive. /Lesbian/, for the record, was by far the worst term, and
+it was hardly used.
+
+Faggot was more descriptive than derogatory. It described a certain
+kind of relationship and sometimes a certain kind of person. /Oh, he's
+a fag/. Or, /Oh, they're just fags/. Like many slurs, however, it was
+flexible, and could swell to include various kinds of ugliness that
+people like to throw at other people. Not often, though once or twice,
+I had perhaps used it in this way as well.
+
+The novel's initial focus on same-sex relations, however, soon passes
+over. The novel tarries with these innuendos for a little while, with
+foreboding language around the painter's "secret of my own soul" and
+his obsessions with Dorian Gray, whose "personality" (this particular
+word a euphemism, explained below) "was so fascinating that... it
+would absorb my whole nature, (7, 8). It then moves the target, or
+rather abstracts it into lofty thematics around aesthetics and
+authenticity.
+
+"Being natural," Lord Henry explains, "is simply a pose" (7). This
+quote, which I boxed in the text, a critique of social mores which in
+this context reads in relation to sexuality, to potentially
+/unnatural/ sexualities. 
+
+First, on authenticity: The urgency around Basil's "secret," in the
+beginning, a secret that he guards with fear externalizes inot a
+problem of fulfillment. Initially, Basil says, "The reason I will not
+exhibit this picture is that I am afraid that I have shown in it the
+secret of my own soul" (7, boxed). His fear over personal exposure
+(coming out) then takes on a new target, to the social world which
+would not understand: "I will not bear my soul to their shallow,
+prying eyes" (13).
+
+In Lord Henry's famous speeches, the lesson on authenticity then takes
+on another valence: that of indulgence. This lesson climaxes in Lord
+Henry's a speech spanning several paragraphs, from which I underlined
+the following lines:
+#+begin_quote
+if one man were to live out his life fully and completely, were to
+give form to every feeling, expression to every thought, reality to
+every dream... the world would gain such a fresh impulse of joy that
+we would forget all the maladies of mediaevalism, and return to the
+Hellenic ideal. (20)
+#+end_quote
+And on the next page,
+#+begin_quote
+The body sins once, and has done with its sin, for action is a mode of
+purification. Nothing remains then but the recollection of a pleasure,
+or the luxury of a regret. The only way to get rid of a temptation is
+to yield to it. Resist it, and your soul grows sick with longing for
+the things it has forbidden to itself, with desire for what its
+monstrous laws have made monstrous and unlawful. (21)
+#+end_quote
+These quotes, both of them, turn the necessity of secrecy, of hiding,
+into regulatory problems within social contexts, /the maladies of
+mediaevalism/ and /laws/ which are /monstrous and unlawful/. They
+transmute the private pain of the closet into an external context,
+into desires that can be expunged through their open indulgence. In
+other words, the danger of hiding is transmuted into a problem of not
+living fully.
+
+Second, aesthetics. The fascination with Dorian's beauty, "real
+beauty" in the story's first few pages (incidentally, the very first
+words that are underlined in my copy of the text) turns to a
+valorization of the material world, where "Beauty is a form of Genius"
+(24). Both Basil and Lord Henry's words tend to this point, with
+Basil's overtures about the "harmony of soul and body," rended by a
+"realism that is vulgar, an ideality that is void"; and Lord Henry's
+proclamation that "The true mystery of the world is the visible, not
+the invisible" (underlined, 12; 24).
+
+These lessons in authenticity and desire lead to a final message: the
+paean to youth. This is the final step of the transmutation, signaling
+the total obfuscation of sexuality and sealing Dorian's fate. From
+that speech, I underlined the following lines:
+#+begin_quote
+"Live! Live the wonderful life that is in you!... Be always searching
+for new sensations... The world belongs to you for a season... But we
+never get back our youth... We degenerate into hideous puppets,
+haunted by the memory of the passions of which we were too much
+afraid, and the exquisite temptations that we had no the courage to
+yield to." (25)
+#+end_quote
+In the margins, I copied part of the text, "The world belongs to you
+for a season," and clustered a few annotations on the final sentence,
+next to which I wrote, "FAV QUOTE," and under which I drew a long,
+blue line and wrote "The end." Those words finalized something. There
+was a resolution about the problems suggested before. 
+
+Which is to say, this passage is a powerful call set out in writing. A
+call that reaches those who are listening for it. It reached and
+converted at least one impressionable reader, one hundred and fifteen
+years after it was written, laying in a hot bunk in the middle of
+Texas summer. It gave her a blueprint, not for living (which was
+impossible in a world where there appeared to be no others like her)
+but for /living fully/. There is a difference. My annotations never
+return to the description of the /faggots/.
+
+I was seduced at first with the suggestions of fatality in Basil's
+words, with the deep sense of fear surrounding his feelings of Dorian.
+These feelings were never assauaged. But there was another
+possibility, a kind of absolution, which was the immersion into the
+physical and sensual world. It seemed that was what Lord Henry was
+saying. That the problem of fear could be directed into a project of
+feeling, a determination for feeling.
+
+On the first page of the story, I created my own table of contents, a
+set of themes.
+
+#+begin_quote
+- spirit/matter
+- real tragedy
+- insincerity & society
+- ugliness
+- automatons
+- beauty vs intellect
+- youth & growing up
+- poets
+#+end_quote
+
+*** composition history (from Kaye paper)
+**** the MS
+The revision history of Oscar Wilde’s /The Picture of Dorian Gray/
+here considers three textual witness: Wilde’s manuscript held at the
+Pierpont Morgan Library (/MS/), the 1890 version of the story in
+Lippincott’s Monthly Magazine (/DG90/), and the 1891 version,
+published by Ward, Lock & Company (/DG91/).[fn:1]
+
+Wilde codes or otherwise obscures references to homosexuality and
+homoeroticism in several interrelated ways. First, he obscures the
+deep intimacy that originally permeates the dynamic between Basil and
+Lord Henry. Second, he alters the nature of Basil’s devotion to
+Dorian, removing signs of its fatality, and replacing these with
+artistic preoccupations. Finally, Dorian as a character is reframed
+into an aesthetic, rather than an erotic, object.
+
+Prominent Wildean textual scholars and editors, Donald L. Lawler and
+Nicolas Ruddick in the analysis of the revisions.
+
+The composition history of /Dorian Gray/ begins with a dinner on
+August 30th, 1889. John Marshall Stoddart, an American publisher from
+J.B. Lippincott Company in Philadelphia, solicited Arthur Conan Doyle
+and Oscar Wilde to write for J.B. Lippincott’s serial publication,
+/Lippincott’s Monthly Magazine/. The outcome of the dinner, reported
+by Doyle in his memoirs, is that “both Wilde and I promised to write
+books for ‘Lippincott’s Magazine’” (Rpt. Lawler 7).
+
+Wilde's first story, a fairy tale entitled "The Fisherman and His
+Soul," was rejected by Stoddart in December 1889. He promises Stoddart
+another, "new story which is better," on which he is “quite ready to
+set to work” (Rpt. Lawler 8). Presumably, Wilde drafts this new story
+until April or May of 1890, when it is typed and revised before being
+mailed to Stoddart’s offices in Philadelphia.
+
+The surviving manuscript and typescript indicate that Wilde revised
+his work through every step of composing and transcribing. Joseph
+Bristow, editor of the /Variorum Edition of Dorian Gray/, remarks that
+“it remains obvious from the manuscript and the typescript that the
+author… worked with immense care and forethought in preparing his work
+for Stoddart” (xxxv).
+
+After excising some 500 words from the manuscript, Stoddart finally
+publishes the story on June 20, 1890.[fn:2] This initial version of “The
+Picture of Dorian Gray” runs just over 50,000 words, spanning
+ninety-eight pages and thirteen chapters, and was released
+simultaneously in Philadelphia and London on June 20, 1890.
+
+**** DG90
+In England, the Lippincott’s story created a national sensation and
+was widely reviewed by the popular press. Many of the prominent
+newspapers of the time, like the /Daily Chronicle/, the /St James
+Gazette/ and the /Scot's Observer/, criticized the story for the
+ambiguous stance that it takes toward a clearly immoral protagonist.
+Wilde spent the next several days defending his work in letters to the
+editors.[fn:3]
+
+The exchange between Wilde and the editors of these publications
+illuminates the central ambivalence about the story’s moral, which
+confounded many critics. According to the editors, the narrative
+apparently celebrates a hedonistic lifestyle championed through the
+mouthpiece of the character Lord Henry Wooten. The editors at the
+/Chronicle/, for example, complain that “the ‘moral,’" of the story,
+"is that man’s chief end is to develop his nature to the fullest by
+‘always searching for new sensations’” (Daily Chronicle “Review” 30
+June 1890).
+
+Wilde, for his part, maintained that the story supports /another/
+moral, one about the danger of this kind of hedonistic lifestyle. In a
+letter to the /Gazette/, Wilde divulges this moral—--that “all excess,
+as well as all renunciation, brings its own punishment” (“To the
+Editor of the St James Gazette,” June 26 1890).
+
+To the /Chronicle/, Wilde writes that “the real trouble I experienced
+in writing the story was that of keeping the extremely obvious moral
+subordinate to the artistic and dramatic effect” (“To the Editor of
+the Daily Chronicle” 30 June 1890).
+
+He ends the letter to the /Gazette/ with the following provocation:
+“Yes; there is a terrible moral in Dorian Gray—--a moral which the
+prurient will not be able to find in it, but which will be revealed to
+all whose minds are healthy. Is this an artistic error? I fear it is.
+It is the only error in the book” (“To the Editor of the St James
+Gazette,” June 26 1890).
+
+This exchange reveals two fundamental misunderstandings between Wilde
+and his critics: first, the prominence of the moral in the story, and
+second, the content of moral itself—--whether it supports or condemns
+the “searching for new sensations."
+
+**** the preface
+A few months later, in the early spring of 1891, Wilde publishes a
+separate “Preface” to /The Picture of Dorian Gray/ in /The Fortnightly
+Review/. This “Preface”, which will be included in the 1891 book
+version of the story, consists of a series of witty epigrams and
+aphorisms about the relationship between art and morality, making
+claims such as, “Those who find ugly meanings in beautiful things are
+corrupt without being charming. This is a fault”; and “To reveal art
+and conceal the artist is art’s aim” (Gillespie 3-4). According to one
+scholar, Barbara Lecklie, the "Preface" responds to the suppressive
+climate that surrounded the Lippincott’s publication by "advanc[ing]
+an art-for-art’s sake position that sever[s] the connection between
+art and society and [...] denying the moral force of literature”
+(Lecklie 171). Wilde's aim with the "Preface," Lecklie asserts, “is to
+refocus on art and disparage the focus on the reader by saying that
+the reader is the one who makes a work immoral” (173). Another
+scholar, Donald Lawler, similarly argues that the "Preface" "hold[s]
+up aesthetic beauty and artistic effect as the only legitimate
+criteria of critical evaluation” (16). Though Wilde may have seen the
+"Preface" as an opportunity to indict those readers who would impose a
+moral judgement on Dorian, as indeed many of his critics had done, it
+buries its messages in paradox and contradictions. The effect would be
+to confuse and distract some readers from realizing that they were the
+objects of Wilde’s critique.
+
+**** DG91
+Wilde worked extensively revising the story for publication by Ward,
+Lock & Company in April 1891. This new edition expanded the story to
+78,000 words, spanning 337 pages, including the “Preface” and six
+additional chapters.
+
+These revisions centered on the main character himself, amplifying his
+dramatization to reinforce the story's moral. Bristow explains that
+Wilde built out a revenge subplot that features scenes and characters
+from London's underworld. The additional six chapters “broaden the
+social canvas of [his] story by accentuating the double life that
+Dorian Gray leads in the contrasting worlds of upper-class Society, on
+the one hand, and drug-addicted dissipation, on the other hand”
+(Bristow liv).
+
+In addition to heightening the immoral aspects of Londdon's druggy
+underworld, Wilde continued to suppress intimations of homosexuality.
+He deleted and altering passages that express moments of intimacy and
+romantic passion between the characters. Nicholas Frankel explains
+that these include explicit homosexual references, promiscuous or
+illicit heterosexuality, and “anything that smacked generally of
+decadence” (47-48).
+
+Finally, Wilde revised the ending of the novel in order to resolve the
+ambiguity about Dorian’s apparent repentance: for the 1891 edition,
+Wilde “heighten[ed] Dorian’s monstrosity toward the novel’s
+conclusion, making clearer the suggestion that Dorian’s destruction of
+the portrait was only an attempt to destroy ‘the evidence’ against
+him” (Frankel 30). In this way, Frankel argues, Wilde aimed to bring
+“the novel to a moral conclusion that he thought would silence his
+critics” (30).
+
+*** scholarship on the moral and homosexuality
+**** the issue of the moral vs homosexuality
+The textual scholarship on Dorian Gray generally agrees that Wilde’s
+aimed to silence a moral that was too apparent, and there appears to
+be a similar motive in his handling of the homosexual elements.
+
+Lawler argues that “The controlling purpose of the author in revising
+his novel was to suppress the original moral so that it would become
+subordinate to an aesthetic end” (22). According to Lawler, Wilde
+revised the novel so the originally moralizing elements would serve an
+aesthetic end. The revisions therefore work to make “the moral a
+dramatic element in the work of art and not the object of the work of
+art itself” (Lawler 20). For example, by solidifying Dorian’s
+character as thoroughly corrupt in the ending, the story could then
+draw the reader’s attention to its dramatic, rather than didactic,
+effects.
+
+**** aestheticizing dorian to emphasize the moral (lawler)
+Donald Lawler’s extensive work on the story’s transmission history
+argues that Wilde attempted to obscure the moral in each round of
+revisions, from the manuscript to the book version. In his book, An
+Inquiry into Oscar Wilde's Revisions of the Picture of Dorian Gray,
+Lawler explains that “the dominant motive underlying all of the
+important changes made by Wilde was an artistic desire to suppress an
+underlying moral which Wilde considered to be too obvious and, for
+that reason, distracting” (2). The solution, according to Lawler, was
+for Wilde to transform the moral into a dramatic element in the story.
+For example, by emphasizing Dorian’s corruption, Wilde could “make
+that moral function as a dramatic principle of character and action”
+(Lawler 23). Lawler demonstrates how Wilde altered the ending of the
+story in order to settle the ambiguity about Dorian’s sense of
+remorse. The new ending emphasizes Dorian’s monstrosity by removing
+signs of a sincere repentance behind his decision to destroy the
+portrait. In this way, the moral action could serve a dramatic role.
+According to Lawler, this revision makes the moral “subordinate to an
+aesthetic end” (22).
+
+Lawler goes further, arguing that subordination of the moral to
+aesthetic concerns extends to Wilde’s treatment of the homosexual
+content in the story. He argues that Wilde cut and revised this type
+of content for two reasons: first, to emphasize Dorian’s
+responsibility over his own degeneration, and second, to improve the
+quality of the writing. According to Lawler, “By Wilde’s shifting his
+emphasis in the Lippincott’s and in the Ward, Lock & Company Dorian
+Gray from homsexual passion to aesthetic interest, Basil’s culpability
+is Dorian’s fall from grace is muffled and reduced finally to that of
+the author of the detested painting” (26). The result of the revision
+is that Dorian becomes responsible for his own corruption, assuming
+the dramatic role as the fallen one.
+
+Lawler’s second explanation behind Wilde’s revisions is more
+superficial. Here, he argues that “in most cases the offensive
+passages shown above in the notes were cut because of their mawkish
+and sentimental writing as much for their affront to contemporary
+moral standards” (65). So, from this view, the homosexual content was
+removed either to reduce Basil’s complicity in Dorian’s corruption or
+for the sake of style.
+
+**** removing homosexuality in order to emphasize the moral
+Both Lawler and Ruddick argue that Wilde had to diminish the
+homosexual elements in order to further develop and highlight the
+moral of the story. Though Lawler asserts that the homosexual content
+was removed to emphasize Dorian’s corruption and for stylistic
+reasons, it seems that the revisions also work to remove the negative
+connotations of Basil’s attachment: much of the original content in
+the first chapter serves to emphasize Basil’s passion as a tortuous
+struggle, and the revisions mitigate this passion and resultingly
+present Dorian as an aesthetic object. In this way, the revisions
+appear to lay the groundwork for severing Dorian’s corruption from the
+homosexual or homoerotic and associating it more firmly with vanity.
+This result also accords with Ruddick’s contention, that the revisions
+emphasize a moral that warns against the dangers of vanity at the
+expense of a moral about the liberalization of homosexuality. It seems
+that, by tempering Basil’s passion and aestheticizing Dorian, Wilde is
+able to remove the negative consequences of passion and replace them
+with the ones of worshipping beauty. However, while the earliest
+version of the story appears to associate homosexuality and vanity
+with corruption, it also warns against interpreting passion as a
+negative quality. Indeed, Basil makes precisely this argument when he
+explains to Lord Henry his reason for not exhibiting the portrait:
+“where there is merely love, they would see something evil, where
+there is spectacular passion, they would suggest something vile” (MS
+21). This line, struck from the manuscript, leaves one with the
+suspicion that Wilde may have silenced the homosexual themes for the
+same reason that Basil could not exhibit his portrait.
+
+**** two morals (ruddick)
+Nicolas Ruddick offers another perspective on Wilde’s treatment of the
+homosexual content as it relates to the moral. Examining the
+differences between the DG90 and DG91, Ruddick argues that DG90 is the
+“aesthetically superior” text, because it does a better job than DG91
+maintaining a coherence between the story’s two morals. According to
+Ruddick, while DG90 creates a disjunction between the two morals—what
+he calls the “overt” and “covert” parables, of the story—the revisions
+in DG91 fail to resolve this flaw. The two parables concern the
+dangers of vanity and the liberalization of homosexuality: while the
+overt parable “dramatize[s] the disastrous consequences of the
+preference of the beautiful at the expense of the good”, the covert
+parable, by contrast, “explores the destructive effects of the
+clandestine or closeted life” (126, 128). Ruddick contends that Wilde,
+in DG91, “chose the route of suppression,” reducing the homoerotic
+elements and including a preface defending art from the moral
+judgements of the bourgeois critic (133). Ruddick makes a fair point
+that, when read together, the two parables appear to associate vanity
+and homosexuality with corruption: “the appalling changes to Dorian’s
+painted image in DG90 strongly suggest that the unspeakable practices
+indulged in by the protagonist are unspeakable in themselves” (129).
+So, according to Ruddick, Wilde’s later story emphasizes a moral that
+warns against the dangers of vanity at the expense of one about the
+liberalization of homosexuality.
+
+*** overview of revisions MS, DG90 & DG91 revisions (from Kaye paper)
+**** introduction to revisions
+Wilde’s text opens with an evocative dialogue that sets the tone,
+reveals character dynamics, and lays out some of the conflict for the
+ensuing story.
+
+between Basil Hallward and Lord Henry Wotton. In these first few
+pages, Basil appears to be a sympathetic, sensitive, albeit slightly
+exasperated artist, who confides in his close friend Lord Henry the
+powerful influence that Dorian Gray has had upon his life and work.
+Lord Henry, by contrast, appears as an affable and witty gentleman
+aesthete who counters Basil’s sincerity with offbeat observations and
+paradoxical aphorisms.
+
+From the revisions that Wilde made to this section, a few general
+patterns emerge.
+
+First, the revisions work to stifle the emotional tension and physical
+affection in the dialogue between Basil and Lord Henry, replacing it
+with a lighter or more neutral tone.[fn:4]
+
+**** cuts hand holding, to shoulder touching
+In the manuscript, Wilde’s pen slashes through evidence of physical
+contact, such as on page nine, when Basil “tak[es] hold of [Lord
+Henry’s] hand.” In /DG91/, he deletes more evidence of touching, this
+time by Lord Henry, “Laying a hand on [Basil’s] shoulder” and again
+from Basil, “shaking his hand off” (Gillespie 187-188). These changes
+are only the beginning a series of more discrete revisions that work
+to obscure the intimacy and understanding between Basil and Lord
+Henry.
+
+**** diminishes intensity and intimacy between basil and LH
+Wilde also alters the mood in their conversation, replacing tense
+pauses with laughter or exchanging dramatic statements and
+descriptions with more playful ones. Two particularly striking moments
+will serve as examples, both of which depict Basil’s struggle to
+convey why he cannot exhibit Dorian’s portrait.
+
+Wilde diminishes this intimacy in their conversation with the effect
+of mitigating the sense of foreboding that surrounds Basil’s
+attraction to Dorian. Wilde replaces tense pauses with laughter or
+exchanges dramatic statements and descriptions with more playful ones.
+One such example occurs when Basil struggles to convey his reasoning
+for refusing to exhibit Dorian’s portrait:
+#+begin_quote
+“The reason why I will not exhibit this picture, is that I am afraid
+that I have shown in it the secret of my own soul.”
+
+Lord Henry hesitated for a moment. “And what is that?” he asked, in a
+low voice.
+
+“I will tell you,” said Hallward, and a look of pain came over his
+face.
+
+“Don’t if you would rather not, murmured his companion, looking at
+him. (9)
+#+end_quote
+
+The revised version in the manuscript, incorporating the deletions and
+interlinear additions, reads:
+
+#+begin_quote
+“The reason why I will not exhibit this picture, is that I am afraid
+that I have shown in it the secret of my own soul.”
+
+Lord Henry laughed. “And what is that?” he asked.
+
+“I will tell you,” said Hallward, and an expression of perplexity came
+over his face.
+
+“I am all expectation Basil,” murmured his companion, looking at him.
+(9)
+#+end_quote
+rather than “hesitate,” Lord Henry “laugh[s],” and he no longer speaks
+“in a low voice.” The effect is to overwrite a previously intimate
+moment with levity. Basil also exchanges his facial expression from
+one of agony to confusion when “a look of pain” transforms into “an
+expression of perplexity.” Lord Henry, rather than sympathizing with
+Basil or excusing him from explanation, instead encourages him to
+speak: “I am all expectation, Basil.”
+
+Together, these changes work to obscure Basil’s internal suffering
+with the effect of lightening the mood of the scene.
+
+Here, several changes mitigate the intensity of the scene. First,
+rather than hesitate, Lord Henry laughs, and he no longer speaks “in a
+low voice”: the effect is to overwrite a previously intimate moment
+with joviality. Basil also exchanges his emotional misery for mental
+confusion when “a look of pain” becomes “an expression of perplexity”.
+And lastly, Lord Henry, rather than sympathizing with his friend’s
+difficulty and releasing him from the obligation to explain himself,
+instead encourages him to speak, “I am all expectation, Basil”.
+Together, these changes work to lighten the mood of the scene and
+obscure Basil’s internal suffering.
+
+The revisions in these lines continue past the manuscript, into
+/DG91/, the book version.
+#+begin_quote
+“The reason why I will not exhibit this picture, is that I am afraid
+that I have shown in it the secret of my own soul.”
+
+Lord Henry laughed. “And what is that?” he asked.
+
+“‘I will tell you,’ said Hallward; but an expression of perplexity
+came over his face.
+
+‘I am all expectation, Basil,’ continued his companion, glancing at
+him” (Gillespie, 188).
+#+end_quote
+In this book version, “and” is exchanged for “but”, “murmured” for
+“continued”, and “looking” for “glancing”. The apparently minor change
+in choice of conjunction, from "and" to "but," introduces an
+interesting contrast bewteen Basil's words and his facial expresion,
+an “expression of perplexity”, which suggests that Basil is able to
+maintain a degree of composure in his speech if not his face. The
+other, more substantial changes shift the emotional tenor of Lord
+Henry’s speech and action. Rather than “murmur”, Lord Henry
+“continue[s]”; and rather than “look”, he “glance[s]."
+
+These alterations might appear insignificant when isolated, but
+together work to neutralize the tension and sense of intimate
+familiarity that permeates Basil and Lord Henry's exchange.
+
+**** aestheticizing dorian
+Removing or diluting associations with beauty is part of Wilde’s
+larger effort of aestheticizing Dorian, transforming him from an
+erotic object into an aesthetic one.
+
+Wilde often replaces the word “beauty” in Basil’s references to
+Dorian. In doing so, Wilde diffuses the power of Dorian’s physical
+allure.
+
+For example, Wilde changes “Suddenly I found myself face to face with
+the young man whose beauty had so stirred me” to “Suddenly I found
+myself face to face with the young man whose personality had so
+strangely stirred me” (13). The replacement of “beauty” with
+“personality” allows Basil to avoid mentioning Dorian’s physical
+appearance, and the addition of “strangely” serves to mystify Dorian’s
+influence over Basil.
+
+Throughout the rest of the chapter, Wilde makes several changes that
+re-formulate the notion of beauty with regard to Dorian: he replaces
+“beauty” with “good looks” and then with “face” two separate times,
+and once the word “Narcissus” is replaced with “man” (6, 18, 13).
+Here, the decision to replace “beauty” with references to “face” or
+“good looks” maintains the emphasis on the physical while muting the
+suggestive power of “beauty” in the abstract. In doing so,
+connotations about the ideal, the charming, and the alluring, which
+usually accompany descriptions of beauty, are diffused into physical
+qualities. This evacuates the mystery of Dorian allure and diminishes
+the overwhelming influence that he holds over Basil.
+
+At the end of the first chapter, Basil implores Lord Henry to refrain
+from influencing the impressionable youth. The original version reads:
+#+begin_quote
+“Don’t take away from me the one person that makes life lovely for me.
+Mind, Harry, I trust you.” He spoke very slowly, and the words seemed
+wrung out of him, almost against his will.
+
+“I don’t suppose I shall care for him, and I am quite sure he won’t
+care for me,” replied Lord Henry smiling, and he took Hallward by the
+arm, and almost led him into the house. 27-28
+#+end_quote
+Lord Henry’s assurance that neither he nor Dorian shall “care for”
+each other characterizes Basil’s passionate feelings for Dorian as a
+kind of possessiveness. The source of this possessiveness is specified
+with the next revision:
+#+begin_quote
+“Don’t take away from me the one person that makes life absolutely
+lovely to me, and that gives my art whatever wonder or charm it
+possesses. Mind. Harry, I trust you.”
+
+He spoke very slowly, and the words seemed wrung out of him almost
+against his will.
+
+“What nonsense you talk,” said Lord Henry smiling, and, taking
+Hallward by the arm, he almost led him to the house. (27, 27B)
+#+end_quote
+In this revision, Basil asserts Dorian’s importance for his art,
+giving it “whatever wonder or charm it possesses.” Lord Henry’s
+response moves from reassurance to dismissal, rejecting Basil’s
+anxiety as “nonsense” and ending the scene on a slightly humorous
+note. Across these changes, Wilde refocuses Basil’s jealous passion
+into an anxiety about losing Dorian as an artistic subject.
+Additionally, the shift from sincere reassurance to light-hearted
+repartee in Lord Henry’s response evacuates the strong emotional tone
+of the scene, replacing it with friendly banter. The effect is to
+divert Basil’s passion for Dorian toward aesthetic appreciation.
+
+Cumulatively, the revisions focus on Dorian’s beauty and eroticism,
+and reformulate his role as an artistic subject, rather than romantic
+object, for Basil’s painting.
+
+**** diminishes basil's fatality
+Wilde’s efforts in redirecting Basil’s passion toward artistic ends is
+inextricable from the attempts to soften Basil’s intense and consuming
+devotion to Dorian. Bristow describes these revisions as Wilde’s
+“thoughtful eliminations” of Basil’s “fantasies of Dorian Gray’s
+absorbing beauty,” which emerge in references to the painter’s
+troubled state of mind (xxxvi).
+
+Another set of revisions focus on Basil’s hesitance and difficulty in
+explaining the nature of his devotion to Dorian. For example, when
+Basil recounts his first time meeting Dorian, he says,
+#+begin_quote
+“I had a strange feeling that Fate had in store for me exquisite joys
+and exquisite sorrows. I knew that if I spoke to him, I would never
+leave him till either he or I were dead. I grew afraid, and turned to
+quit the room” (12).
+#+end_quote
+Here, Basil’s passion swells with an intense, life-threatening quality
+that Wilde’s pen mitigates by removing the association with death. He
+crosses through “never leave him till either he or I were dead” and
+adds “become absolutely devoted to him, and that I ought not to speak
+to him.” Wilde again tempers this self-consuming quality of Basil’s
+devotion when he changes the phrase “I could not live if I did not see
+him every day” to “I couldn’t be happy if I didn’t see him every day”
+(17). By shifting the focus from Basil’s “life” to his happiness,
+Wilde dilutes the sense of profound peril that infuses Basil’s
+passion.
+
+Interestingly, while this line appears in the /Lippincott’s/ version
+of the story, it is completely omitted from /DG91/. The passage here
+reads: “I had a strange feeling that Fate had in store for me
+exquisite joys and exquisite sorrows. I grew afraid, and turned to
+quit the room” (Gillespie 10). Wilde may have removed the line due to
+its awkward, slightly repetitive phrasing, or he may have meant to
+completely eliminate the suggestion about Dorian’s influence over
+Basil. Either way, it remains clear that the revision is driven, at
+least in part, by a desire to reduce the fatal seriousness of Basil’s
+devotion to Dorian. Wilde again revises a reference to Basil’s death a
+few pages down, when he professes that “I could not live if I did not
+see him every day” (MS 17). On the manuscript, Wilde changes the line
+to read, “I couldn’t be happy if I didn’t see him every day” (MS 17).
+Replacing the word “live” with “happy,” Wilde again avoids admitting
+the extent to which Dorian has influenced Basil. Like the previous
+revision, this one exchanges the question of life and death,
+suggesting inevitability and doom, for one of emotional fulfillment.
+
+Closer to the end of the chapter, Wilde deletes an entire passage
+describing the masochistic and jealous qualities of Basil’s
+attachment. When explaining to Lord Henry the nature of his devotion,
+Basil confesses:
+#+begin_quote
+‘...I feel, Harry, that I have given away my whole soul to someone
+seems to take a real delight in giving me pain. I seem quite adjusted
+to it. I can imagine myself doing it. But not to him, not to him. Once
+or twice we have been away together, then I have had him all to
+myself. I am horribly jealous of him of course. I never let him talk
+to me of the people he knows. I like to isolate him from the rest of
+life, and to think that he absolutely belongs to me. He does not, I
+know. But it gives me pleasure to think that he does, Harry!’ (MS 23)
+#+end_quote
+In the manuscript, Wilde crosses out everything after “a real delight
+in giving me pain”, including “But it gives me pleasure to think it
+does, Harry!” In doing so, he removes suggestions of Basil’s
+complicity in his suffering—“I seem quite adjusted to it”—and his
+dominating jealousy—“I never let him talk to me of the people he
+knows”. By withdrawing these lines, Wilde stifles the destructive
+connotations of Basil’s devotion to Dorian.
+
+The passage is further revised in /DG90/, where Wilde rearranges lines
+and cuts them. In /DG90/, it reads:
+#+begin_quote
+Now and then, however, he is horribly thoughtless, and seems to take a
+real delight in giving me pain. Then I feel, Harry, that I have given
+away my whole soul to some one who treats it as if it were a flower to
+put in his coat, a bit of decoration to charm his vanity, an ornament
+for a summer’s day. (Gillespie 194)
+#+end_quote
+Wilde here deletes a series of lines from the manuscript that describe
+Basil’s possessiveness and his sense of complicity in his suffering.
+In DG90, the passage maintains a few hints about Basil’s
+suffering—“giving me pain”—but he emphasizes Dorian’s response—his
+frivolous regard for Basil’s affection, “as if it were a flower to put
+in his coat, a bit of decoration to charm his vanity, an ornament for
+a summer’s day” (MS 23). The revision shifts the focus away from
+Basil’s tortured and jealous attachment to Dorian, and toward Dorian’s
+careless regard for his devotion. In this way, Wilde diminishes the
+serious and destructive effects of Basil’s attachment and instead
+emphasizes Dorian’s oblivious attitude toward him.
+
+** TODO disidentification
+*** TODO My reading of /Dorian Gray/ was a prime  moment of identification, or
+in my case, of /disidentification/.
+*** narrativizing and resignifying gaps in the archive
+Marie Johnson’s /Wicked Flesh: Black Women, Intimacy, and Freedom in
+the Atlantic World/ studies the lives of black women in the 17th and
+18th century Atlantic world by reading through and between official
+documents and historiographical records written by slave-owning men,
+traders, and colonial officials. From these records, which “often
+contain incomplete information,” Johnson weaves a history “in careful
+and creative ways” (Johnson 5). Her readings of these documents
+surface a complicated and nuanced picture of black womens’ lives and
+how they negotiated their own freedom practices within slave-owning,
+male dominated world.
+
+Johnson illustrates two strategies for approaching this challenging
+dataset: the first is a strategy of narration, where Johnson
+interweaves fragments that, on their own, tell a story of bondage and
+subjection to power. She begins by framing each chapter with the story
+of different figure from the archive, constructing for the reader a
+vivid scene from the woman’s life in a way that foregrounds her
+character and accomplishments. The first chapter, for example,
+presents Seignora Catti,
+#+begin_quote
+“a wealthy merchant in her own right, [who] had leveraged her status
+as the wife of a European against her commercial savvy and the
+opportunities and experience of living in the middle ground between
+the Atlantic Ocean to the west and the Wolof sovereigns in the east
+for her own benefit” (Johnson 16).
+#+end_quote
+The notes reveal that the sources for Catti’s biography stem from
+biographical writings featuring Jean Barbot, a commercial agent for a
+French slaving company based in Senegal. In Johnson’s narrative,
+Barbot’s role is delimited to a supporting character, to a guest at
+Catti’s dinner party whose presence serves to bring Catti into the
+foreground.
+
+In addition to narrativizing between the gaps in the record, Johnson
+also magnifies and resignifies these gaps. She finds novel ways of
+handling information that is absent from the archive, for example, a
+census that ignores the presence of black women and girls living in
+the New Orleans area in the early 18th century. Reading these absences
+as “null values,” a concept that the borrows from Jacob Gaboury’s
+analysis of null values in database computing, Johnson “resist[s]
+equating the missing or inapplicable information with black death”
+(135).[fn:5] Emphasizing these “null” values, which represent the absence of
+information, allows Johnson to index where these women exceed the
+logics of colonial subjectification:
+#+begin_quote
+It is possible to see their absence as evidence of either their
+perceived nonexistence or lack of importance, or inferior
+data-collection practices. It is also possible, however, to hear in
+the register’s silence the ecstatic shout of black freedom practices
+transgressing colonial desires, black people forming maps of kin
+between towns and countryside, black women loving each other into free
+states that could not be counted by census officials, much less
+managed by imperial entities or recorded on manuscript pages. 143
+#+end_quote
+By making a space for silence, Johnson can reframe the effects of
+absence within the archive. Johnson demonstrates where these women,
+who were not counted in the census, “exceed the bounds of colonial
+power,” based on the quantification and commodification of black life,
+rather than reify the dominating narrative of black subjugation or
+death. The histories of what could have been, which do not fit into
+dominant systems of colonial quantification, include the radical
+seeking of “joy and pleasure, g[iving] birth, mother[ing] spaces of
+care and celebration, and cultivat[ing] expressive and embodied
+aesthetic practices to heal from the everyday toil of their laboring
+lives” (Johnson 10). Taken from database computing and into the
+history of the Black Atlantic, these null values allow Johnson to
+frame “blackness not as bondage… but as future possibility” (Johnson
+2020, 10).
+
+Johnson’s historiographical project requires more than just assembling
+fragments that survive or resignifying the silences in their place; it
+requires narrating from what Johnson describes as “a deeper well of
+women, communities, practices, strategies, failures, and terrors that
+shaped the meaning of freedom and a faith in the possibility of
+emancipation” (Johnson 231). Johnson explains,
+#+begin_quote
+It is from these depths, deeper than exceptional names and silent
+registers, that black women remember their mothers, daughters,
+godmothers, and aunts. Black communities remember each other, in
+family whispers, at altars, and at communion. Historians, bound by
+archives, may scrape dusty folios for sources, may question whether
+women and girls will appear or worry that when they do appear, they
+emerge as legends, myths, and motifs representing more than
+themselves. That is not the intellectual tradition this book was
+written in. (231)
+#+end_quote
+This distinction between record and memory is the key to Johnson’s
+historiographical method. Memory is a space that, by design, cannot be
+recorded or “marked up.” Memory, which is maintained by community and
+fuelled by imagination, is a space that cannot be regulated and
+delimited like official documents and their implicit structures.
+** digital
+*** TEI qualities
+**** tagging for description and search
+the TEI enables researchers to transform print text into a highly
+structured electronic format. In addition to transcribing, the TEI
+enables users to mark up or “tag” aspects relevant to their study,
+such as structural elements (chapters, paragraphs, line breaks),
+physical details about the text (revisions, illegible text) or
+conceptual elements (persons, geographical locations). To mark up
+these elements, encoders use tags like ~<line>~ to indicate a line of
+text, ~<del>~ to indicate deleted text, and ~<person>~ for a reference
+to a person. These tags are appended to the transcription directly in
+line with the text that they describe. [could add the example of the
+Shelley Godwin Archive markup on Frankenstein]
+
+For example, the Shelley Godwin Archive's encoding of Mary Shelley's
+manuscript of /Frankenstein; or, The Modern Prometheus/ (1818)
+includes a <handShift> tag, which indicate whose “hand” is responsible
+for writing each section of text: a valuable piece of information for
+a text co-edited by Shelley’s husband, Percy Shelley. Through this
+level of detail, TEI facilitates deep and complex description of
+textual material for scholarly research.
+
+The TEI enables researchers not only to identify and describe elements
+that are important to the text, but also makes these elements
+searchable and manipulable. When a text is marked up with TEI, other
+digital tools (like a search tool or a display tool) can be layered on
+top of the markup, so that a user can search all deletions in a text,
+or display relevant text with a strikethrough, creating interactive
+digital interfaces for searching. [could add the example of the Willa
+Cather Archive, where you can search persons or places referenced in
+her letters.]
+
+**** dominance structure
+All TEI documents resemble a tree structure, with one “root” element
+and several “branches.” The TEI requires that all data be contained as
+discrete components within this bounded structure, and they cannot
+overlap unless the inner element is fully nested within an outer
+element.
+
+In the TEI data model, the outer, or “parent,” element exerts control
+over the inner, or “child,” element nested within it. When child
+elements do not fit neatly within the parent, the text file will
+display error. This happens often in the encoding of written language
+where linguistic structure, such as syntax or grammar, might overlap
+with semantics, which might overlap with other structures. Moreover,
+such overlapping elements, which Jerome McGann refers to it
+as “concurrent structures,” are essential to textual analysis. As XML
+researcher Jeni Tennison points out, “the way in which the syntactic
+(sentence/phrase) structure overlaps with the prosodic (stanza/line)
+structure is one important way in which you can analyse a poem
+(“Overlap, Containment, and Dominance”). Tennison, who “want[s] to
+see if we can get away with not having hierarchy as a fundamental
+part of the information model,” suggests separating structures of
+dominance from those of containment. She emphasizes the importance of
+distinguishing the two:
+
+#+begin_quote
+When you’re talking about overlapping structures, it’s useful to make
+the distinction between structures that contain each other and
+structures that dominate each other. Containment is a happenstance
+relationship between ranges while dominance is one that has a
+meaningful semantic. A page may happen to contain a stanza, but a
+poem dominates the stanzas that it contains. (Tennison 2008,
+“Overlap, Containment, and Dominance”; emphasis original)
+#+end_quote
+
+The hierarchical nature of the TEI does not allow for the separation
+of containment from dominance relationships. However, Tennison
+proposes an alternative markup language, “The Layered Markup and
+Annotation Language,” (LMNL) that prioritizes containment while
+also suggesting dominance. It uses a series of ranges (indicated by
+various types of brackets) that describe start and stop points for an
+element, rather than nesting elements one inside the other, like in
+the TEI. In the example below, the tags are left open to accommodate
+additional ranges:
+
+#+begin_quote
+[book [title [lang}en{lang]}Genesis{title]} [chapter} [section
+[title}The creation of the world.{title]} [para} [v}[s}[note}In the
+beginning of creation, when God made heaven and earth,{note [alt}In
+the beginning God created heaven and earth.{alt]]{v] [v}the earth
+was without form and void, with darkness over the face of the abyss,
+[note}and a mighty wind that swept{note [alt}and the spirit of God
+hovering{alt]] over the 63 surface of the waters.{s]{v] [v}[s}God
+said, [quote}[s}Let there be a light{s]{quote], and there was
+light;{v] [v}and God saw that the light was good, and he separated
+the light from darkness.{s]{v] [v}[s}He called the light day, and the
+darkness night. So evening came, and morning came, the first
+day.{s]{v] {para] (“The Layered Markup and Annotation Language
+(LMNL)”)
+#+end_quote
+
+Tennison’s data model indicates dominance relationships by layering
+certain markers, in which the contents of one element can flow into
+the next, rather than through a tree structure, where all elements
+must be nested. What the data structure gains in flexibility, though,
+it loses in legibility. The overlap of elements makes this document
+considerably harder to read, compared to the TEI, where elements are
+neatly contained within one another.
+
+The problem with TEI, and more deeply, with its parent structure, XML,
+is that dominance structures are totalizing. Solutions for handling
+this dominance can result in convolution and redundancy, as the TEI
+Guidelines themselves demonstrate. In one section of the Guidelines,
+a section on linking data, they suggest the use of pointers or
+“anchors” to encode information that is non-hierarchical or
+non-linear. Here, an anchor within one element may correspond to an
+anchor in another element, thus indicating a relationship between
+elements while avoiding overlap. In another section of the
+Guidelines, more suggestions include the “redundant encoding of
+information in multiple forms,” and “the use of empty elements
+to delimit the boundaries of a non-nesting structure.”[fn:9] These
+solutions work by severing elements into components that maintain
+their own internal hierarchies which can be later recombined into the
+dominant hierarchy. While they do address the problem of dominance,
+they do so by diluting it rather than eliminating it: they
+bureaucratize the dominance structure, creating a proliferation of
+hierarchies that eventually defer back into the master hierarchy.
+[fn:10] the dominant hierarchy. While they do address the problem of
+dominance, they do so by diluting it rather than eliminating it: they
+bureaucratize the dominance structure, creating a proliferation of
+hierarchies that eventually defer back into the master hierarchy.
+**** TODO some research on overlap
+Cummings:
+https://academic.oup.com/dsh/article/34/Supplement_1/i58/5248221
+
+Standoff tag: https://muse.jhu.edu/article/736328
+
+LMNL: https://journals.openedition.org/jtei/1337 
+**** customizability
+Though the strict tagging structure of the TEI forces encoders to
+organize textual elements as discrete, ordered data, it also enables
+them to create unique tag names to use for encoding. This ability of
+TEI to create unique tags speaks to one of its strengths—its
+customizability. This customizability, which it inherits from its
+parent language, the eXtensible Markup Language (XML), allows users
+to describe the individual aspects about the text that are important
+to their project. Julia Flanders, who directs The Women Writers
+Project (WWP), frames how TEI’s inherent extensibility can be
+leveraged to address textual ambiguity. According to the WWP:
+#+begin_quote
+Unlike many standardization efforts, the TEI … explicitly
+accommodat[es] variation and debate within its technical framework.
+The TEI Guidelines are designed to be both modular and customizable,
+so that specific projects can choose the relevant portions of the TEI
+and ignore the rest, and can also if necessary create extensions of
+the TEI language to describe facets of the text which the TEI does
+not yet address. (Flanders, “WWP”)
+#+end_quote
+Because TEI is built from a language that allows its users to build
+their own version of that language, it has potential for representing
+the elements necessary for a project by customizing these elements on
+a project-by-project basis.
+
+**** queer encoding
+One of these customizations is directly relevant to the encoding of
+queer subject matter, such as the encoding of non-normative genders.
+The Diaries of Michael Field, by Marion Thain, contains the writing of
+a complex subject: the late 19th-century English poet, Michael
+Field. Michael Field, which is a pen name for the lesbian couple
+Katharine Bradley and Edith Cooper, takes “the assumed names of two
+separate women, as well as appearing to signify one single male
+identity” (Thain 228). Fortunately for Thain’s project, which she
+calls a “queer encoding” project, the TEI enables the encoding of
+distinct identities, which is central for understanding the queer
+subject matter of the diaries:
+#+begin_quote
+[T]he proliferation and slipperiness of names is no mere childish
+caprice but a core part of the articulation of queer: an unhinging of
+“given” or apparently predetermined identity through a strategy that
+articulates identity as constantly shifting, constructed, and
+performative. Text encoding can, in a simple but powerful way, help
+us explore and map this crucial strand of queer identity construction
+across the diary. (233)
+#+end_quote
+Thain’s approach harnesses the hierarchical nature of the TEI to list
+the various references to each personage the ~<persName>~ parent tag.
+The data structure enables the encoding of multiple names for each
+writer within the text, to “render searchable words not in the text
+but intimately tied to it” (Thain 223). As Thain points out, “This is
+not a small issue in a diary in which Katharine Bradley herself is
+referred to by more than 20 different names” (233).
+
+Like the SGA's use of ~<handShift>~ to indicate a switch between Mary
+Shelley and her editor-husband, Percy, the ~<person>~ tag indicates
+the different identities shifting over diaries. 
+
+While the hierarchical structure of the TEI allows the customization
+of multiple elements, each that can encode its own identity, elements
+are also limited to one value, that is, to one label. That means that
+each ~<person>~ tag, for example, can contain one value for ~<sex>~.
+While multiple persons, like in the case of Michael Fields’ diary, can
+contain multiple sexual identities across them, individually they are
+constrained by their parent tag.
+
+At the annual TEI Conference and Members Meeting in 2022, Elisa
+Beshero-Bondar and her team ran up against these issues in their
+proposal for a new ~<gender>~ element for the TEI Guidelines. In
+aiming to expand the expressive potential for marking up gender, they
+encountered the possible risks of reifying normative cultural biases:
+#+begin_quote
+Unexpectedly, we found ourselves confronting the Guidelines’
+prioritization of personhood in discussion of sex, likely stemming
+from the conflation of sex and gender in the current version of the
+Guidelines. In revising the technical specifications describing sex,
+we introduced the term ~<organism>~ to broaden the application of sex
+encoding. We leave it to our community to investigate the fluid
+concepts of gender and sex in their textual manifestations of
+personhood and biological life. 
+#+end_quote
+While their new proposed element, ~<gender>~, gives the team some
+capacity to represent gender as distinct from sex, the tagging
+structure nonetheless perpetuates the notion that both “gender” and
+“sex” serve some concept of personhood. Not only that these elements
+are subordinate to personhood in the TEI data model, but to a kind of
+personhood that can only have one value for each. The proposed
+solutions to this problem, which include exchanging ~<person>~ for the
+more capacious ~<organism>~ or even ~<entity>~, as recently proposed
+in the TEI documentation, keep intact the notion that “sex” and
+“gender” are things or aspects that a person contains, that is, sex as
+something belonging to or expressed by a notion of personhood
+(martindholmes 2022).
+
+As queer and gender studies scholars might guess, the hierarchical
+nature of the TEI presents an obstacle for encoding identities that
+are dynamic or plural. However, some scholars who work with shifting
+or permeable queer identities find creative ways of handling
+this obstacle. For example, Pamela Caughie and Sabine Meyer use the
+TEI to encode Man Into Woman, the life narrative of Danish painter
+Lili Elbe, who undertook one of the first gender affirming surgeries
+in 1930. The attempt to mark up Elbe’s complex gender identities
+brings Caughie and Meyer against the structural limitation of the
+TEI:
+#+begin_quote
+[T]he deeper we got into mark-up, the more evident it became that
+the categories and hierarchies available to us were inadequate for
+our task… to identify a male subject who at times presents himself as
+masquerading as a woman, at others as being inhabited by one, and who
+eventually becomes a woman, in a life history narrated
+retrospectively from the perspective of Lili Elbe. (231)
+#+end_quote
+Here, the limitations of a ~<sex>~ tag—that it only admits one value
+and is subordinate to one concept of personhood—forces these scholars
+to consider the ways that the TEI effectively reifies the notion of
+sex (not to mention of gender) as singular and essential. Fortunately
+for Caughie and Meyer’s project, the fixity that the TEI structure
+imposes upon Elbe as a queer subject brings to the surface deeper
+questions about gender ontologies. The questioning about the TEI
+leads to a questioning about what they call gender’s “taxonomic
+chaos,” and whether “ontologies can ever capture the complex,
+multi-layered, dynamic nature of gender identities” (230). In response
+to this question, Caughie and Meyer maintain that the issue of
+gender ontology should remain unresolved, that some “confusion is
+part of the experience of gender and sexuality in the modernist era”
+(239). Their temporary solution is to create a separate visualization
+that displays clusters of Elbe’s different gender traits over time.
+This “storm cloud” visualization, which “capture[s] a temporal
+process and not a snapshot,” expresses Elbe’s gender as dynamic and
+relational, an ontology for gender which the TEI cannot handle (238).
+
+Why do Caughie and Meyer struggle to encode Elbe’s identity while
+Thain appears to succeed with Fields’? This question about the TEI’s
+capacity to adequately categorize queer identity points to a deeper
+problem with hierarchical data structures. While a queerness
+like Fields’ might be delineated and contained, in Elbe’s there is a
+quality of blending which the markup, by its nature, means to
+separate and fix. Fields’ identity is multiple yet distinct:
+the diaries proffer “two different hands [that] record the experience
+of two clearly differentiated people” (Thain 229). By contrast,
+Elbe’s identity is plural, containing several identities
+whose relationship to each other is ambiguous or continually shifting
+within one entity. As Caughie and Meyer argue, Elbe’s relation to
+gender is best described qualitatively, as one that
+alternatively “masquerades” or “inhabits” simultaneous gender
+ontologies (Caughie and Meyer 231).
+
+**** TODO automation and TEI
+TEI for distant reading: https://journals.openedition.org/jtei/3500
+
+SLMs for TEI encoding: https://inria.hal.science/hal-05732106/ 
+
+*** Small scale TEI projects
+As electronic editing scholar Amy Earhart emphasizes, editorial
+practices are bound by structures deeper than the TEI data
+format—institutional support and funding. In order to pursue a TEI
+project, researchers need time, money, training, and access. These
+obstacles preclude many text encoding projects from beginning in the
+first place and limit their ability to succeed. To highlight the
+influence of this structure on text encoding work, I will close by
+briefly looking at how two projects take what Earhart describes as a
+“DIY approach” that defies the structural constraints of both the
+institution and the data format (Earhart 2010, 314).
+
+The first project, /The Editing the Eartha M.M. White Collection/,
+uses community-based strategies to encourage and train beginner
+encoders. Based at the University of Florida, this project contains an
+electronic archive of personal correspondence and other documents
+related to Eartha M.M. White (1876–1974), the founder of the Clara
+White Mission and a leader of Jacksonville, Florida’s African American
+community. Beginning in a classroom in 2016, this project continues to
+grow through the collaborative effort of students, faculty, staff at
+UNF, with recent efforts being made to expand into the Jacksonville
+community more broadly. To facilitate collaboration on the project,
+project participants share their TEI documents on GitHub, an online
+space for publishing digital work (used primarily for collaborating on
+open software), and offer detailed, step-by-step instructions for new
+editors to get started with text encoding. The introductory guide to
+the archive, aimed at all levels of experience, indicates that this
+project draws significantly from non-specialist and community
+knowledge.
+
+The second project, /The Peter Still Papers/, strategically deploys a
+minimal approach toward text encoding. Based at Rutgers University,
+this project collects and publishes 91 correspondence (1850-1875)
+relating to former slave Peter Still’s attempts to purchase freedom
+for his wife and children in Alabama, and includes letters by William
+Lloyd Garrison, Horace Greeley, and Harriet Beecher Stowe. This
+“Documentary Edition” makes selective use of tags based on TEI-Lite (a
+scaled-down version of the official TEI tagset), with the goal of
+bringing out a particular narrative among the papers:
+#+begin_quote
+Our intention with the markup has been to produce a rough idea of the
+aboutness of each letter, and not to count every reference to a person
+or a place. Consequently, the persName and placeName tags have been
+used selectively…. in the personography file, we have made an attempt
+to include only those people who were significant in Peter Still’s
+world, namely family, friends, and people who helped or hindered him
+in his mission. (The Peter Still Papers 2015-2022, “About”)
+#+end_quote
+Their minimalist tagging scheme reflects an inventive approach toward
+the structural limitations surrounding the creation of the archive:
+first, the scope of the documents themselves, none of which are
+written in Still’s hand, reflect what editors describe as “only one
+side of a conversation, punctuated by many gaps and omissions” (The
+Peter Still Papers 2015-2022, “About). Additionally, like the Editing
+the Eartha M.M. White Collection, this project draws from a range of
+skillsets, specifically from non-specialists in American history, as
+“no member of the project team is a historian by training, nor expert
+in the period in question” (The Peter Still Papers 2015-2022,
+“About”). Both Editing the Eartha M.M. White Collection and The Peter
+Still Papers work within 92 limited structures–-institutional and
+informational structures–-toward collaborative and community-oriented
+encoding approaches. They demonstrate that resistance is not just
+another formal experiment, where non-normative bodies challenge
+subscription into an oppressive mainstream. It is a political project
+that foregrounds that which cannot be incorporated into the
+mainstream.
+
+*** overview of markup (from diss)
+A question about the TEI posed by literary and electronic textual
+scholar Julia Flanders: “do we need to queer markup, or is markup
+already queerable?” (“Encoding Identity”).
+
+To explore this question, this chapter examines one major constraint
+of the TEI: that it works best with data that is discrete and bounded,
+rather than “smooth” data, that is, data which cannot be easily
+demarcated and labelled.
+
+The functionality of the TEI for labelling data allows me to probe the
+indeterminate boundaries of queer themes in the text. This examination
+suggests how data structures imply dominance structures that
+implicitly delimit the kind of knowledge one can make.
+
+**** my markup strategy
+Because such revisions generally shore up the friendship between Basil
+and Lord Henry, conveying fondness in their rapport, they are encoded
+according to the theme of “intimacy.” Second, the themes of “beauty”
+and “passion” mostly concern revisions where Dorian is reformulated
+from a romantic object into an artistic subject for Basil’s painting,
+which Frankel describes as a transformation of Basil’s “worship” of
+Dorian into “a quest for a Platonic ideal in art” (11). Third, and
+finally, is the theme of “fatality,” which emerges in moments where
+Basil struggles to explain the consuming and self-destructive
+influence that Dorian has on his life. Bristow describes these moments
+as ones that “were in jeopardy of fixing too much attention on the
+nature of the painter’s intense fascination with his subject” (xxxvi).
+
+
+**** TODO markup process and findings
+For Wilde’s text, I customzed a TEI tagset that explores the
+potential of semantic labelling against the TEI’s hierarchical
+structure which demands fixity. My customization registers physical
+and conceptual changes to the manuscript by creating two new
+attributes to mark the revisions. First, the custom attribute
+~@theme~ marks the revision according to a theme from a list of
+recurring themes, which include “intimacy,” “beauty,” “passion,” and
+“fatality,” with the additional values of “inconclusive,” “unclear”
+or “illegible.” Then, to mark the physical traces of Wilde’s pen as
+he struck out portions of the text, I created the custom attribute
+~@strokes~ that registers the number of pen strokes through any given
+section of text.[fn:11] Most often, Wilde uses one or two strokes of
+his pen, although sometimes, the strokes are too heavy to enumerate.
+In those cases, I set the @strokes value to “inconclusive.” Below is
+an example of how the markup applies to a section of Wilde’s
+manuscript. This example shows default elements and attributes, such
+as ~<mod>~, ~<add>~, ~<del>~, ~@rend~, and ~@place~, to which I added
+my custom attributes, ~@theme~ and ~@strokes~.
+
+#+begin_src
+  <quote> The ugly and the stupid have the best of it in this world. They can sit quietly, and gape at the play. If they know nothing of victory, they are 
+
+  <mod type=“subst”>
+
+  <del rend=“strikethrough”> <unclear>saved</unclear> </del>
+
+  <add>at least spared</add> </mod>
+
+  the knowledge of defeat. They live as we all should live, undisturbed, indifferent, and without disquiet. They neither bring ruin upon others, nor ever receive it from alien hands. Your rank and wealth, Harry; my brains, such as they are, my fame, whatever it may be worth; Dorian Grey’s
+
+  <mod type=“subst”> <del rend=“strikethrough” strokes=“2” theme=“beauty”>beauty;</del>
+
+  <add place=“above”>good looks;</add> </mod>
+
+  we will all suffer for what the Gods have given us, suffer terribly.” </quote>
+#+end_src
+
+My work marking up the revisions to the manuscript’s first chapter
+attempts to engage the boundedness of the TEI elements, which
+encapsulate data, with the indistinctiveness of the queer themes in
+the text, which resist demarcation. The custom labels of “intimacy,”
+“beauty,” “passion,” and “fatality” which I apply to the revisions
+constitute a spectrum of smooth information that threatens the
+confines of the TEI tags. To add another layer of ambiguity,
+the number of pen strokes also resists easy demarcation: they can be
+difficult to enumerate, and their boundaries often fail to map with
+the themes. The goal of this work is not to establish a formal method
+for marking queer elements; rather, it is to surface a resistance in
+the text: an indeterminacy that resists capture by the TEI data
+structure.
+
+The revisions work to stifle the emotional tension and physical
+affection in the dialogue between Basil and Lord Henry, replacing it
+with a lighter or more neutral tone are encoded according to the theme
+of “intimacy.” Second, the themes of “beauty” and “passion” mostly
+concern revisions where Dorian is reformulated from a romantic object
+into an artistic subject for Basil’s painting, which
+Frankel describes as a transformation of Basil’s “worship” of Dorian
+into “a quest for a Platonic ideal in art” (11). Third, and finally,
+is the theme of “fatality,” which emerges in moments where
+Basil struggles to explain the consuming and self-destructive
+influence that Dorian has on his life. Bristow describes these
+moments as ones that “were in jeopardy of fixing too much attention
+on the nature of the painter’s intense fascination with his subject”
+(xxxvi).
+
+
+
+**** look of pain --> expression of perplexity
+The TEI data structure reinforces the difficulty of disambiguating the
+revisions within the themes of passion and fatality. In the phrase
+discussed above, “look of pain” is revised to “an expression of
+perplexity” (see Figures 5 and 6). Working with this revision in the
+TEI presents two points of contention. First, in categorizing the
+theme for “look of pain,” the TEI (and the customized schema that I’ve
+created with it) will only admit one label, either passion or
+fatality. On the one hand, “pain” denotes a strong, passionate
+feeling; on the other, Basil often draws on pain in his references to
+the fatalistic qualities about his attraction to Dorian, as in the
+following quote which was deleted: “I feel, Harry, that I have given
+away my whole soul to someone seems to take a real delight in giving
+me pain” (23). The difficulty of disambiguating the theme is mirrored
+by the strokes of Wilde’s pen, which vary even across the same phrase:
+while the word “look” is struck so heavily that the number of strokes
+is inconclusive, the word “pain” contains a single stroke. Because it
+is impossible to mark the variations in strokes without separating the
+single revision into two instances (which would break up the integrity
+of the phrase), I marked it the value “inconclusive.”
+
+#+begin_src
+<quote> "I will tell you," said Hallward, and cmod type="subst">
+
+<del rend="strikethrough" strokes="inconclusive" theme="fatality"> a
+look of pain c/del>
+
+<add place="above">an expression of perplexityc/add></mod>
+
+came over his face. </quote>
+#+end_src
+
+The ambiguity in the number of strokes also deepens when considering
+the semantics of the revision: the heavier strokes are focused on a
+revision (“look” to 79 “expression”) that arguably carries less
+semantic difference than the single stroke (“pain” to “perplexity”).
+My cusomtization of the TEI fails to register the ways that different
+components are interrelated. It cannot, in this case, express a
+relationship between the themes and the pen strokes.
+
+Here, several changes mitigate the emotions of the scene. First,
+rather than “hesitate,” Lord Henry “laugh[s],” and he no longer speaks
+“in a low voice.” The effect is to overwrite a previously intimate
+moment with levity.
+
+**** basil's fatality
+Wilde’s efforts in redirecting Basil’s passion toward artistic ends is
+inextricable from the attempts to soften Basil’s intense and
+consuming devotion to Dorian. Bristow describes these revisions as
+Wilde’s “thoughtful eliminations” of Basil’s “fantasies of Dorian
+Gray’s absorbing beauty,” which emerge in references to the painter’s
+troubled state of mind (xxxvi). For example, when Basil recounts his
+first time meeting Dorian, he says, “I had a strange feeling that Fate
+had in store for me exquisite joys and exquisite sorrows. I knew that
+if I spoke to him, I would never leave him till either he or I were
+dead. I grew afraid, and turned to quit the room” (12). Here, Basil’s
+passion swells with an intense, life-threatening quality that Wilde’s
+pen mitigates by removing the association with death. He crosses
+through “never leave him till either he or I were dead” and adds
+“become absolutely devoted to him, and that I ought not to speak to
+him.” Wilde again tempers this self-consuming quality of Basil’s
+devotion when he changes the phrase “I could not live if I did not
+see him every day” to “I couldn’t be happy if I didn’t see him
+every day” (17). By shifting the focus from Basil’s “life” to his
+happiness, Wilde dilutes the sense of profound peril that infuses
+Basil’s passion.
+
+**** you remember that landscape of mine?
+
+My final example concerns a longer passage that was heavily revised in
+the manuscript. The treatment of this passage crystallizes the various
+patterns of revision seen so far—--diminishing signs of intimacy,
+passion, and references to Basil’s fatalism.
+
+The passage in the manuscript bears quoting in full. Prior to any
+revisions, it reads:
+#+begin_quote
+“You remember that landscape of mine… It is one of the best things I
+have ever done. And why is it so? Because, while I was painting it,
+Dorian Gray sat beside me, and as he leaned across to look at it, his
+cheek just brushed my cheek. The world becomes young to me when I hold
+his hand, as when I see him, the centuries yield up all their
+secrets!”
+
+“Basil, this is [illegible] you must not talk [illegible] [illegible]
+his power, [indecipherable] to make yourself the [illegible] slave! It
+is worse than wicked, it is silly. I hate Dorian Gray.”
+
+Hallward got up from the seat, and walked up and down the garden. A
+curious smile curled his lips. He seemed like a man in a dream. After
+some time he came back. “You don’t understand, Harry…” he said.
+“Dorian Gray is merely to me a motive in art. He is never more present
+in my work then when no image of him is there. He is simply a
+suggestion, as I have said, of a new manner. I see him in the curves
+of certain lines, in the loveliness and subtleties of certain colours.
+That is all.”
+
+“Then why won’t you exhibit his picture?” “Because I have put into it
+the romance of which I have never dared to speak to him. He knows
+nothing about it, but the world might guess it, where there is merely
+love, they would see something evil, where there is spectacular
+passion, they would suggest something vile.”
+#+end_quote
+The TEI is effective for indicating some of the layers of revision
+within this passage.
+
+#+begin_src xml
+<p>[....] You remember that landscape of mine, for which Agnew offered
+    me such
+    <gap reason="illegible"/> a
+    <gap reason="illegible"/>
+    <add place="above"> huge </add>
+    price, but which I would not part with? It is one of the best
+    things I have ever done. And why is it so? Because, while I was
+    painting it, Dorian Gray sat beside me.
+         <del rend="strikethrough" theme="passion" strokes=1> and as
+         he leaned across to look at it, his
+             <mod type="subst">
+                 <del theme="intimacy" strokes="1">cheek just brushed
+                 my cheek.</del>
+                 <add place="above"> hair just touched my hand.</add>
+             </mod>
+         The world becomes young to me when I hold his hand, as when I
+         see him, the centuries yield up all their secrets!"
+         </del>
+      </quote>
+</p>
+#+end_src
+
+In the first paragraph, Wilde eliminates a span of text from “and as
+he leaned” to “secrets!”. Within this span, Wilde makes additional
+changes, adding text such as “hair just touched my hand,” which
+replaces “cheek just brushed my cheek.” Due to its physical nature,
+this particular phrase fits with the theme of “intimacy” in the TEI,
+while the longer section fits with that of “passion,” which denotes
+the nature of the other revisions within the same sentence, like “The
+world becomes young to me when I hold his hand.” The TEI's nested
+structure here enables a layered approach to markup, where one
+thematic may be neatly contained within another.
+
+The next paragraph of the passage, which is almost completely blotted
+out, consists of Lord Henry’s condemnatory and jealous protestations:
+“his power,” “to make yourself the … slave!” and “I hate Dorian Gray.”
+Here, Wilde obscures the fatalistic connotations of Basil’s passion,
+which exasperate Lord Henry. Accordingly, I labelled the @theme with
+label “fatality” and the @strokes with the value “inconclusive.”
+
+#+begin_src xml 
+<p>
+    <quote> "Basil, this is
+        <mod type="subst">
+	    <del rend="strikethrough" theme="fatality"
+            strokes="inconclusive">
+	    <gap reason="illegible"/> you must not talk
+            <gap reason="illegible"/> his power, you
+            <gap reason="illegible"/> to make yourself the
+            <gap reason="illegible"/> slave! It is worse than wicked,
+            it is silly. I hate Dorian Gray." </del>
+	    <add place="above">quite wonderful. I must see Dorian Gray.
+            </add>
+        </mod>
+    </quote>
+</p>
+#+end_src
+
+Most of the third and fourth paragraphs remains unrevised, presumably
+for how it furthers Dorian’s aestheticization as a muse for Basil’s
+painting.
+
+#+begin_src xml
+<p> Hallward got up from the seat, and walked up and down the garden.
+    <del rend="strikethrough"> A curious smile curled his lips. He
+    seemed like a man in a dream. </del>
+    After some time he came back.
+    <quote> "You don't understand, Harry..." he said. "Dorian Gray is
+            merely to me a motive in art. He is never more present in
+            my work then when no image of him is there. He is simply
+            a suggestion, as I have said, of a new manner. I see him
+            in the curves of certain lines, in the loveliness and
+            subtleties of certain colours. That is all." </quote>
+</p>
+<p>
+    <quote> "Then why won't you exhibit his
+    <mod type=subst>
+        <del rend="strikethrough">picture?</del>
+        <add place="above">portrait?</add?
+    </mod>
+    </quote>
+</p>
+#+end_src
+
+The pen strokes across the fifth paragraph, however, obscure much of
+its language, which revolves around the themes of passion and
+fatality.
+
+#+begin_src xml
+<p>
+    <quote> "Because I have put into it
+    <add place="above">all</add> the
+    <add place="above">extraordinary</add>
+    romance of which,
+    <add place="above">of course,</add>
+    I have never dared to speak to him. He knows nothing about it,
+    <add place="above">he will never know anything about it,</add>
+    but the world
+        <mod type="subst">
+	    <del rend="strikethrough">would</del>
+	    <add place="above">might</add>
+      </mod> guess it,
+    <add place="above">and</add>
+    <del rend="strikethrough" strokes="2" theme="passion"> where
+    there is merely love, they would see something evil, where
+    there is spectacular passion they would suggest something
+    vile. </del>
+    I will not bear my soul to their shallow
+    <add place="above">prying</add> eyes. My heart shall
+        <mod type="subst">
+	    <del rend="strikethrough" strokes="1" theme="passion">
+            not be made their mockery </del>
+	    <add place="above">never be put under their microscope.
+            </add>
+        </mod>
+    There is too much of myself in
+    <gap reason="illegible"/>
+    <add place="above">the thing,</add>
+    Harry, too much of myself! </quote>
+</p>
+#+end_src
+
+On the theme of fatality, the small adjustment of “would” to “might”
+eliminates a sense of inevitability about Basil’s feelings for Dorian.
+On the theme of passion, the revelatory line: “where there is merely
+love, they would see something evil, where there is spectacular
+passion, they would suggest something vile” is completely struck out.
+This statement clarifies Dorian’s importance for Basil as the source
+of a powerful beauty that suffuses Basil’s art. Notably, the strokes
+over the phrase “suggest something vile” are doubled, which cannot be
+encoded in the TEI without separating the revision of the entire
+sentence into two instances. As with the previous revision to “look of
+pain” (9), marking each element here with precision would require
+separating into distinct entities what is in fact one act of revision
+that contains plural themes. It would involve resolving Wilde’s
+perhaps indeterminate motives into a single intention.
+
+On one level, the TEI encoding reinforces the claims by Lawler,
+Frankel, and Bristow that Wilde diminishes the homoerotic elements by
+transforming Dorian from an erotic into an aesthetic object. This goal
+is achieved in three ways: first, by easing the tension surrounding
+his dialogue with Lord Henry; second, by emphasizing Dorian as an
+ideal subject for art; and finally, by removing the destructive
+connotations of Basil’s attachment to Dorian. On a deeper level,
+however, the existing textual scholarship has yet to contend with the
+complex ways in which Wilde’s intentionality is distributed among the
+revisions. To resolve some of the difficulty with encoding this text,
+one might employ more precise qualitative markers such as “tension” in
+addition to “intimacy,” or “ardor” and “devotion,” in addition to
+“passion,” for example. At the same time, however, creating more tags
+(and using the TEI in this way) runs the risk of diluting the
+analytical utility of the tagset. With too many tags, the
+relationships between them may be more difficult to analyze. Part of
+working with the TEI involves thinking carefully about how much
+description is too much, and many TEI projects (like the one on
+Michael Fields, for example) do succeed in striking this balance.
+
+For this project, however, my TEI customization reveals that the
+themes of intimacy, beauty, passion, and fatality operate in
+inscrutable ways: They may be plural, co-existing within a single line
+of text; they may be inextricable, with one enabling the other, like
+intimacy and passion, which enable fatality; or they might enfold one
+within the other, encompassing a plurality of intentions. My
+customization of the TEI surfaces how these themes work together in
+ways that cannot be captured by its data structure and its need for
+strict disambiguation.
+
+Wilde again alters this passage for DG91. This time, he focuses on
+portraying Dorian as an aesthetic subject by reframing the terms of
+Basil’s devotion. In the following excerpt, all relevant additions are
+written in italics and deletions are indicated with a strikethrough:
+#+begin_quote
+‘You remember that landscape of mine, for which Agnew offered me such
+a huge price, but which I would not part with? It is one of the best
+things I have ever done. And why is it so? Because, while I was
+painting, it, Dorian Gray sat beside me. /Some subtle influence passed
+from him to me, and for the first time in my life I saw in the plain
+woodland the wonder I had always looked for, always missed./
+
+Basil, this is extraordinary! I must see Dorian Gray.’
+
+Hallward got up from his seat, and walked up and down the garden.
+After some time he came back. ‘You don’t understand, Harry,’ he said.
+‘Dorian Gray is merely to me a motive in art. /You might see nothing
+in him. I see everything in him./ He is never more present in my work
+than when no image of him is there. He is simply a suggestion, as I
+have said, of a new manner. I find him in the curves of certain lines,
+in the loveliness and the subtleties of certain colours. That is all.
+
+‘Then why won’t you exhibit his portrait?’ asked Lord Henry. ‘
+
+Because, /without intending it,/ I have put into it _all the
+extraordinary romance_ /some expression of all this curious artistic
+idolatry,/ of which, of course, I have never cared to speak to him. He
+knows nothing about it. He shall never know anything about it. But the
+world might guess it; and I will not bear my soul to their shallow,
+prying eyes.’ (Gillespie, 13-14, 193)
+#+end_quote
+Before turning to the revisions for the DG91 version, I will first
+acknowledge a couple of significant changes from the manuscript that
+have a bearing on the more recent ones. First, in deleting evidence of
+physical intimacy, Wilde retains the line, “Dorian Gray sat beside
+me”, maintaining the influence of Dorian’s physical presence on
+Basil’s painting. Second, Wilde completely removes indications of Lord
+Henry’s jealousy and disapproval; he now responds to Basil’s admission
+with wonder and interest, “This is extraordinary! I must see Dorian
+Gray.” The decision moves the attention from Lord Henry, and redirects
+it to Basil and his explanation, to which Wilde adds significant
+lines. The addition in the first paragraph—“Some subtle influence
+passed from him to me, and for the first time in my life I saw in the
+plain woodland the wonder I had always looked for, always
+missed”—serves to concretize the nature Dorian’s influence with an
+example, by which Basil explains how Dorian’s mere presence can affect
+his art by permeating beauty. The addition in the third paragraph—“You
+might see nothing in him. I see everything in him”—elevates Dorian to
+the abstract. The possibility that Lord Henry might see nothing in
+Dorian implies that Dorian’s influence is beyond the visible, and has
+a spiritual significance. The additions in the final paragraph define
+the nature Basil’s of worship expressed by the painting. Rather than
+portray an “extraordinary romance,” the painting expresses a “curious
+artistic idolatry”, which Basil betrays “without intending it”. The
+revisions here reinforce Basil’s devotion as an aesthetic and
+accidental one, a creative impulse beyond his control. They reframe
+Dorian from a painter’s perspective, as an ideal object. Together, the
+revisions work to fully sever the erotic from the aesthetic, which
+were inseparable prior to revision in the manuscript.
+
+Together, the changes between the different textual witnesses suggest
+that Wilde had a deliberate purpose in revising the first chapter of
+the story. It appears that the revisions work to obscure or diminish
+the homosexual and homoerotic elements by turning Dorian into an
+aesthetic object. They achieve this goal in three ways: first, by
+removing the negative connotations of Basil’s attachment to Dorian,
+particularly the consuming intensity of his devotion; second, by
+easing the tension surrounding his dialogue with Lord Henry, sometimes
+lightening the heavier moments with a touch of comedy; and finally, by
+emphasizing Dorian as an ideal subject for art, expanding his appeal
+from the romantic and the physical toward a spiritual influence that
+inflects his surroundings. In these ways, the revisions turn something
+troubling and potentially fatal into a celebration of ideal beauty.
+
+*** the unspeakable moral
+I find that underlying Ruddick’s two “unspeakable” morals about beauty
+and homosexuality, there is a third level of “unspeakability”—--about
+power, about who has it and who is subject to it. For this text in
+particular, the dominant force is that of the writer himself, a writer
+with nearly every privilege—gender, racial, financial, cultural, and
+educational—who censors his own writing. What about texts whose
+writers or subjects are subscribed to larger systems of domination,
+such historical forces of discrimination, exploitation, and
+oppression?
+
+Self-revision, or even self-censorship, is not the same as being
+silenced. My approach to editing with the TEI tells a compelling story
+about Wilde’s work in supressing or transforming the homoerotic
+elements in his story. But I was not (at the time) thinking about the
+power structures that enabled their creation. In a way, I was working
+within the same advantages of Wilde’s own implicit privilege,
+particularly his agency in deciding what to change and how (as evident
+with my own customization of the TEI). Wilde’s decision to
+aestheticize the homoerotic elements operates as another dominating
+force, one that I overlooked for the sake of queer 93 formalism. The
+data structure and format may enable encoders, as it did this one, to
+eventually recognize larger systems of domination operating around the
+text.
+
+** textual scholarship
+*** textual scholarship: idealist vs deformative approaches
+Textual editing as a field begins with interpretations of the bible.
+
+The idealist approach to textual editing is bound to the concept of
+/authorial intention/. This approach maintains that the goal of
+scholarly editing is to preserve authorial intention of the work.
+Shakespearean scholar Ronald B. McKerrow offers an influential model
+for this approach, called “copy-text” editing. This model establishes
+the base-text on the earliest “witness,” or print artifact, which
+presumably resembles the closest expression of the author’s original
+intention.[fn:7] Copy-text editing eventually expands from one to two or
+more witnesses, at the purview of the critic. This method, popularized
+by Walter W. Greg, gives way to the "eclectic edition," proposed by
+Fredson Bowers and Thomas Tanselle, which aggregates textual variance
+into a single textual version. This format enables the editor to use
+their critical judgment for distilling authorial intention across
+multiple witnesses.[fn:6]
+
+In the idealist approach, the priortization of authorial intention
+becomes an excuse for placing the power in the editor who is elevated
+to an exclusive position of making editorial judgements about a work.
+Taking this priviledging of editorial judgment to its logical
+conclusion, Tanselle argues that, in fact, all physical forms are
+corrupting. 
+#+begin_quote
+Those who believe that they can analyze a literary work without
+questioning the constitution of a particular written or oral text of
+it are behaving as if the work were directly accessible on paper or in
+sound waves... its medium is neither visual nor auditory. The medium
+of literature is the words (whether already existent or newly created)
+of a language; and arrangements of words according to the syntax of
+some language (along with such aids to their interpretation as pauses
+or punctuation) can exist in the mind, whether or not they are
+reported by voice or in writing. (Tanselle 16-17)
+#+end_quote
+Tanselle argues that the text exists in an ideal form that is beyond
+the reach of physical corruption. Because the act of inscription can
+corrupt the ideal form, the writer needs an editor who is sufficiently
+distant from the physical conditions of the work’s creation.[fn:8]
+Tanselle enshrines the editor as the only figure capable of realizing
+the work. The emphasis on authorial intention shifts to an emphasis on
+the editor's judgement--a move which is both sneaky and patriarchal.
+
+While the idealist approach prioritizes an idealized authorial
+intention (via the critic's judgement), another approach, which I call
+the "deformative" approach, seeks out mulitple possible forms. Toward
+the end of the 20th century, textual scholar D. F. McKenzie’s ideas
+about “the sociology of texts” were the first to widely challenge the
+claim that a single text can represent an ideal version that
+represents authorial intention. The text is never one single object,
+but rather stems from a number of human agencies and mechanical
+techniques that are historically situated: “Every society rewrites its
+past, every reader rewrites its texts, and if they have any continuing
+life at all, at some point every printer redesigns them” (McKenzie
+25).
+
+Expanding McKenzie’s sociological perspective into digital editing
+environments, Jerome McGann points out that electronic formats create
+opportunities for presenting textual variation. McGann explains that
+textual criticism in print is limited to the linear and
+two-dimensional form of the codex—--incidentally, the same form as its
+object of study. Digital editions, by contrast, can be designed for
+complex, reflexive, and ongoing interactions between reader and text.
+He uses the example of /The Rossetti Archive/, an early digital
+archive (first published in 1992) of Dante Gabriel Rossetti’s written
+and pictorial works, which McGann edited using an XML markup schema
+(the parent language of the TEI). The markup enables a detailed level
+of annotation, so that a user can view both text and images alongside
+editorial commentaries, notes, glosses, and other annotations, as well
+a deep search of the works by title, phrase, genre, date, and more.
+McGann explains that the development of this digital archive brought
+him to repeatedly reconsider his goals, explaining that the archive
+“seemed more and more an instrument for imagining what we didn’t
+know,” for example, like the variety and overlap of language forms,
+such as rhetorical, metrical, referential, that could be incorporated
+into the markup (McGann 82).
+
+Forsaking authorial intention, this approach harnesses the
+potentiality of textual variation to faciliate what McGann and Lisa
+Samuels call “deformative criticism,” a criticism that distorts,
+disorders, and/or re-assembles literary material in order to estrange
+the reader from their familiarity with the text. Reading a poem
+backward, or isolating certain parts of speech like verbs, are
+deformative practices in that they defamiliarize a text, estranging it
+from the reader's expectations. XML markup is deformative when
+researchers label elements in text through their own editorial
+priorities. McGann and Samuels argue that the potential for
+defamiliarization, where the text takes up new configurations, can
+reveal new insights about its formal significance and meaning.
+
+While the idealist approach tends toward a singular, critical
+expertise, the deformative approach generates many possible forms, and
+therefore many possible readings, for a single text.
+
+*** possible critique of McGann (is this necessary?)
+Simply opening up the formal possibilities does not mean that all
+readings are equally possible. Some readings will dominate others.
+Certain tools will bring to the surface certain readings. The TEI will
+bring to the surface certain relations based on hierarchical power.
+
+** TODO newer TEI scholarship (Liat)
+
+
+** bibliography
+Daily Chronicle “Review,” 30 June 1890. Rpt. in Wilde, Oscar, and
+Michael Patrick Gillespie. The Picture of Dorian Gray: Authoritative
+Texts, Backgrounds, Reviews and Reactions, Criticism. 2nd ed. ed., New
+York, W.W. Norton, 2007. pp. 362-364.
+
+Lawler, Donald L. An Inquiry into Oscar Wilde's Revisions of the
+Picture of Dorian Gray. New York, Garland Pub, 1988.
+
+Leckie, Barbara. “The Novel and Censorship in Late-Victorian England.”
+The Oxford Handbook of the Victorian Novel. Corby: Oxford University
+Press, 2013.
+
+martindholmes. 2022. ‘New <entity> and <listEntity> elements are
+needed #2341’ Github. https://github.com/TEIC/TEI/issues/2341.
+
+Ruddick, Nicolas. “‘The Peculiar Quality of my Genius’: Degeneration,
+Decadence, and Dorian Gray in 1890-1891.” Oscar Wilde : The Man, His
+Writings, and His World. ed. Robert N Keane. New York: AMS
+Press, 2003. pp.125-137.
+
+“To the Editor of the Daily Chronicle”, 30 June 1890. Rpt. in Wilde,
+Oscar, and Michael Patrick Gillespie. The Picture of Dorian Gray:
+Authoritative Texts, Backgrounds, Reviews and Reactions, Criticism.
+2nd ed. ed., New York, W.W. Norton, 2007. pp. 364-366.
+
+“To the Editor of the St James Gazette,” 25 June 1890. Rpt. in Wilde,
+Oscar, and Michael Patrick Gillespie. The Picture of Dorian Gray:
+Authoritative Texts, Backgrounds, Reviews and Reactions, Criticism.
+2nd ed. ed., New York, W.W. Norton, 2007. pp. 355-356.
+
+“To the Editor of the St James Gazette,” June 26 1890. Rpt. in Wilde,
+Oscar, and Michael Patrick Gillespie. The Picture of Dorian Gray:
+Authoritative Texts, Backgrounds, Reviews and Reactions, Criticism.
+2nd ed. ed., New York, W.W. Norton, 2007. pp. 357-358.
+
+Wilde, Oscar. The Picture of Dorian Gray: Original Manuscript.
+1889–90. MS. Morgan Library & Museum, New York, NY.
+
+Wilde, Oscar, and Joseph Bristow. The Complete Works of Oscar Wilde.
+Vol. 3. Oxford, Oxford University Press, 2000.
+
+Wilde, Oscar, and Michael Patrick Gillespie. The Picture of Dorian
+Gray: Authoritative Texts, Backgrounds, Reviews and Reactions,
+Criticism. 2nd ed. ed., New York, W.W. Norton, 2007. Wilde, Oscar, and
+Nicholas Frankel. The Picture of Dorian Gray : An Annotated,
+Uncensored Edition. Cambridge, Mass., Belknap Press of Harvard
+University Press, 2011.
+
+
+* Footnotes
+
+[fn:11] I am grateful to Jason A. Boyd for making this suggestion.
+
+[fn:10] This is an area for research with the TEI. How does current
+research handle overlapping structures and also dominance?
+
+[fn:9] See Module 16, on “Linking, Segmentation, and Alignment,” and
+Module 20, “Non-hierarchical Structures,” in the TEI Guidelines.
+
+[fn:8] Verify that Tanselle makes this point in his essay.  
+
+[fn:7] Give an example: is there a particular folio that McKerrow
+asserted is the authorial version?
+
+[fn:6] Check on these figures, make sure their contributions are
+precisely stated.  
+
+[fn:5] See Gaboury, Jacob. “Becoming NULL: Queer Relations in the
+Excluded Middle.” Women & Performance: a Journal of Feminist Theory.
+28:2, 2018. pp. 143-158.
+
+[fn:4] These changes accord with Bristow’s analysis of Wilde’s
+revisions, “eliminating suggestions of physical intimacy between
+painter and model” (xxxvi).
+
+[fn:3] See the Norton Critical Edition of /The Picture of Dorian
+Gray/, ed. Michael Patrick Gillespie, for a selected list of
+full-length reviews from the /Scot’s Observer/, the /St James Gazette/
+and the /Daily Chronicle/, and Wilde’s responses.
+
+[fn:2] See pp. 40-54 in Nicolas Frankel, /The Picture of Dorian Gray:
+An Annotated, Uncensored Edition/, for a more complete accounting of
+his role in preparing the typescript for publication. In this
+"uncensored" edition, Frankel attempts to reinstate Wilde’s original
+intentions in the typescript, “representing the novel as Wilde
+envisioned it in the spring of 1890, before Stoddart began to work his
+way through the typescript with his pencil and before Wilde’s later
+self-censorship of the novel” (21).
+
+[fn:1] All references to DG90 and DG91 pertain to the Norton Critical
+Edition of The Picture of Dorian Gray, edited by Michael Patrick
+Gillespie.

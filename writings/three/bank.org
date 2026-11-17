@@ -1,0 +1,129 @@
+**** queer historiography
+Susan McCabe describes “Queer Historiography” as the “critical trend
+of locating ‘identifications’ (rather than identity), modes of being
+and having, in historical contexts” (McCabe 120). Within this field,
+there is a debate about the extent to which critics in the present can
+adequately define queerness in the past. The Queer Historicist 57
+position advocated by scholars like David Halperin and Valerie Traub
+maintains that homosexuality is historically constructed, that
+“queerness” means something different today than it did in the past,
+and that scholars can get at its meaning by employing a Foucauldian
+genealogical method that traces its meaning over time. Identities
+based on sexuality, according to Halperin, are modern cultural
+productions: “no single category of discourse or experience existed in
+the premodern and non-Western worlds that comprehended exactly the
+same range of samesex sexual behaviors … that now fall within the
+capacious definitional boundaries of homosexuality” (Halperin 88).
+Rather, identity terms and categories require historical specificity,
+Traub explains, using the word “queer” as an example:
+
+#+begin_quote
+Queer’s free-floating, endlessly mobile, and infinitely subversive
+capacities may be strengths—allowing queer to accomplish strategic
+maneuvers that no other concept does—but its principled imprecision
+implies analytic limitations … if queer is intelligible only in
+relation to its social norms, and if the concept of normality itself
+is of relatively recent vintage (Locherie), then the relations between
+queer and the changing configurations of gender and sexuality need to
+be defined and redefined. (33)
+#+end_quote
+
+When “queer” is applied ahistorically, it loses its
+descriptive value. In order to be legible as a category of sexuality
+across time, queer and other related terms need historical
+specificity.
+
+By contrast, the “unhistoricists” are wary of demarcating queer
+identity and identification across history. These scholars, who
+include Jonathan Goldberg, Madhavi Menon, and Heather Love, maintain
+that the attempt to define “queer” implicitly subscribes queerness to
+a logic of progress, a heteronormative teleology. According to
+Goldberg and Menon, historicizing queerness can have the unintended
+effect of normalizing queerness: “to produce queerness as an object of
+our scrutiny would mean the end of queering itself” (1609, 1608). To
+study queer identity and identifications, Heather Love suggests a
+methodology that she calls “feeling backward,” which takes negative
+histories and affects (like shame, disappointment, and anger) without
+attempting to “fix” them into contemporary conceptions of identity and
+desire. Rather, Love is interested in exploring the way that subjects
+turn away or refuse the critic’s attempt to “redeem” or “rescue” them.
+To illustrate this process of “feeling backward,” she offers the myth
+of Orpheus and Eurydice, pointing out that Orpheus prefers to behold
+Eurydice in the darkness of the Underworld rather than in the
+sunlight, which would transform her into something fully accessible
+and therefore less desirable. As the condition of rescuing his lover
+Eurydice from Hades, Orpheus must not look at her until they exit the
+Underworld and re-emerge into the sunlight. Unable to restrain
+himself, Orpheus turns to gaze at Eurydice as they are about to pass
+through the threshold. In this glimpse he manages to catch of his
+lover, she is already shrinking away into the darkness where she will
+be forever imprisoned. Love, who asserts that “Queer history has been
+an education in absence” (52), points out that “[Eurydice’s] specific
+attraction for queer subjects is an effect… of a historical experience
+of love as bound up with loss. To recognize Eurydice as desirable in
+her turn away is a way of identifying through that loss” (51). For
+Love, accepting queerness as something that eludes containment
+reinforces it as something that escapes knowability.
+**** diss bank of general revision examples
+Another example similarly tempers the intense, emotional energy while
+also mitigating a sense of anxiety or foreboding. It occurs on the
+following page, where Basil is on the verge of revealing the reasons
+behind his attraction to Dorian. The original dialogue proceeds:
+“Lord Henry felt as if he could hear Basil Hallward’s heart beating,
+and he heard his own breath, with a sense almost of fear. ‘Yes. There
+is very little to tell you,’ whispered Hallward, ‘and I am afraid you
+will be disappointed. Two months ago…’“ (10). The manuscript’s revised
+version reads: “Lord Henry felt as if he could hear Basil Hallward’s
+heart beating, and he wondered what was coming. ‘Yes. There is very
+little to tell you,’ whispered Hallward rather bitterly, ‘and I dare
+say you will be disappointed. Two months ago…’“ (10). Here, rather
+than draw attention to Lord Henry’s breathing, Wilde mentions Lord
+Henry’s “wonder” about Basil’s pending explanation, shifting Lord
+Henry’s sense of anticipation from fear to curiosity. Wilde also makes
+slight changes to Basil’s delivery: in the revised version, Basil
+speaks “rather bitterly” and uses the expression “I dare say” rather
+than “I am afraid.” Both changes diminish the confessional tone that
+originally precedes Basil’s revelation about Dorian Gray. This
+intimacy between Basil and Lord Henry, which enables Basil’s
+confession about the self-consuming qualities of his feelings for
+Dorian, suggests a connection to the theme of fatality.
+
+A second revision that similarly tempers the scene’s emotional energy
+occurs on the next page, when Basil is on the verge of revealing the
+reasons behind his attraction for Dorian. The original dialogue
+proceeds, “Lord Henry felt as if he could hear Basil Hallward’s heart
+beating, and he heard his own breath, with a sense almost of fear.
+‘Yes. There is very little to tell you,’ whispered Hallward, ‘and I am
+afraid you will be disappointed. Two months ago...’” (MS 10). The
+manuscript’s revised version reads, “Lord Henry felt as if he could
+hear Basil Hallward’s heart beating, and he wondered what was coming.
+‘Yes. There is very little to tell you,’ whispered Hallward rather
+bitterly, ‘and I dare say you will be disappointed. Two months
+ago...’” (MS 10). Here, rather than draw attention to Lord Henry’s
+breathing, Wilde mentions Lord Henry’s “wonder” about Basil’s pending
+explanation, shifting Lord Henry’s sense of anticipation from fear to
+curiosity. He also makes slight changes to Basil’s delivery: in the
+revised version, Basil speaks “rather bitterly” and uses the
+expression “I dare say” rather than “I am afraid”. Both changes
+diminish the confessional tone that originally precedes Basil’s
+revelation about Dorian Gray. This exchange is again revised in DG90
+and DG91, where Wilde first replaces some of Basil’s dialogue, and
+then cuts it altogether. In DG90, Wilde removes the following line,
+“‘Yes. There is very little to tell you,’ whispered Hallward rather
+bitterly, ‘and I dare say you will be disappointed’”, and adds,
+instead, “‘Well this is incredible,’ repeated Hallward, rather
+bitterly,—incredible to me at times. I don’t know what it means. The
+story is simply this” (Gillespie 189). The effect is to further
+diminish the tension and confessional tone and replace it with a sense
+of exasperation and confusion. In revising for the book, these
+intermediate lines are removed altogether, and the narration cuts
+straight to Basil’s story. The final version proceeds, “Lord Henry
+felt as if he could hear Basil Hallward’s heart beating, and he
+wondered what was coming. ‘The story is simply this. Two months ago…’”
+(Gillespie 9). Here, in shortening the pause between Lord Henry’s
+anticipation and the start of Basil’s story, the revisions do away
+entirely with Basil’s expressions of a troubled interiority. The
+revised scene proceeds on a more neutral pacing, as opposed to the
+earlier versions, where Basil’s dialogue is preceded by tension or
+anguish. By reducing the dramatic valence of the exchange, the
+revisions diminish the intimacy between the two friends.

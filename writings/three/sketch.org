@@ -1,4 +1,108 @@
 * three sketch
+** brainstorm
+The chapter uses disidentification as a strategy to re-work markup as
+a tool that can ______.
+- break or blur the boundaries between distinct objects?
+- show how power systems are constituted?
+- reformat majority culture?
+
+Disidentification is a survival strategy where a minority figure
+appropriates and /reformats/ majority culture.
+
+How a reading of a book can be a form of disidentification.
+- first reading as a teenager and the emphasis on the aesthetic moral,
+  which plays into the scholarship of the books revision
+
+Then, marking up the text with TEI as an adult.
+- now, thinking about how markup operates as a kind of power
+  structure, imposing an interpretation on the text.
+  - for example, an interpretation of gender.
+
+Finally, thinking about /how markup can be used as a tool of
+disidentification/. How can markup be used as a tool of reformatting
+or reconfiguring majority culture?
+
+** outline
+
+Analog
+- reading a book can be a form of disidentification
+- disidentification as reformatting
+- the two morals of the story
+- first reading's focus on the aesthetic
+
+Digital
+- marking up the text with TEI as an adult
+
+** first reading
+*** annotations
+
+Table of contents
+- spirit/matter
+- real tragedy
+- insincerity & society
+- ugliness
+- automatons
+- beauty vs intellect
+- youth & growing up
+- poets
+
+Themes of annotations
+- excising desire
+  - will not be colored by either his wants, his desires, or his
+    prejudices" (11).
+- hiding
+  - "the secret of my own soul" (9, boxed).
+  - "I wonder will you understand me?" (12).
+  - "I will not bare my soul... too much of myself" (12).
+  - "his sins"... "are borrowed" (20). 
+- fatality
+  - "we shall all suffer for what the gods have given us... suffer
+    terribly" (6).
+- authenticity / unnaturalness of society
+  - "being natural is simply a pose" (7, boxed).
+  - "harmony of soul and body... have separated the two" (12). 
+- beauty
+  - "real beauty" (5).
+  - "true mystery... visible" (24). 
+- living fully
+  - "Be always searching for new sensations" (25).
+- youth
+  - "... world belongs to you for a season" (25).
+- degeneration
+  - "we degenerate... haunted by... passions" (25).
+** liat 11.16.26
+Theses on DG. International. Brazil, Bangladesh. Massive international
+critical uptake of his work.
+
+Three themes:
+- Adaptations and fanfiction of DG. Adaptations that restore or
+  re-interpret queerness in the work.
+- Genetic readings (reading something in context); linguistic
+  computational analysis, like word clouds.
+- Intertextual studies
+  - with /Lippincotts/. Also with plagiarizing advertisements.
+  - Unstated/unspoken queerness and relation to catholicism. 
+
+** liat 10.26.26
+Potentially relevant readings:
+- McGann 2014
+  - text as a physical thing
+  - what does TEI markup tell us about manuscripts and natural language
+  - part of the allopoietic vs autopoietic debates, McGann is team
+    allopoietic
+  - TEI as a 2-D tool
+- Laiola 2018
+  - messiness - texts are messier than our expectations for them; how
+    queerness does not fit into clear categories or strict
+    hierarchies.
+  - woke feminist reading of susan howe
+- DeCamp 2020
+  - marking up interviews to find moments of queerness
+- Jackson 2017
+  - computational performativity
+- DeTomb 2016
+  - rigidity of TEI reveals messiness inherent in editorial work
+
 ** liat 9.21.26
 - needs more explanation of what TEI is and how it works
   - what is the problem with TEI?
