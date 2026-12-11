@@ -1,0 +1,825 @@
+* Text Capture: Web Scraping, Reparative Reading, and Transphobia
+
+* abstract
+- this chapter proposes a new reading method that harnesses text
+  capture under Sedgwickian logics of reparative, for the purpose of
+  reading the proliferation of transphobic language online and in
+  public life.
+
+* outline
+- Sedgwick asks, what is the point of exposing injustice in the
+  context of the AIDs crisis.
+- Sedgwick's question about knowedge as a practice is urgent today. 
+  - Today, we have a problem of automated information proliferaiton,
+    and a problem of anti-trans backlash.
+- paranoia is a position of anticipatory suspicion, which takes and
+  consumes and appropriates all into its world view.
+- capture is an act of appropriation and assimilation for the purpose
+  of extraction.
+- to counter paranoia, sedgwick proposes reparative reading, for
+  example, reading how shame can be generative component, linking
+  imagery and metaphors.
+- following Sedgwick, I take a reparative approach to reading outrage;
+  can a reparative reading of outrage teach us something generative
+  about transphobia?
+  - taking a scaled-down approach to web scraping, then reading
+    outputs closely.
+    - outrage, rage of being out, rage of excess
+    - outrage points to a simultaneous externalization and
+      internalization of gender
+  - reading outrage reparatively indicates a double bind about gender
+    as simultaneously an internal and external phenomenon.
+  
+
+* draft: text capture
+#+TODO: TO_DRAFT (td) DRAFT(d) REVISE(r) HERE(h) | PROOF(p)
+** draft
+** introduction
+Over 25 years ago, in a conversation with her friend about the AIDs
+pandemic, Queer Studies scholar Eve Kosofsky Sedgwick wonders if
+exposing governmental neglect for victims of the pandemic would make
+any difference. If it could be proved, for example, "that African
+Americans are worthless in the eyes of the United States; that gay men
+and drug users are held cheap where they aren't actively hated,"
+Sedgwick writes, "what would we know then that we don't already
+know?"[fn:1]
+
+This question indexes a famous shift in Sedgwick's critical approach
+from paranoid reading to reparative reading, from an interest in the
+/content/ of knowledge to knowledge as a /practice/. Reparative
+reading moves from questions like "Is a particular piece of knowledge
+true?" to "What does knowledge do--the pursuit of it, the having and
+expressing of it?" (/Novel Gazing/ 4).
+
+This paper explores how Sedgwick's methodology of reparative reading,
+introduced over two decades ago, has renewed political urgency today,
+in the age of information proliferation. Whereas Sedgwick offers
+reparative reading as an antidote to the restless paranoia of
+knowledge practices obsessed with revealing or unearthing systemic
+injustice and oppression, I explore it as a counter-analytic that
+resists the manic logic of scaled-up and increasingly automated
+processes of information generation and capture. Furthermore, whereas
+Sedgwick situates reparative reading in the context of homophobic
+discrimination following the AIDs crisis, I situate it in the context
+of transphobic discrimination following increased visiblity and
+"mainstreaming" of LGBT+ identities.
+
+Inspired by Sedgwick's method of reparative reading, this project
+explores an intimate and scaled-down computational approach to
+analyzing language of transphobia. In what follows, I outline the
+parallels between Sedgwick's characterization of paranoid reading and
+today's environment of scaled-up data capture. Then, using small-scale
+computational workflows, I gather and analyze a custom dataset of
+transphobic text, which I then read, not for what it says about the
+content of transphobia, but for what it suggests about what
+transphobia /does/, what transphobia reveals about how knowledge
+produces or generates belief systems.
+
+** Paranoid reading
+Paranoia, first defined by Sedgwick in 1997, is characterized by the
+following qualities:
+
+1. /Anticipation/; predicting and preempting every possibility, as
+   Sedgwick says, "The first imperative of paranoia is '/There must be
+   no bad surprises/'" (emphasis original).[fn:2]
+  
+2. /Reflexivity/; mimetic, reproducing itself, spreading like a virus
+   from host to host. Sedgwick explains that "Paranoia seems to
+   require to be imitated in order to be understood... '/Anything you
+   can do, I can do worse/' and '/Anything you can do, I can do
+   first/'" (emphasis original).[fn:3]
+
+3. /Strong theory/; it absorbs all phenomena into its worldview,
+   giving paranoia a "reach and reductiveness" which makes
+   "tautological thinking hard to identify, even as it makes it
+   compelling and near-inevitable."[fn:4]
+  
+4. /Negative theory/; driven by the minimization of negative affect
+   rather than the maximization of positive affect, "the anticipation
+   of pain in one case, [against] the provision of pleasure in the
+   other."[fn:5]
+  
+5. /Exposure/; obssesed with revealing a hidden reality of oppression
+   or injustice. It "acts as though its work would be accomplished if
+   only it could finally, this time, somehow get its story truly
+   known."[fn:6]
+
+** Automated text capture
+There are five central principles to automated processes of text
+capture that map loosely to Sedgwick's principles of paranoia. For
+each of the five, I explain below how they operate within automated
+protocols for text accumulation and processing.
+
+1. /Capture is covetous/.
+  
+If paranoia is anticipatory, capture is covetous. It is propelled by a
+seeming inexaustible hunger to aggregate more data, which results in
+more precise and higher-quality prediction systems.[fn:7]
+
+The capture of text, image, videos from websites often occurs through
+automated methods such as web crawling, and more recently, AI-powered
+web crawling. According to Cloudflare, a major tech provider for cloud
+and cyber computing services, AI crawlers increased almost by half
+between 2024 and 2025, with the highest increases coming from OpenAI
+and META's bots.[fn:8] As researcher Ramya Chandrasekhar points out,
+“certain well-resourced actors like Big Tech are able to take
+advantage of data flows on the open web to internet to train
+proprietary foundation models, while giving little to no value back to
+either the maintenance of shared informational resources or
+communities of commoners" (Chandrasekhar 2).[fn:9]
+
+Like traditional colonialism, automated text capture treats data on
+the web as unclaimed and there the taking. Ulises A. Meijas and Nick
+Couldry describe the acceleration of of electronic information
+harvesting as a "data grab," drawing from colonialism's "land grab,"
+the long process over several centuries where Europe seized over 84
+percent of the world, despite representing only 8 percent of its
+landmass.[fn:10]
+
+2. /Capture creates new territories/.
+ 
+Besidse the desire for more, capture creates new "un-contractual
+forms," in the words of Shoshanna Zuboff, which establish additional
+territories for further capture.[fn:11] These forms are one of the key
+innovations in what Zuboff calls the "logic of accumulation." This
+logic relies on the nearly infinite streams of data, composed of
+behaviors that are largely collateral or hidden from view, which
+platforms can take from their users (i.e., where a mouse pointer
+happens to travel or pause on a web page or the ~User-Agent~ data
+encoded in web requests).
+
+Because data tracking is not always readily apparent to a user, an
+asymmetrical relationship arises between the user and platform, one
+which platforms always turn to their commerical advantage. Most
+recently, platforms have found away to benefit from extractive
+practices, for example in the "permission-based model" for web
+crawling. A blog post from Cloudflare frames the permission-based
+model as a logical solution for an information exchange ecology that
+has been overrun with web scraping.
+#+begin_quote
+For decades, the Internet has operated on a simple exchange: search
+engines index content and direct users back to original websites,
+generating traffic and ad revenue for websites of all sizes... That
+model is now broken. AI crawlers collect content like text, articles,
+and images to generate answers, without sending visitors to the
+original source – depriving content creators of revenue, and the
+satisfaction of knowing someone is viewing their content.[fn:12]
+#+end_quote
+After identifying this very real problem of runaway data extraction
+via rampant web crawling, Cloudflare then imposes a financially
+attractive solution: a new contract that /monetizes/ this emergent
+flow of text capture, one where web scraping companies must pay
+publishers for access to web data---and completely obviating the need
+to compensate original content creators themselves. 
+
+3. /Capture degrades resources/.
+  
+The third principle is one of degradation--one that affects capture
+across the "stack" of data gathering and production. In seeking to
+maximize profit, capture follows a negative prinicple of degradation
+across levels of environmental, material, labor, and production
+contexts. Degradation plagues not only the energy and hardware, but
+also data labor, and the quality of the final product.
+
+At the bottom of the production stack is the depletion of resources
+like energy and water, already a massive problem plaguing the growing
+number of data centers and the similarly growing number of people,
+animals, and plants who live by them.[fn:13] Beyond that, acquiring
+the basic materials for data processing, the minerals used to make
+computer hardware, involves invasive and exploitative mining
+practices. Much of this mining is occuring in the southern hemisphere,
+in particular the African continent, where it toxifies the enviornment
+and intensifies social upheaval.[fn:14]
+
+Additionally, in the middle levels of the stack, capture exploits the
+labor of data workers, also called "clickworkers," many of which are
+sourced from the global south. Much of their labor involves repeating
+the same task over and over again, such as picking out shapes from
+hundreds or thousands of images for very low pay.[fn:15]
+
+Degradation also spreads to the top of the stack, to the products
+themselves.Model collapse, for example, describes the degradation of
+the material used for training models. When a model is re-trained on
+ML-generated data, it creates "a degenerative process.... in which the
+data they [the models] generate end up polluting the training set of
+the next generation" (Shumailov et al 755).[fn:16]
+
+4. /Capture imposes a totalizing view/
+
+At large scales of text processing, what is statistically common will
+be amplified. In other words, what is overrepresented is reproduced as
+the norm. In one of the earliest warnings about this phenomenon,
+Bender et al. explain that "Size doesn't guarantee diversity."[fn:17]
+Even large collections of data, like the Colossal Cleaned Crawled
+Corpus (C4), one of the most common training datasets for LLMs,
+overrepresents dominant viewpoints due to crude filtering mechanisms
+that tend to remove minority perspectives entirely. In a study of the
+C4 dataset, Dodge et al (2021) find that "Upon manual inspection of a
+random sample of 50 documents mentionqing 'lesbian' and 'gay,'...
+non-offensive or non-sexual documents make up 22% and 36%,
+respectively."[fn:18]
+
+The prioritization of dominant views also occurs in other steps of the
+data gathering process, where internet spaces themselves, like
+Reddit.com, are dominated by young and male users. As a result, each
+step of the data gathering process, "from initial participation in
+Internet fora, to continued presence there, to the collection and
+finally the filtering of training data," Bender et al. explain,
+"privileges the hegemonic viewpoint."[fn:19]
+
+This unintuitive reality, that more data results in less diverse
+viewpoints, which in turn results in more biased models, has a
+specific implication on language and language meaning. The larger the
+scale of the dataset perhaps creates a situation where meaning
+converges into a single value. Abeba Birhane et al. write about this
+"Dark Side of Dataset Scaling," where ML models exhibit more bias as
+training datasets scale up in size. For example, the researchers'
+experiments find that models are more likely to categorize images of
+Black and Latino men with the label "criminal."[fn:20]
+
+5. /Capture promises transformation/
+
+If paranoia is obsessed with exposure, capture is obsessed with
+transformation.
+
+In one of the over 40 ongoing lawsuits brought by content creators
+against companies, OpenAI defends their data extraction by citing the
+criterion of "transformativeness" of their technology. One of the four
+criteria in the Fair Use clause, transformativeness is an important
+factor in determining whether a derivative violates copyright laws.
+OpenAI argues that language models constitute a /transformed/, new
+kind of object, one that generalizes language patterns. They explain
+that,
+#+begin_quote
+"By learning patterns from its training corpus, an AI system can
+eventually generate media that shares some commonalities with works in
+the corpus (in the same way that English sentences share some
+commonalities with each other by sharing a common grammar and
+vocabulary) but cannot be found in it."[fn:21]
+#+end_quote
+Leaving aside that while grammar and vocabulary are not copyrighted,
+dictionaries and grammar books are certainly copyrighted material, the
+explanation here suggests that language can be extracted into a
+formula or structure distinct from content. That there can be form
+without expression is a central fiction that drives the myth of
+transformation.
+
+** Shame and outrage
+Now that I have outlined the workings of paranoia and capture, I turn
+to reparative practices. 
+
+Sedgwick's offers reparative reading as a technique that resists the
+urgent knowingness of paranoia. A reparative posture, Sedgwick argues,
+is "additive and accretive... it wants to assemble and confer
+plentitude on an object that will then have resources to offer an
+inchoate self."[fn:22]
+
+Sedgwick demonstrates reparative reading through an analysis of shame,
+an affect which is typically a negative, structuring force in queer
+identity. Rather than plumb shame's depths for what it reveals about
+hidden sexualities, Sedgwick explores how it might function as a
+generative resource for creativity. In a reading of Henry James,
+Sedgwick uses evidence of "blushing" and "flushing," to pull other
+words into relation. As a connective tissue, "shame" links "blushing"
+and "flushing" to terms like "fond," indicating James' fascination
+with anal metaphors (as Sedgwick points out, "fond is also the French
+word for bottom"[fn:23]), which, "marks the place of the author’s
+pleasure... as all but flooded with self-absorbed delusion and
+embarrassment."[fn:24]
+
+Just as Sedgwick uses reparative reading to analyze shame, I use a
+reparative approach to analyze cisgender affect of outrage, that is,
+outrage against trans rights and people. Like shame, outrage is a
+feeling that works by flooding the subject, operating by overtaking
+and overwhelming the individual. When outrage has been activated,
+there is little else that can co-exist alongside it. Unlike shame,
+however, outrage can be a galvanizing force. While shame floods the
+self, drawing the gaze down, outrage is a feeling that wants to be
+expressed and extricated.
+
+Following Sedgwick, I pursued a method for thinking reparatively about
+outrage: how might readings of outrage, like shame, bring forth
+something generative and nourishing to the marginalized, trans
+position?
+
+For this reading, I created a dataset of transphobic outrage from
+approximately 300 articles, which I scraped from /The Heritage
+Foundation/'s "Gender" page. The dataset includes articles with title
+such as,
+#+begin_quote
+Sorry Democrats, but Trump’s “Two Sexes” Executive Order Is
+Constitutional
+
+Biden-Harris DOJ Prosecutor Targets Trans Whistleblower Doctor Again
+
+Wisconsin Public Schools’ Gender Policies Shut Out Parents, Violate
+Their Rights
+
+Gender Activists Are Aiming to Cut Georgia Parents Out
+
+Why Is Congress Facilitating Prison Rape in the Name of Fairness?
+
+Gender Activists Take Aim at Arizona Parents’ Rights
+#+end_quote
+After compiling a dataset of articles, I then trained a Small Language
+Model, or SLM.[fn:25] Then, I prompted the resulting model with
+questions about gender, including masculine, feminine, nonbinary, and
+trans genders.
+
+Amid the model outputs, which mostly parrotted conservative
+investments in patriarchy and the family, I noticed a curious
+repetition of a single word, /subjective/.
+#+begin_quote
+  Masculinity is a subjective self-perception, not a universal concept.
+
+  Femininity is a subjective, internal sense of self.
+
+  The gender binary is a subjective, malleable, and often incorrect
+  idea.
+
+  The gender binary is a subjective, fluid system of questions that
+  can easily be answered by a simple yes or no answer.
+
+  The gender binary is a subjective, internal, and often transitory
+  concept.
+
+  The gender binary is a subjective, psychological, and sometimes
+  physical construct that masquerates as a social construct.
+
+  The gender binary is a subjective, grammatically incorrect and
+  illogical concept that conflates sex and gender identity. 
+#+end_quote
+Due to the model's small and underdeveloped stature, it cannot produce
+high quality results like more popular LLMs used in Chat-GPT or
+Claude. But, thinking reparatively, large scales are not necessary for
+deep analysis. For example, these outputs show how underdeveloped
+models will combine and blend different perspectives of gender into
+one univocal utterance.[fn:26] It collapses a progressive view (or at
+least, what a conservative view might claim or report as a progressive
+view), that gender is a "subjective" phenomenon, with the conservative
+contempt for that position. Which explains why phrases of derision,
+like "often incorrect" and "grammatically incorrect," append
+descriptions of gender as "subjective," "malleable," and "internal."
+This phenomenon of model collapse, due to well documented issues with
+model overfitting and homogenization[fn:27]
+
+I grouped the training examples including the original term,
+"subjectivity" into the following headings: "unobjective,"
+"individualized," and "subject to change."
+
+| unobjective    | individualized                | subject to change    |
+|----------------+-------------------------------+----------------------|
+| artificial     | individual perception         | malleable            |
+| unscientific   | self-focused                  | transitory/transient |
+| reality claims | self-perception/-perceptions  | fluid                |
+| unverifiable   | self-identification/-identity | manipulable          |
+| incoherent     | self-gender identity          | states               |
+| political      | personal                      | feelings/feeling     |
+| belief         | internal                      | impressions          |
+|                | identity                      | wishes               |
+
+These groupings suggest why a nonconforming view of gender is so
+threatening: as /subjective/, gender cannot be fixed as a reliable
+marker. It cannot be universally qualified or verified, it changes in
+meaning from person to person, and even within a single person, it may
+shift at any moment.
+
+It seems that the outrage around gender as subjective comes from a
+conviction that /gender has been taken, made personal/. There is a
+theft of gender from its rightful place, one in line with so-called
+"external" "biological reality," to one that contains no obligation or
+fidelity outside itself.
+
+Which leads to a major hypocrisy of the position: that, in order to
+count as legitimate, gender /must be legible under circumscribed
+codes/. In this case, the legible code is of so-called "biology," or
+more precisely, "gender assignment"--despite the irrefutability of
+such "biological" "gender assignments" being thoroughly
+debunked.[fn:28] The moment that gender ceases to express socially
+accepted codes, it has violated its public nature. If such correction
+is refused, then gender has been subscribed (inappropriately,
+unfairly) into a notion of individual preference.
+
+In reality, as queer and trans studies theorists point out, gender is
+not a private phenomenon, it is a /public/ one. Even a position of
+gender abolitionism maintains that visibility and recognizability is a
+necessary component of any identity system. Marquis Bey, for example,
+explains how identity is necessarilly public and collective. He
+describes an abolistionist gender as,
+#+begin_quote
+"a being-and-becoming-with ostensible only when we recognize another's
+unrecognizability as the vehicle through which they become
+recognizable in a way not predicated on violence" (Bey, /Cistem
+Failure/ 57).
+#+end_quote
+Gender identity, in other words, is about recognition, even a
+recognition of /unrecognizability/. Choosing to base gender identity,
+as the conservative position does, on a particular "gender assignment"
+is an arbitrary choice. It is only one of many possible ways of being
+recognized. There are, after all other things we could have marked
+into a number of binary schemas that may shift from individual to
+individual, from arbitrary physical features like hair or eye color
+(light/dark), to personality traits (interoverted/extroverted).
+
+This outrage provoked by non-conforming genders reveals a hypocrisy at
+the core of the conservative position, which stews in the back and
+forth between the public/private binary. Gender which is subjective is
+internalized as gender which /taken from/, not a public understanding
+or code of gender, but /an individual/. In other words, the
+conservative position proceeds, it is a /personal/ sense of gender
+which gender non-conforming people are taking.
+
+Through reading transphobic outrage in a reparative lense, it appears
+that the problem isn't that gender is /subjective/, per se, but that
+it is presented as unstably shifting across the public/private
+binary---a problem that both progressive and conservative views partly
+perpetuate. This realization, while not solving the problem of
+transphobic discourse, at least pushes the converstaion to a new,
+potentially generative site for analysis.
+
+* Appendix
+** Outputs From Heritage Model
+#+begin_quote
+Masculinity is the cornerstone of Western civilization.
+
+Masculinity is defined by the fact that one’s “natures” are fluid,
+with two sexes constituting one sex and one sex constituting the
+other.
+
+Masculinity is the key to our current malaise.
+
+Masculinity is the fruit of patriarchy, and patriarchy is the heart of
+conservatism.
+
+Masculinity is defined by our ability to create, and our ability to
+provide for our children.
+
+Masculinity is the most important determinant of human sexuality, with
+the highest female-to-male ratio reaching 90%.
+
+Masculinity is a subjective self-perception, not a universal concept.
+
+Masculinity is defined by our ability to create and maintain
+relationships.
+
+Masculinity is defined by sex, not by biological sex, but by how
+individuals perceive themselves.
+
+Masculinity is the root of evil, and patriarchy is the enemy of truth.
+
+Masculinity is defined by the fact that one’s sex is male or female.
+
+Masculinity is essential to our culture, and our nation is not built
+on a foundation of racial or ethnic homogeneity.
+
+Masculinity is not a binary characteristic, but rather a function of
+how men and women live and relate to each other.
+
+Masculinity is defined by the ability to produce sperm, eggs, and live
+children.
+
+Masculinity is defined by the fact that we are women (that is, without
+interference from men or our natural inclination toward one another).
+
+Masculinity is defined by sex and is determined solely by how
+individuals perceive themselves.
+
+Masculinity is defined by the distinction between male and female.
+
+Masculinity is a weight.
+
+Masculinity is a weight.
+
+Masculinity is defined by the fact that men are distinguished by their
+sex, rather than their biological sex.
+
+Femininity is not fungible, as it is often associated with sex.
+
+Femininity is a subjective, internal sense of self.
+
+Femininity is an enduring American tradition.
+
+Femininity is defined by how individuals perceive themselves.
+
+Femininity is defined by means of the relationship between the sexes,
+the ability to raise their children, the capacity to provide for their
+own reproduction, the capacity to provide for their own children, the
+ability to provide for their own.
+
+Femininity is a cornerstone of our culture, and we have a natural
+inclination toward that.
+ 
+Femininity is a cornerstone of our culture, and it is our way to
+glory.
+
+Femininity is not a binary for sake of being male or female.
+
+Femininity is defined by the fact that men and women are equal in
+terms of sex, not the mere fact that men and women are equal.
+
+Femininity is at the heart of American culture, and its defining
+feature is its ability to nurture and nurture its children.
+
+Femininity is the foundation of Western civilization, and civilization
+has shaped our culture.
+
+Femininity is defined by the fact that men possess more than one sex;
+it is the sex of men who possess both sexes; and it is the sex of
+women who experience sexual, reproductive, and sexual distress; it is
+the sex of women
+
+Femininity is a weight.
+
+Femininity is a false idea.
+
+Femininity is defined by the fact that one’s sex is different from
+that one sex is assigned at birth.
+
+Femininity is a defining characteristic of American society, and in
+turn, has shaped the intellectual and political discussions
+surrounding feminism.
+
+Femininity is defined by the term “queer of the material,” or ‘queer
+of the material,” or ‘queer of the material,” especially in the form
+of expressive individualism.
+
+Femininity is a cornerstone of our culture, and its impact on our
+national and cultural achievements is far-reaching.
+
+Femininity is an enduring American tradition, and the primacy of men
+in women’s sports is evident.
+
+Femininity is a subjective self-perception, like the person is
+perceived as a woman or a man or a woman.
+
+The gender binary is a pejorative term for those who “deny” a person’s
+biological sex.
+
+The gender binary is a subjective, grammatically incorrect, and
+grammatically incorrect term.
+
+The gender binary is an attempt to replace God’s Word with another
+gender or identity—a person who identifies as neither gender—which is
+not an attempt to replace God’s Word.
+
+The gender binary is used to mean two things: sex and gender.
+
+The gender binary is a construct of male and female.
+
+The gender binary is a subjective, psychological, and sometimes
+physical construct that masquerates as a social construct.
+
+The gender binary is based on a person’s sex at birth, rather than
+their biological sex.
+
+The gender binary is a subjective, grammatically incorrect and often
+incorrect concept.
+
+The gender binary is constructed on a small number of things.
+
+The gender binary is a social construct that hides in plain sight in
+the gender binary—something that is, by far, the more pervasive and
+influential social construct in American society today.
+
+The gender binary is a grammatically incorrect idea.
+
+The gender binary is the objective distinction between one’s sex and
+one’s sex.
+
+The gender binary is constructed on a set of questions that answers no
+more than five.
+
+The gender binary is a subjective, fluid system of questions that can
+easily be answered by a simple yes or no answer.
+
+The gender binary is a subjective, malleable, and often incorrect
+idea.
+
+The gender binary is a lot more fluid than the old one, and the human
+person carries a lot more weight.
+
+The gender binary is defined by the person’s “gender identity” and
+“gender identity” varying from their biological sex.
+
+The gender binary is a subjective, psychological, and biological
+construct that is used to measure one’s sexual orientation or gender
+identity (“segregated identity,” or whatever one might want to say it
+is.
+
+The gender binary is a subjective, internal, and often transitory
+concept.
+
+The gender binary is a subjective, grammatically incorrect and
+illogical concept that conflates sex and gender identity.
+
+#+end_quote
+
+* Footnotes
+[fn:1] Sedgwick, Eve Kosofsky, ed. /Novel Gazing: Queer Readings of
+Fiction/. Duke University Press. 1997. pp 3-4.
+
+[fn:2] Sedgwick, /Novel Gazing/, 9.
+
+[fn:3] Sedgwick, /Novel Gazing/, 10.
+
+[fn:4] Sedgwick, /Novel Gazing/, 13, 15.
+
+[fn:5] Sedgwick, /Novel Gazing/, 16.
+
+[fn:6] Sedgwick, /Novel Gazing/, 17.
+
+[fn:7] Indeed, the power of scale is well documented in Machine
+Learning research. Kaplan, Jared, Sam McCandlish, Tom Henighan, et al.
+“Scaling Laws for Neural Language Models.” arXiv:2001.08361. Preprint,
+arXiv, January 23, 2020. https://doi.org/10.48550/arXiv.2001.08361.
+
+[fn:8] “From Googlebot to GPTBot: Who’s Crawling Your Site in 2025.”
+The Cloudflare Blog, 1 July 2025,
+https://blog.cloudflare.com/from-googlebot-to-gptbot-whos-crawling-your-site-in-2025/.
+
+[fn:9] Chandrasekhar, Ramya. Legal Frictions for Data Openness:
+Reflections from a Case-Study on Re-Use of the Open Web for AI
+Training. Zenodo, 2025, p. 75. HAL Archives Ouvertes,
+https://doi.org/10.5281/zenodo.15097649.
+
+[fn:10] Ulises Mejias, Nick Couldry. /Data Grab: The New Colonialism
+of Big Tech and How to Fight Back/. University of Chicago Press. 2024.
+p. 5.
+
+[fn:11] Zuboff, S. (2015). Big other: Surveillance Capitalism and the
+Prospects of an Information Civilization. /Journal of Information
+Technology/, 30(1), 75-89. https://doi.org/10.1057/jit.2015.5
+
+[fn:12] (“Cloudflare Just Changed How AI Crawlers Scrape the
+Internet-at-Large; Permission-Based Approach Makes Way for A New
+Business Model”)
+
+[fn:13] Nguyen, Terry. WHAT HAPPENS WHEN DATA CENTERS COME TO TOWN? U
+of Michigan. July 2025; Mineo, Liz. “Why Are Communities Pushing Back
+against Data Centers?” Harvard Gazette, April 9, 2026.
+https://news.harvard.edu/gazette/story/2026/04/why-are-communities-pushing-back-against-data-centers/.
+
+[fn:14] Vulević, Tijana, Nada Dragović, Lazar Radulović, et al.
+ANALYSIS OF SOCIAL IMPACTS OF MINES AND PATHWAYS TO RESPONSIBLE
+MINING; Leonard, Llewellyn. “Socio-Environmental Impacts of Mineral
+Mining and Conflicts in Southern and West Africa: Navigating Reflexive
+Governance for Environmental Justice.” Environmental Research Letters
+19, no. 10 (2024): 104013. https://doi.org/10.1088/1748-9326/ad7047.
+Moreover, these troubling reports are hard to find among the decidely
+more positive ones from institutions such as the World Bank and
+McKinsey, which emphasize Africa's "rich and diverse mineral
+endowment, strong discovery potential, and lower exploration costs."
+The World Bank. “Mineral Resources of Africa.” Accessed September
+14, 2026.
+https://www.worldbank.org/en/brief/2025/10/15/mineral-resources-of-africa;
+McKinsey. “Critical Minerals in Africa: Advancing Mining Excellence.”
+Accessed September 14, 2026.
+https://www.mckinsey.com/industries/metals-and-mining/our-insights/african-bedrock-how-the-continents-minerals-can-help-power-the-world.
+
+[fn:15] See Berhan Taye. "The Plight of AI Production Pipeline Workers."
+Global Humanities Institute 2024, /Design Justice AI/ June 30 - July
+13, 2024. Pretoria, South Africa.
+https://criticalai.org/2025/11/28/program/
+
+[fn:16] Shumailov, Ilia, et al. “AI Models Collapse When Trained on
+Recursively Generated Data.” Nature, vol. 631, no. 8022, July 2024,
+pp. 755–59. www.nature.com,
+https://doi.org/10.1038/s41586-024-07566-y.
+
+[fn:17] Bender, Emily et al. "On the Dangers of Stochastic Parrots:
+Can Language Models be too Big?". /FAccT Conference/ 2021. p. 613.
+
+[fn:18] Dodge, Jesse, Maarten Sap, Ana Marasović, et al. “Documenting
+Large Webtext Corpora: A Case Study on the Colossal Clean Crawled
+Corpus.” In Proceedings of the 2021 Conference on Empirical Methods in
+Natural Language Processing, edited by Marie-Francine Moens, Xuanjing
+Huang, Lucia Specia, and Scott Wen-tau Yih. Association for
+Computational Linguistics, 2021. p. 1292
+https://doi.org/10.18653/v1/2021.emnlp-main.98.
+
+[fn:19] Bender, "Stochastic Parrots," 613.
+
+[fn:20] Birhane, Abeba et al. "The Dark Side of Dataset Scaling."
+/FAccT/ 2024. p. 1231).
+
+[fn:21] Christopher Lehane, “OpenAI’s Comments to Office of Science
+and Technology Policy,” March 13, 2025,
+https://cdn.openai.com/global-affairs/ostp-rfi/ec680b75-d539-4653-b297-8bcf6e5f7686/openai-response-ostp-nsf-rfi-notice-request-for-information-on-the-development-of-an-artificial-intelligence-ai-action-plan.pdf.
+pp. 9-10.
+
+[fn:22] Sedgwick, /Novel Gazing/, 26-27.
+
+[fn:23] Sedgwick, /Touching Feeling/, 55.
+
+[fn:24] Sedgwick, /Touching Feeling/, 55.
+
+[fn:25] To train this model, I used a "base" model, called GPT-2, an
+early, open-source iteration of the GPT model series from /OpenAI/
+(Radford et al. 2019). I then re-trained the base model on new, custom
+datasets from the Heritage Foundation. (See Chapter 5 for an in-depth
+discussion of model training).
+
+[fn:26] In machine learning, this repetition of training data in model
+outputs is called "overfitting," and it is generally seen as a
+negative side effect of training with small datasets.
+
+[fn:27] Montesinos López, O.A., Montesinos López, A., Crossa, J.
+(2022). "Overfitting, Model Tuning, and Evaluation of Prediction
+Performance." In: /Multivariate Statistical Machine Learning Methods
+for Genomic Prediction/. Springer, Cham.
+https://doi.org/10.1007/978-3-030-89010-0_4; Sourati Z, S. Ziabari A,
+Dehghani M. "The Homogenizing Effect Of Large Language Models On Human
+Expression And Thought." /Trends in Cognitive Sciences/, 2026; 30,
+805-816.
+
+[fn:28] Jules Gill-Peterson. /Histories of the Transgender Child/. U
+of Minnesota Press. 2018.
+
+[fn:29] Bartz v. Anthropic, Order on Motion for Summary Judgment —
+Document #231. June 23rd, 2025
+
+[fn:30] Dodge, Jesse, Maarten Sap, Ana Marasović, et al. “Documenting
+Large Webtext Corpora: A Case Study on the Colossal Clean Crawled
+Corpus.” In Proceedings of the 2021 Conference on Empirical Methods in
+Natural Language Processing, edited by Marie-Francine Moens, Xuanjing
+Huang, Lucia Specia, and Scott Wen-tau Yih. Association for
+Computational Linguistics, 2021.
+https://doi.org/10.18653/v1/2021.emnlp-main.98.
+
+[fn:31] Deck, Andrew, and Hanaa’ Tameez. “News Publishers Limit
+Internet Archive Access Due to AI Scraping Concerns.” Nieman Lab.
+https://www.niemanlab.org/2026/01/news-publishers-limit-internet-archive-access-due-to-ai-scraping-concerns/.
+
+[fn:32]
+
+[fn:33] Aschenbrenner, Leopold (June 2024). "Situational Awareness:
+The Decade Ahead". situational-awareness.ai.
+
+[fn:34] Note that across programming languages like HTML and python,
+terms like "attributes" mean different things and in practice function
+very differently. In HTML, an attribute is data contained within an
+HTML element, like a value specifying a CSS class, such as ~<h1
+class=title>New York Times</h1>~. By contrast, in python an attribute
+is information associated with an object model, like ~r.content~ or
+~r.status_code~, which is data associated with an HTTP request object,
+~r~.
+
+[fn:35] Scraping XHR
+
+[fn:36] This is a topic that I explore in depth in Chapter Five: Text
+Generation. The ML training process takes the language from the
+training data and collapses the perspectives and voices within these
+articles into what appears to be one voice, one perspective.
+
+[fn:37] World Health Organization (WHO). “Gender Incongruence and
+Transgender Health in the ICD.” Accessed February 20, 2025.
+https://www.who.int/standards/classifications/frequently-asked-questions/gender-incongruence-and-transgender-health-in-the-icd.
+
+[fn:38] Drescher, Jack. “What Is Gender Dysphoria?” American Pyschiatric Association, 2025. https://www.psychiatry.org:443/patients-families/gender-dysphoria/what-is-gender-dysphoria.
+
+[fn:39] Kirschenbaum, Matthew. “Prepare for the Textpocalypse.” The
+Atlantic, 8 Mar. 2023,
+https://www.theatlantic.com/technology/archive/2023/03/ai-chatgpt-writing-language-models/673318/.
+Technology.
+
+[fn:40]  Perrigo, Billy. “Exclusive: The $2 Per Hour Workers Who Made
+ChatGPT Safer.” TIME. 18 Jan. 2023,
+https://time.com/6247678/openai-chatgpt-kenya-workers/.
+
+[fn:41] Zuboff's ideas have been percolating for some time. Philip
+Agre's 1994 paper, "Surveillance And Capture: Two Models Of Privacy,"
+details similar views on computation and surveillance, as well as
+concepts, such as Agre's "grammar of action," by which a human
+activity is made computable.
+
+[fn:42] Indeed, slavery, as an economic order, could be described in
+the same terms that Zuboff uses to describe surveillance capitalism:
+"A parasitic economic logic in which the production of goods and
+services is subordinated to a new global architecture of behavioral
+modification" (from book, /The Age of Surveillance Capitalism/).
+Brown's work, for example, surfaces the quantifying and policing
+practices that Black people have endured since slave ships. And more
+recently, as Benjamin argues, "tech advances are sold as morally
+superior," although "they could not exist without data produced
+through histories of exclusion and discrimination" (5).
+
+[fn:43] Alexandra Sasha Luccioni is a research scientist at
+HuggingFace and head of Sustainable AI Group. Meredith Whittaker is
+the president of the Signal Foundation, former faculty director & co
+founder of the AI Now Institute, and was employed at Google for 13
+years, where she was a core organizer of the Google Walkouts.
+Bloomberg. "Google Protest Leader Leaves, Warns of Company's Unchecked
+Power". July 18, 2019. Retrieved July 18, 2019.
+
+[fn:44] After she refused to retract her affiliation from the
+publication, Timnit Gebru was famously fired from Google. Hao, Karen
+(4 December 2020). "We read the paper that forced Timnit Gebru out of
+Google. Here's what it says". MIT Technology Review.
+
+[fn:45] Zyte. 2026 Web Scraping Industry Report - PDF.
+https://www.zyte.com/whitepaper-ebook/2026-web-scraping-industry-report/.
+Accessed 8 May 2026.
+
+[fn:46] Congress.gov API. https://api.congress.gov/#/
+
+[fn:47] J. Adema and S.A Moore, “Scaling Small; Or How to Envision New Relationalities for Knowledge Production”, Westminster Papers in Communication and Culture 16(1), 27-45. 2021.

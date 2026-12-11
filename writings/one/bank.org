@@ -1,5 +1,70 @@
 * bank
+** HTML
+Below is an example some the HTML code on the "gender" topic page from
+/The Heritage Foundation/, on ~https://Heritage.org/gender~. This
+section of the page shows the first three articles listed under the
+"gender" topic.
+#+begin_src html
+  <a href="/gender/commentary/feminists-want-choice-only-when-it-the-right-one" class="result-card__title js-hover-target" title="article link">
+    Feminists Want Choice, but Only When It Is the Right One
+  </a>
+
+  <a href="/staff/jess-hamilton" class="result-card__link" title="article link"><span>
+      Jess Hamilton
+    </span>
+  </a><p class="result-card__date"><span>Aug 24, 2026</span>3 min
+  read</p>
+  <a href="/gender/commentary/the-quiet-way-gender-ideology-reaches-children"
+  class="result-card__title js-hover-target" title="article link">The
+  Quiet Way Gender Ideology Reaches Children</a>
+  <p class="result-card__date"><span>Jul 29, 2026</span>   3 min read</p>
+
+  <p class="result-card__eyebrow">First Principles</p>
+  <a href="/gender/report/title-ixs-failed-experiment-why-accommodating-sex-differences-beats-engineered-parity"
+  title="heritage report" class="result-card__title
+  js-hover-target">Accommodating Sex Differences Beats Engineered
+  Parity</a>
+	    <a href="/staff/scott-yenor-phd" class="result-card__link">        <span>Scott  Yenor, PhD</span>
+	</a>                      
+      <p class="result-card__date"><span>Jul 8, 2026</span>   42 min read
+  </p>
+  <a href="/defense/commentary/military-effectiveness-should-be-determined-the-war-department-not-judges"
+  class="result-card__title js-hover-target" title="article
+  link">Military Effectiveness Should Be Determined by The War
+  Department Not Judges</a>
+  <p class="result-card__date"><span>Jun 29, 2026</span>   4 min read </p>
+#+end_src
+HTML, HypterText Markup Language, is famously difficult to read. It
+consists of clunky looking componenets called "tags," wrapped in ~<~
+and ~>~ symbols, which contain intstructions on how to display
+elements like text and images on a page. The HTML tags themselves wrap
+a bit of text, like the title "Feminists Want Choice, but Only When It
+Is the Right One," with instructions on where and how to display the
+title.
+** vulnerability 
+Wendy Chun writes that, "A certain loss of control drives
+communication, drives our using" (76) - there is always a give and
+take when information is put out there.
+
+In what ways does text capture make people vulnerable? Is there
+anything that is opened up by this vulnerabilty?
+
+** scaling small
+Reparative reading resists the logic of scaled-up capture by taking
+/scaling down/ as a strategy. It purposefully cultivates smaller
+datasets where, unlike the indiscriminate text capture, choice
+determines what kind of reading will be done.
+
 ** Sedgwick
+
+*** reparative reading, exposes “the ways selves and communities succeed in extracting
+sustenance from the objects of a culture—-even of a culture whose
+avowed desire has often been not to sustain them” (Touching Feeling
+151).
+*** paranoia /places its faith in exposure/. She writes, "paraonoia... acts as
+though its work would be accomplished if it could [would] finally,
+this time, somehow get its story known [distribute its riches]"
+(/Novel Gazing/ 17).
 *** critique of Butler
 In the influential final pages of Gender Trouble, for example, Butler
 offers a programmatic argument in favor of demystification as "the
@@ -65,12 +130,12 @@ panic... the 'figuration' that had to be abjected from modernist
 self-reflexive abstraction was not the figuration of figurality
 itself, but, rather, that represented in a very particular body, the
 desired male body" (/Epistemology/, 167).
-*** "for someone to have an unmystified, angry view of large and
-genuinely systemic oppressions does not /instrinsically/ or
-/necessarily/ enjoin on that person any specific train of
-epistemological or narrative consequences" (/Novel Gazing/ 4).
-  
 *** strong theory, however, can hide the reparative
+ Strong theory, Sedgwick explains, "would seem to grow like a crystal
+  in a hypersaturated solution, blotting out any sense of the
+  possibility of alternative ways of understanding /or/ things to
+  understand" (/Novel Gazing/ 10-11).
+  
 - strong theory, however, can contain elements of reparative.
   - "But who reads The Novel and the Police to find out whether its
     main argument is true? In this case, as also frequently in the
@@ -80,6 +145,15 @@ epistemological or narrative consequences" (/Novel Gazing/ 4).
     nuance, attitude, worldly observation, performative paradox,
     aggression, tenderness, wit, inventive reading, obiter dicta, and
     writerly panache" (/Novel Gazing/ 14).
+*** Paranoid reading is an affective stance that structures critical
+analysis. Paranoia is first defined by Sedgwick in her introduction to
+a 1997 book of essays, /Novel Gazing: Queer Readings of Fiction/. In
+the introduction, Sedgwick explains that the essays "reflect a
+distance from those master-figures or master-discourses," by which she
+means New Historicist work that is directly indebted to "Marx,
+Nietzsche, and Freud" (/Novel Gazing/ 2). Critical indebted to these
+writers, pursues a logic of demystification and exposure, which seeks
+to reveal the hidden realities of oppression. what Sedgwick calls. 
 *** on hope
 Hope is a means for putting even traumatic things together
 reparatively.
@@ -221,6 +295,115 @@ How Morocco’s Diaspora Became the Team’s Driving Force
 #+end_src
 
 Anything else to say about HTTP?
+*** bypassing blockers: manipulating the URL
+When dealing with a single website, there is always a work around.
+
+Some pages on a website may block bots, while others do not. For
+example, the homepage and search results on ~congress.gov~ blocks all
+bots, unless the page is accessed through a ghost browser. But even
+without a ghost browser, some pages on the ~congress.gov~ server can
+be scraped, if one knows how to access them.
+
+For example, the full text of congressional bills, which are not
+available through the officiall ~congress.gov API~,[fn:1] may be
+accessed by reverse engineering the bill URL. The bill URL for
+H.R.1927, the "End Taxpayer Funding of Gender Experimentation Act of
+2021," proposed by the 117th Congress (2021-2022) can be accessed
+at the address below.
+
+#+begin_src
+  https://www.congress.gov/bill/117th-congress/house-bill/1927
+#+end_src
+
+While the full text of this bill (which is under the "text" tab of the
+page) cannot be accessed without a ghost browser, it is also stored in
+another page on ~congress.gov~.
+
+#+begin_src
+  https://www.congress.gov/117/bills/hr1927/BILLS-117hr1927ih.htm
+#+end_src
+
+The path of the URL is ~/117/bills/hr1927/BILLS-117hr1927ih.html~, in
+constrast to the one above, which is
+~/bill/117th-congress/house-bill/1927~. This ~/117~ path, unlike the
+~/bill~ one, can be scraped using traditional means.
+
+#+begin_src python
+  r = requests.get("https://www.congress.gov/117/bills/hr1927/BILLS-117hr1927ih.htm")
+#+end_src
+
+The contents of the request contain the following text, showing the
+header of the bill.
+
+#+begin_src
+<html><body><pre>
+[Congressional Bills 117th Congress]
+[From the U.S. Government Publishing Office]
+[H.R. 1927 Introduced in House (IH)]
+
+&lt;DOC&gt;
+
+
+
+
+
+
+117th CONGRESS
+  1st Session
+                                H. R. 1927
+
+To prohibit taxpayer-funded gender reassignment medical interventions, 
+                        and for other purposes.
+#+end_src
+
+This URL has valuable information that would enable one to scrape data
+from more bills. With access to another URL for comparison, the a
+formula for crafting more URLs could be reverse engineered.
+
+For example, a URL for a different bill, H.R. 8731, "Protect
+Children's Innocence Act," also from the 117th congress (2021-2022)
+has a similar path to the former bill. Looking at both URLs side by
+side displays a pattern in the path's logic.
+
+#+begin_src
+  https://www.congress.gov/117/bills/hr8731/BILLS-117hr8731ih.htm
+  https://www.congress.gov/117/bills/hr1927/BILLS-117hr1927ih.htm  
+#+end_src
+
+The differences between the two URLs reveals that the bill number,
+~8731~ and ~1927~ is the only element that changes. With that
+knowledge, and with a list of relevant bill numbers (either downloaded
+from ~congress.gov~ search results or via the API), one can reverse
+engineer many---hundreds, in this case---of URLs for scraping. 
+
+#+begin_src
+https://www.congress.gov/117/bills/hr1927/BILLS-117hr1927ih.htm
+https://www.congress.gov/117/bills/hr8731/BILLS-117hr8731ih.htm
+https://www.congress.gov/117/bills/hr5/BILLS-117hr5ih.htm
+https://www.congress.gov/117/bills/hr7684/BILLS-117hr7684ih.htm
+https://www.congress.gov/117/bills/hr1475/BILLS-117hr1475ih.htm
+https://www.congress.gov/117/bills/hr8170/BILLS-117hr8170ih.htm
+https://www.congress.gov/117/bills/hr2695/BILLS-117hr2695ih.htm
+https://www.congress.gov/117/bills/hr9497/BILLS-117hr9497ih.htm
+https://www.congress.gov/117/bills/hr4176/BILLS-117hr4176ih.htm
+https://www.congress.gov/117/bills/hr5744/BILLS-117hr5744ih.htm
+#+end_src
+
+Below is a function that passes a list of bill numbers into an
+algorithm that plugs the number into the URL and scrapes it. The
+resulting dataset contains the text for 688 individual bills.
+
+#+begin_src python
+  def scrape_bill_text(bill_numbers):
+    bills_text = []
+    for number in bill_numbers:
+        url = (f''https://www.congress.gov/117/bills/hr{number}/BILLS-117hr{number}ih.htm)
+        response = requests.get(url)
+        content = response.content
+        bills_text.append(content)
+    return bills_text
+#+end_src
+
 ** abigail shrier, irreversable damage
 A book by Abigail Shrier, called "Irreversible Damage: The Transgender
 Craze Seducing Our Daughters" argues is that minors, who do not know
@@ -321,7 +504,18 @@ with close reading, can bring to the surface. Rather than aim for
 objectivity, then, this methodology locates sites of overlap within
 tension and conflict. 
 
-** circular relationship between investment and acquisition
+** critique of ML
+*** More data means more training examples, which results in
+higher-quality systems that make better predictions.[fn:8]
+Unfortunately, as AI Ethics researchers have been pointing out for
+years, more data means more problems. Their prescient paper, released
+the year before ChatGPT came out, "The Dangers of Stochastic Parrots:
+Can Language Models Be Too Big?🦜" (2021), posed the problem directly
+in the title: /Can language models be too big?/.[fn:9] The answer, it
+turns out, is yes, with large model sizes (even in 2021, the era of
+GPT-3), creating issues with environmental and data sustainability,
+discussed in more detail in point #3 below.
+*** circular relationship between investment and acquisition
 Like with the Zyte report, there is a cycle here in which increasing
 data and AI technology feed each other. This cycle manifests in real
 circular relationships between companies, where AI companies who have
@@ -332,7 +526,7 @@ who in turn are responsible for majority of the investment into the AI
 companies. As the authors point out, “These circular investment deals
 can blur the boundary between 'investment' and 'acquisition'".
 (Varoquaux et al 8).
-** maniacal obsession with more:
+*** maniacal obsession with more:
 Situational Awareness hedge fund founded by Leopold Aschenbrenner,
 named after the 165-page "Situational Awareness: The Decade Ahead"
 essay by Aschenbrenner,[fn:12] which announces that "The most
@@ -360,7 +554,7 @@ The AGI race has begun. (Aschenbrenner, "Situational Awareness")
 
 For anybody that has been to San Francisco, the future is bleak. 
 
-** centralizing power
+*** centralizing power
 LLMs also centralize power, where only the handful of richest tech
 companies can afford to buy the infrastructrure needed to train the
 models. As a result, the interests of those companies will drive
@@ -369,7 +563,7 @@ size. Varoquaux et al point out that the emphasis on scale
 "exacerbates a concentration of power, which centralizes
 decision-making in the hands of a few actors while threatening to
 disempower others" ([Varoquaux et al., 2025, p. 1).
-** copyright cases
+*** copyright cases
 - argue that transformative use protects them copyright, makes their
   use "fair"
 
@@ -399,7 +593,7 @@ another, was its own use — and not a transformative one" (19).
 
 When human-generated content is treated as feed for training data,
 then human labor itself is degraded.
-** abundance
+*** abundance
 Language of the tech CEOs themselves, which draw on the language of
 abundance, in the written statements and spoken interviews. Even
 statements that seem to have differing messages, such as Sam Altman's
@@ -416,7 +610,28 @@ https://blog.samaltman.com/abundant-intelligence. Zuckerberg, Mark.
 We Must Pace the Frontier, September 2026:
 https://darioamodei.com/post/we-must-pace-the-frontier
 
-** OpenAI on democracy, freedom, learning, fair use
+*** zuboff's informate
+While, I argue, the logic of accumulation and surveillance capitalism
+has existed for centuries, there is an emergent effect which seems
+specific to digital contexts.[fn:8] Zuboff describes this effect with
+the term "informate":
+#+begin_quote
+when it comes to information technology, automation simultaneously
+generates information that provides a deeper level of transparency to
+activities that had been either partially or completely opaque. It not
+only imposes information (in the form of programmed instructions), but
+it also produces information... This produces action linked to a
+reﬂexive voice, as computer mediation symbolically renders events,
+objects, and processes that become visible, knowable, and shareable in
+a new way. (76)
+#+end_quote
+"Informate" describes this tendency of computer mediated action to
+create byproducts of information that were previously inaccessible,
+even unimaginable.[fn:9] According to Zuboff, this tendency turns all
+digital data "electronic text"--text which is ripe for extraction via
+reading. When computers automate action, they create new texts, like
+foam rising from a boiling pot.
+*** OpenAI on democracy, freedom, learning, fair use
 On March 13, 2025, the company OpenAI responded to the call
 for AI policy recommendations from the White House Office of Science
 and Technology Policy (OSTP).
@@ -490,3 +705,118 @@ the service of making the US policy effectively more like that of
 China's. The autocratic qualities of the PRC, which allows it to
 develop its AI free of regulation and copyright considerations, is
 exactly what the US is asking for in this proposal.
+** original close reading
+What would a view of gender as superreal, luxuriating, and protean
+open up? In this perspective, gender transcends the material world and
+exists in something like an extraterrestrial, superreal, platonic
+realm of forms, of which its earthly manifestations can only be
+copies, which can only figure incoherently. It heaps its riches
+internally, so that the gendered being dilates wihtin an exquisite,
+self-amplifying self-awareness. It is something which cannot be
+tracked, cannot be caught, but like a snake it slithers and hides,
+only leaving a trace with the shedding of its skin.
+
+These terms indicate just why a nonconforming view of gender is so
+threatening: as /subjective/, gender cannot be /fixed/ as a reliable
+marker. It cannot be universally qualified or verified, it changes in
+meaning from person to person, and even within a single person, it may
+shift at any moment.
+
+Which leads to the cause of the outrage---gender as subjective is
+/gender that has been taken/. There is a theft of gender from its
+rightful place, which is in line with so-called "biological reality."
+The /Heritage/ position, in other words, is organized around outrage
+at this theft of gender from the public into the private.
+
+Which leads to the major hypocrisy of the position: that gender
+belongs to a person insofar as it is legible to others under the
+circumscribed codes.
+
+Additionally, it is simply not true. In reality, gender as subjective
+is not a private phenomenon, it is a public one. Marquis Bey, a
+self-described gender abolitionist, explains how freeform gender is
+necessarilly collective:
+#+begin_quote
+"a being-and-becoming-with ostensible only when we recognize another's
+unrecognizability as the vehicle through which they become
+recognizable in a way not predicated on violence" (Bey, /Cistem
+Failure/ 57).
+#+end_quote
+Which begs the question, if gender belongs to everyone, why is it
+taken it so personally?
+
+There are, after all other things we could have marked into a number
+of binary schemas that may shift from individual to individual.
+#+begin_quote
+eye color (light/dark)
+
+hair color (light/dark, solid/mixed)
+
+body type (short/tall, slim/thick)
+
+personality preference (extroverted/introverted)
+
+mobility preference (energetic/lethargic)
+
+mental preference (high/low)
+
+humor preference (high/low) 
+
+power preference (dominant/submissive)
+#+end_quote
+These range from physical, so-called "biological" traits, to
+psychology, to personality. Some of these easily map to existing
+gender binary (feminine/masculine), and for others, it is an open
+question.
+
+Choosing to base gender identity on an particular, genital aspect of
+"bioligical reality" is arbitrary. It is only one of many possible
+kinds of legibility.
+** words associated with subjectivity
+#+begin_quote
+artificial
+
+unscientific
+
+reality claims
+
+unverifiable
+
+incoherent
+
+political
+
+belief
+
+individual perception
+
+self-focused
+
+self-perception/-perceptions
+
+self-identification/-identifications
+
+self-gender identity
+
+personal
+
+internal
+
+identity
+
+malleable
+
+transitory/transient
+
+fluid
+
+manipulable
+
+states
+
+feelings
+
+impressions
+
+wishes
+#+end_quote

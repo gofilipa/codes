@@ -1,4 +1,452 @@
 * introduction
+** TODO components:
+- [ ] an opener that puts the problematics of queerness and technology
+  into play.
+  - a court case, bostock? Transgender is protected because
+    civil rights act protects sex. 
+    - It uses a law to protect sex now used to protect gender. But are
+      they the same kind of thing? Can the rules used to protect all
+      of the attributes like sex, race, class be also used to protect
+      gender?
+    - thinking about mechanism of repetition:
+      - Kavanaugh is saying that we don’t make the rules, we just
+        follow them. This is patriarchy in its essence. 
+  - ROGD
+    - queerness: the idea that transness can be contagious
+    - technology: addiction, spreading through internet
+- [ ] literature review of Queer DH:
+  - Keilty et al.
+  - Bo Ruberg
+  - Jacob Gaboury
+  - McKinney
+  - Guyan
+- [ ] literature review of DH:
+  - Posner
+  - Klein
+  - Walsh
+  - "Critical Infrastructure Studies and DH"
+  - "Computational Humanities"
+- [ ] literature review of Queer Studies/Trans Studies
+  - Duggan's talk
+  - GLQ
+  - TSQ
+- [ ] constraints overview
+- [ ] chapter overview
+
+** draft
+*** hook
+
+*** argument
+Language technologies reduce language complexity to make it
+computable. Words are removed from their original context, cleaned and
+standardized, so that they can be stored and analyzed at scale. These
+increasingly automated processes encode dominant logics and extractive
+incentives onto language data, creating well-documented issues with
+data sovereignty, privacy, and most recently, bias, as current AI
+tools demonstrate.
+
+This book breaks open and re-works technologies for analyzing language
+about sex, gender and sexuality. It takes a close look into
+technologies like web scraping, text analysis, machine learning, among
+others. Then, drawing from concepts in Queer Studies and related
+fields, it re-works these technologies into new analytical
+methodologies that open up, rather than reduce, novel readings of
+language data.
+
+Each of the five chapters considers a different technology for working
+with language. For that technology, the chapter identifies a technical
+constraint that reduces or flattens language meaning. For example,
+chapter 2, "Text Analysis," explores the technology of quantitative
+text analysis, and within that technology, the constraint of
+iteration: a logic of repetition in which text analysis programs
+execute the same action across large collections of text, one word at
+a time. This constraint, which allows quantitative text analysis to
+clean and regularize texts en masse, suppresses minor details in
+language forms in favor of the most frequent textual patterns. The
+chapter then takes Judith Butler’s concept of Gender Performativity,
+which describes gender as a social and behavioral phenomenon that
+becomes intelligible through habit or repetition, to re-work
+computational iteration into a new text analysis practice for studying
+subtle gender markers and descriptions in language. Unlike typical
+text analysis projects, which prioritize dominant semantic patterns
+and relationships, this new methodology uses quantification to
+surface the idiosyncracies and nuances in language meaning.'
+
+
+
+Digital media abstracts complex elements of queer identity, desire,
+and experience in text into possibilities for formal analysis.
+
+This project examines how digital media and formats constrain textual
+expressions of sex, sexuality, and gender. Then, I explore how these
+constraints might engage theories of power and modes of resistance
+from the field of Queer Studies.
+
+*** technology
+**** demystifying the black box
+Language technologies are increasingly black-boxed and automated. This
+book offers a blueprint for how language technologies work from the
+inside. It examines a "stack" of language technologies that progress
+from preliminary to advanced, from gathering language data, to
+cleaning and processing it, to visualizing and displaying it. 
+
+This scaffolded approach progressively builds a knowledge base over
+the course of the book. Through exposure to the logics of
+computational procedures, readers from various disciplinary background
+learn technical strategies to re-work the all but inevitable language
+technologies that proliferate around them.
+
+*** close reading
+In response to the reviewer's comment about the close reading
+methodology working against the book's larger goal of introducing to
+digital tools: I actually see the two of them working in tandem.
+
+Close reading is the means for introducing digital tools, making them
+legible in a Literary Studies register. The book applies close reading
+to examine the inner workings of digital processes, to excavate how
+these processes work on the level of technological mechanism. It then
+seeks analogues for their mechanisms from the field of Queer Studies,
+which is rich with strategies for destabilizing, resisting and
+co-opting authoritative and delimiting structures. It applies these
+strategies from Queer Studies as conceptual /tools/ for technical
+experimentation---using them to re-work constraining mechanisms into
+new methodologies that open up novel readings of language data.
+
+I am inspired by Matthew Kirschenbaum's approach in his book,
+/Mechanisms: New Media And The Forensic Imagination/. In that book,
+Kirschenbaum offers deep readings of computer hardware, like the hard
+drive and the floppy disk, to the level of nanoscale. I studied with
+Kirschenbaum during my MA at U of Maryland, and he advised me on the
+first digital project that I ever created. I see my own methodology as
+expanding his literary approach for close reading digital phenomena
+into the realm of Queer Studies.
+
+*** DH review
+
+*** Queer review
+
+*** Queer DH review
+This work lies at the intersection of Digital Humanities (DH) and
+Queer Studies, in an emerging field called Queer DH. While much of DH
+scholarship is driven by what Stephen Ramsay describes as “the
+heightened objectivity made possible by the machine,” that is,
+social science methodologies that seek to test hypotheses and verify
+results, Queer DH emphasizes instead how digital tools and methods
+might productively complicate the stability and legibility of
+knowledge (x). In doing so, Queer DH projects generally take one of
+two approaches: the first imagines alternative digital tools that
+reflect the complexity and nuances of real-world objects and
+phenomena, while the second approach deconstructs and critiques
+existing tools, maintaining that queerness is inherent to
+computational logic.
+
+The first approach often consists of speculative or critical making
+projects that do not work in a functional sense. Rather, these
+projects problematize the technological forms and formats, like data
+structures, programming logics, and interfaces, of technical objects.
+For example, Zach Blas and micha cárdenas’s computer program,
+transCoder, contains programming functions inspired by Queer Theory,
+such as the “destabilizationLoop,” which “breaks apart any
+process that acts as a continuously iterating power,” and
+“nonteleo()” which “strips any program of a goal-oriented result”
+(“libraries.txt”). This project explores how a “cultural layer of
+queerness… acts upon and mutates mutually with the computer layer of
+algorithms, binary logic, data structures, code, software, and
+digitization” (“about.txt”). Another example of Queer DH is
+Kara Keeling’s call for an operating system, “Queer OS,” that
+“take[s] historical, sociocultural, conceptual phenomena that
+currently shape our realities in deep and profound ways, such as
+race, gender, class, citizenship, and ability… to be mutually
+constitutive with sexuality and with media and information
+technologies” (Keeling, “Queer OS”). Taking up Keeling’s call, Fiona
+Barnett et al propose tools that “[do] not yet exist and may never
+come to exist [… do] not yet function and may never function,” such
+as an interface that “disappears but is not naturalized,”
+and “promiscuous” applications that “move and interact across
+platforms, devices, users, and geographical regions unrestricted”
+(Barnett et al). This project, the authors explain, moves beyond the
+desire to understand the inner workings of technology:
+
+#+begin_quote
+While our queer impulse may be to explode this [black] box, to lay
+bare its inner workings in a gesture of radical revelation, this
+desire to access the truth of the machine in that hardware, those
+circuits, these gates and switches is rooted in a drive toward depth,
+essence, and resolution that is antithetical to a QueerOS… a more
+productive interface would be expansive, proliferating the
+relationality allowed for by the inter-face, its inter-activity, its
+nature as that which is between or among, that which binds together,
+mutually or reciprocally. (“Interface”)
+#+end_quote
+Speculative projects like transCoder and “Queer OS” share a suspicion
+that the “drive toward depth” undermines the playful, elusive nature
+of a queer ethos.
+
+Interested in depth, by contrast, another strand of Queer DH examines
+existing technological systems for the ways they engage queer
+concepts or methods of analysis. For example, work by Jacob Gaboury
+explores how “NULL” values in databases evoke a distinctly queer
+logic, a “refusal to cohere, to become legible.” In database
+computing, NULL values represent data that is missing but cannot be
+equated to zero. By indexing a presence of absence, the NULL enacts a
+“retreat from representation [that] sits at the heart of queerness”
+(Gaboury). Moving from the database to data formats, Textual scholar
+Julia Flanders explores the “queerability” of the TEI (Text Encoding
+Initiative), a “markup language” for adding descriptive tags to
+textual data. Flanders deconstructs the TEI’s data structure, a
+hierarchical, tree-like structure where elements “nest” within one
+another. Despite the rigidity of this format, which requires discrete
+data and strict labelling conventions, Flanders argues that it offers
+a possibility for dissent, for expressing “smooth” information, that
+is, non-discrete or blurry data, through nesting and customization.
+According to scholars like Gaboury and Flanders, it is from within
+the structuring logics of computer software itself that queerness
+finds the space to operate.
+
+Cutting between these approaches, my project first takes a critical
+look at digital tools to seek out their constraints, specifically,
+the ways they reduce or collapse the complexity and nuance of queer
+identity and experience into computable components. Then, I experiment
+with how this reductive aspect might be manipulated to vitalize the
+details of queer identity and experience. Each chapter of my
+dissertation takes up a different constraint within
+programming logics and data structures and explores how this
+constraint can be re-deployed to reflect the complex and ambiguous
+forms of queerness as theorized by Queer Studies. For example, in
+my second chapter on the TEI, or “text encoding,” I take the rigid
+and hierarchical format of text encoding framework as an opportunity
+to think productively about hierarchical power structures. In the
+careful and minute work of encoding a text, where each element is
+tagged within a document hierarchy, the editor grapples against the
+limitations of the compulsory categorization and containerization of
+data. Moving within and against the limitations of the
+document hierarchy, I borrow from historiographical methods and
+theorizing about recovery work. This close examination of text
+encoding allows me to make the connection between hierarchical
+data structures and totalizing power dynamics, rethinking my usage of
+the text encoding tool to foreground that which has been excluded
+from the system.
+
+*** constraint and incommensurability (could this be worked into constraint section?) 
+**** neutrality
+In seeking out the computational constraints of each tool, I unpack
+some common assumptions about software and data. The first assumption
+is that software is politically neutral, that it is used in similar
+ways or has the same effect on all individuals and groups. Rather, as
+my analysis attempts to demonstrate, software encodes social
+ideology, specifically, hegemonic ideas for handling and organizing
+difference. For example, Tara McPherson’s work traces how
+the computer’s operating system (OS), which supports a computer’s
+basic functioning, develops alongside 1960s and 1970s discourses on
+racial equality. She shows how “the organization of information and
+capital” in OS development resonates in the neoliberalist discourses
+that “distanc[ed] the overt racism of the past even as they contained
+and cordoned off progressive radicalism” (30). These systems, which
+partition and simplify complex processes into discrete components,
+evoke the ways that identity politics cordons off social groups into
+manageable units, suggesting how “Certain modes of racial visibility
+and knowing coincide or dovetail with specific ways of organizing
+data” (McPherson 24). She offers an example with the guidelines
+for developing UNIX, the operating system that powers MAC and Linux
+computers:
+
+#+begin_quote
+Rule of Simplicity: Design for simplicity; add complexity only where
+you must.
+
+Rule of Parsimony: Write a big program only when it is clear
+by demonstration that nothing else will do.
+
+Rule of Transparency: Design for visibility to make inspection
+and debugging easier…
+
+Rule of Representation: Fold knowledge into data so program logic can
+be stupid and robust. (26)
+#+end_quote
+
+The rules of “Simplicity” and “Parsimony” ensure that programs will be
+composed of small, interlocking parts that can be easily updated and
+transported to newer versions, while the rules of “Transparency” and
+“Representation” flatten nuance, ambiguity, and “raw” data into
+legible forms. McPherson explains that these rules correspond to
+ideological values for partitioning and organizing difference so that
+components can be independently modified without affecting the whole
+system. Moving to 21st century computing, these ideologies spread into
+data gathering, surveillance, and quantification practices. As
+computational power grows, the emphasis on efficiency perpetuates
+social stratifications from previous eras. Ruha Benjamin asserts that
+“the road to inequity is paved with technical fixes,” where newer
+technologies reproduce bias and discrimination under the guise of
+objectivity and progressivism (7). Benjamin’s work surfaces how
+innovations in tracking, labelling, and monetizing data extend racist
+paradigms into new tools, such as databases for financial services
+that associate “black names” with criminality (Benjamin 5).3 The
+assumption of neutrality obscures the principles driving tool
+development, as well as those who design and carry out those
+principles. Benjamin explains that, “bias enters through the backdoor
+of design optimization in which the humans who create the algorithms
+are hidden from view” (5-6).
+
+**** rawness
+In addition to neutrality, this dissertation unpacks an assumption
+about data, that it can be gathered or processed in a “raw” or
+unaltered state. Because data always undergoes a transformation from
+real-world objects and phenomena into electronic format (like CSV,
+JSON, and XML),4 some complexity and nuance is always compromised,
+and data structures represent data that has already been reduced in
+some way. As Johanna Drucker explains, each piece of data carries
+with it the result of many interpretive decisions. To highlight the
+reductions of data, a term that deceptively connotes that which is
+“given,” Drucker proposes thinking of data as “capta,” suggesting
+that which is captured or taken. Moreover, she argues, the visual
+display of data obscures its observer-dependant origins: “the
+graphical presentation of supposedly selfevident information…
+conceals these complexities, and the interpretative factors that bring
+the numerics into being, under a guise of graphical legibility” (par.
+23). To dissolve these assumptions of raw data, Drucker experiments
+with turning graphical metrics like lines and bars on a graph from
+discrete entities into expressive forms that break, blur, or bleed
+into one another.
+
+**** incommensurability
+Latina Feminist philosophy, Chicana Studies, and Queer of
+Color Critique. I adopt this term “incommensurable” from Latina
+Feminist philosopher Ofelia Schutte, who defines it as “a residue of
+meaning that will not be reached in cross-cultural endeavors” (56).
+Drawing from feminist postcolonial and poststructuralist concepts of
+alterity and difference, Schutte theorizes moments of
+miscommunication and ambiguity as politically potent tools
+for cross-cultural communication. Schutte gives an example of how the
+incommensurable emerges in conversation:
+
+#+begin_quote
+In cross-cultural communication, each speaker may “say” something
+that falls on the side of the “unsaid” for a culturally
+differentiated interlocutor. Such gaps in communication may cause one
+speaker’s discourse to appear incoherent or insufficiently organized.
+To the culturally dominant speaker, the subaltern speaker’s discourse
+may appear to be a string of fragmented observations rather than a
+unified whole. (62)
+#+end_quote
+
+Schutte proposes that one attend to gaps and elisions in
+communication, and to the ways in which “the other’s speech, or some
+aspect of it, resonates… as a kind of strangeness, as a kind
+of displacement of the usual expectation” (56). Within such failures
+in communication, where meaning does not transfer, incommensurability
+also manifests as a clash of meanings, in what Chicana theorist
+Gloria Anzaldúa describes as el choque, a bodily experience of
+collision between two opposing forces. In the experience of the
+choque, “The ambivalence from the clash of voices results in mental
+and emotional states of perplexity… de un alma atrapado entre
+el mundo del espiritu y el mundo de la técnica” (Anzaldúa 78).
+
+The point of isolating incommensurability is not to try to grasp or
+translate the vestige of lost meaning, but to recognize that gap as a
+space that constitutes queer experience and subjectivity. Moments of
+incommensurability, from Schutte’s subtle and strange gaps
+in communication to Anzaldúa’s tumultuous choque between opposing
+meanings, enable queerness to retain a quality of elusiveness. This
+elusiveness—which cannot be measured, which resists the capture of
+technological protocols and processes—creates space for new forms of
+identification and experience.
+
+**** queer form & deformance
+This dissertation poses the incommensurable qualities of queer
+identity and experience against the necessary disambiguation of
+technological processes. First, through digital methods like text
+analysis, text encoding, and media archaeology (discussed in more
+detail below), I seek out textual expressions of sex, sexuality, and
+gender that resist the transformation between technical registers,
+that are constituted through lack or displacement. Then, I explore how
+digital tools might be reworked to engage with this resistance. To
+handle forms that resist this transformation, I combine the concepts
+of “deformance” from Digital Studies with “queer form” from Queer
+Studies.
+
+Deformance, coined by Jerome McGann and Lisa Samuels, describes the
+act of distorting, disordering, or re-assembling literary material,
+with the goal of estranging the reader from their familiarity of the
+text. McGann and Samuels explain that while electronic formats reduce
+complex literary elements into to computable components, they also
+confront the reader with new opportunities for analysis. By
+continually subscribing the text to new configurations, digital tools
+can expose the semantic potentialities of the text’s latent aspects,
+a quality that McGann refers to as a text’s “quantum poetics,”
+explaining that, “Aesthetic space is organized like quantum space,
+where the ‘identity’ of the elements making up the space
+are perceived to shift and change, even reverse themselves, when
+measures of attention move across discrete quantum levels” (McGann
+183).
+
+This project uses deformance to surface a text’s “queer form,” a term
+I borrow from Kadji Amin, Amber Jamilla Musser, and Roy Pérez to
+describe “an aesthetics that moves persistently around the visual,”
+“mak[ing] difference a little less knowable, visible, digestible”
+(235). Queer form, according to these theorists, “resist[s] the
+dictates of transparency normally required of non-normative subjects
+by illuminating the unseen” (233). My work seeks out such forms, ones
+that figure the contour, boundary, and edge around the
+elusive identities, repressed desires, and other coded elements of
+queerness in text.
+
+tools reveal, not solutions for understanding or “fixing” queerness,
+but opportunities for exploring its shifting permutations.
+
+*** constraints overview
+
+*** chapter overview
+The book begins with three chapters on the preliminary processes of
+gathering and structuring text, as well as exploratory analysis ("Text
+Capture," "Text Analysis," "Text Preservation"). These chapters
+introduce founational concepts of text quantification and textual
+markup (i.e., of counting word frequencies and structuring text data),
+which the later chapters develop into more advanced and layered
+processes of screen display and generative AI ("Text Display," "Text
+Generation").
+
+| Chapter              | Technology                 | Technical Constraint | Conceptual Tool                |
+|----------------------+----------------------------+----------------------+--------------------------------|
+| 1. Text Capture      | Web Scraping               | Protocol             | Reparative Reading (Sedgwick)  |
+| 2. Text Analysis     | Quantitative Text Analysis | Iteration            | Gender Performativity (Butler) |
+| 3. Text Preservation | Markup Language            | Containment          | Dis-Identification (Muñoz)     |
+| 4. Text Display      | Screen Display             | Abstraction          | The Flesh (Musser)             |
+| 5. Text Generation   | Machine Learning           | Aggregation          | Body Dysphoria (Prosser)       |
+
+Each chapter tests its methodology on a different literary object. The
+earlier chapters explore traditional works of queer literature (Gloria
+Anzaldúa's /Borderlands/La Frontera: The New Mestiza/, 1987; Virginia
+Woolf’s /Orlando: A Biography/, 1928; Oscar Wilde’s /The Picture of
+Dorian Gray/, 1890), and the latter chapters take on more eclectic
+source material, some of which features heterosexual characters, from
+science fiction, electronic literature and reality TV (Octavia
+Butler's /Dawn/, 1987; Entropy8Zuper!'s /skinonskinonskin/, 1999;
+/Love is Blind/, 2020+). While the early chapters showcase novel
+readings of canonical works, the expansion of source material in the
+latter chapters poseS new orientations around queerness based on
+embodiment and shared experience. Echoing Butler's famous call for
+queerness which is "never fully owned, but always and only redeployed,
+twisted, queered from a prior usage and in the direction of urgent and
+expanding political purposes" this book illustrates how digital tools
+and methods, rather than offering solutions for understanding
+queerness or making it legible, creates opportunities for exploring
+its ever shifting permutations. (173).
+
+Re-defining "queer" for the future involves not just expanding subject
+matter, but also developing a robust conceptual toolset for doing
+resistance work. As the earlier chapters show, Queer Studies' initial
+(and necessary) emphasis on identity politics offers resistance
+methods that operate from /within/ systems of power. The first three
+chapters thus explore ways for re-working protocols and structures in
+order to deconstruct and reassemble totalizing logics. However, the
+latter chapters, which draw from more recent Trans- and Black
+Feminist-inflected work in Queer Studies, foreground methodologies
+that work /alongside/ and /beyond/ these systems. These methodologies
+center material realities and embodied experiences in ways that are
+not (and that cannot be) contained within existing systems. The book
+ultimately argues that both approaches, working inside and working
+beyond---shifting between opposition and collaboration, from co-opting
+to co-creating---are necessary for resistance.
 
 ** intro sketch
 Digitality has been coopted. 

@@ -1,4 +1,58 @@
-**** queer historiography
+*** recap of markup wrt themes
+My work marking up the revisions to the manuscript’s first chapter
+attempts to engage the boundedness of the TEI elements, which
+encapsulate data, with the indistinctiveness of the queer themes in
+the text, which resist demarcation. The goal of this work is not to
+establish a formal method for marking queer elements; rather, it is to
+surface a resistance in the text: an indeterminacy that resists
+capture by the TEI data structure.
+
+*** automation and TEI
+TEI for distant reading: https://journals.openedition.org/jtei/3500
+
+SLMs for TEI encoding: https://inria.hal.science/hal-05732106/ 
+
+*** using markup as total rebellion against hierarchy
+An example of using markup in a way it was not supposed to be used, as
+resistance against its rigidity. In "Markup as Behavior Toward Risk,"
+Sara Whitcomb Laiola aruges for scrambling the traditional categories
+in metadata as a way for resisting its tendency to "provide totalized
+mastery of the data" (570). In an encoding project for Susan Howe's
+poetry, Laiola suggests, "treating a text as an image and marking it
+up following standards set by VRA, treating an image as text and
+marking it up following standards set by TEI, or applying any other
+standards (or combination) to a resource of an apparantly
+contradictory medium" (Laiola 583).
+
+*** TEI working with LOD to disperse its rigid hierarchy
+Hilary Havens, Eliza Alexander Wilcox, and Meredith L. Hale discuss a
+way of flattening the TEI hierarchy by connecting it with other tools,
+like Linked Open Data, a mechanism for connecting datasets, so that
+"each person, place, and title is given the same weight" in the
+resulting database (12).
+*** text segmentation
+Dobson and Sanders discuss text segmentation necessary for
+quantitative analysis as a disruption and bifurcation of semantic
+structures inherent to the printed page.
+
+Dobson and Sanders discuss the "radical decontextualization of
+literary texts that has become part of the workflow of most
+computational humanists" (9). Digital texts have been severed, what
+they call /segmentation/, from their original "appearance on the page
+to the entire paratextual apparatus," including "front matter, title
+pages, table of contents, colophons, and any back matter" (Dobson and
+Sanders 8). According to them, this segmentation natural effect of
+deconstructive approaches, a "culmination" "in which a literary work
+exists outside its material context: islands of words separated from a
+book’s /mise-en-page/" (Dobston and Sanders 8).
+*** some research on overlap
+Cummings:
+https://academic.oup.com/dsh/article/34/Supplement_1/i58/5248221
+
+Standoff tag: https://muse.jhu.edu/article/736328
+
+LMNL: https://journals.openedition.org/jtei/1337 
+*** queer historiography
 Susan McCabe describes “Queer Historiography” as the “critical trend
 of locating ‘identifications’ (rather than identity), modes of being
 and having, in historical contexts” (McCabe 120). Within this field,
@@ -64,7 +118,7 @@ of love as bound up with loss. To recognize Eurydice as desirable in
 her turn away is a way of identifying through that loss” (51). For
 Love, accepting queerness as something that eludes containment
 reinforces it as something that escapes knowability.
-**** diss bank of general revision examples
+*** diss bank of general revision examples
 Another example similarly tempers the intense, emotional energy while
 also mitigating a sense of anxiety or foreboding. It occurs on the
 following page, where Basil is on the verge of revealing the reasons
@@ -127,3 +181,97 @@ revised scene proceeds on a more neutral pacing, as opposed to the
 earlier versions, where Basil’s dialogue is preceded by tension or
 anguish. By reducing the dramatic valence of the exchange, the
 revisions diminish the intimacy between the two friends.
+*** TODO queerness is characterized by overlap
+In research about demographic data, Ruberg and Ruelos point out that
+information about queer lives contain overlapping components that do
+not map neatly into data points.
+- "allowing users to choose only one out of a list of identity options
+  remains insufficient to account for the multiple, overlapping
+  experiences of self that often character queer identity." (Ruberg
+  and Ruelos 4).
+- "Our research shows that LGBTQ people often understand their own
+  sexual and gender identities as overlapping, incomplete, or in flux"
+  (Ruberg and Ruelos 2).
+- "dominant norms of conceptualizing data, which typically imagine an
+  individual’s identity to be static and discrete, are ill-suited to
+  the complex, shifting lives of LGBTQ people, which by nature resist
+  hegemonic identity categorization" (Ruberg and Ruelos 10).
+- "Queer data does not fit the norms of data analysis because those
+  norms are not made to fit the experiences of queer lives; queer data
+  is not immediately legible to analytical tools because those tools
+  have not been built to see queer people" (Ruberg and Ruelos 11).
+*** you remember that landscape of mine /DG91/
+Wilde again alters this passage for DG91. This time, he focuses on
+portraying Dorian as an aesthetic subject by reframing the terms of
+Basil’s devotion. In the following excerpt, all relevant additions are
+written in italics and deletions are indicated with a strikethrough:
+#+begin_quote
+‘You remember that landscape of mine, for which Agnew offered me such
+a huge price, but which I would not part with? It is one of the best
+things I have ever done. And why is it so? Because, while I was
+painting, it, Dorian Gray sat beside me. /Some subtle influence passed
+from him to me, and for the first time in my life I saw in the plain
+woodland the wonder I had always looked for, always missed./
+
+Basil, this is extraordinary! I must see Dorian Gray.’
+
+Hallward got up from his seat, and walked up and down the garden.
+After some time he came back. ‘You don’t understand, Harry,’ he said.
+‘Dorian Gray is merely to me a motive in art. /You might see nothing
+in him. I see everything in him./ He is never more present in my work
+than when no image of him is there. He is simply a suggestion, as I
+have said, of a new manner. I find him in the curves of certain lines,
+in the loveliness and the subtleties of certain colours. That is all.
+
+‘Then why won’t you exhibit his portrait?’ asked Lord Henry. ‘
+
+Because, /without intending it,/ I have put into it _all the
+extraordinary romance_ /some expression of all this curious artistic
+idolatry,/ of which, of course, I have never cared to speak to him. He
+knows nothing about it. He shall never know anything about it. But the
+world might guess it; and I will not bear my soul to their shallow,
+prying eyes.’ (Gillespie, 13-14, 193)
+#+end_quote
+Before turning to the revisions for the DG91 version, I will first
+acknowledge a couple of significant changes from the manuscript that
+have a bearing on the more recent ones. First, in deleting evidence of
+physical intimacy, Wilde retains the line, “Dorian Gray sat beside
+me”, maintaining the influence of Dorian’s physical presence on
+Basil’s painting. Second, Wilde completely removes indications of Lord
+Henry’s jealousy and disapproval; he now responds to Basil’s admission
+with wonder and interest, “This is extraordinary! I must see Dorian
+Gray.” The decision moves the attention from Lord Henry, and redirects
+it to Basil and his explanation, to which Wilde adds significant
+lines. The addition in the first paragraph—“Some subtle influence
+passed from him to me, and for the first time in my life I saw in the
+plain woodland the wonder I had always looked for, always
+missed”—serves to concretize the nature Dorian’s influence with an
+example, by which Basil explains how Dorian’s mere presence can affect
+his art by permeating beauty. The addition in the third paragraph—“You
+might see nothing in him. I see everything in him”—elevates Dorian to
+the abstract. The possibility that Lord Henry might see nothing in
+Dorian implies that Dorian’s influence is beyond the visible, and has
+a spiritual significance. The additions in the final paragraph define
+the nature Basil’s of worship expressed by the painting. Rather than
+portray an “extraordinary romance,” the painting expresses a “curious
+artistic idolatry”, which Basil betrays “without intending it”. The
+revisions here reinforce Basil’s devotion as an aesthetic and
+accidental one, a creative impulse beyond his control. They reframe
+Dorian from a painter’s perspective, as an ideal object. Together, the
+revisions work to fully sever the erotic from the aesthetic, which
+were inseparable prior to revision in the manuscript.
+
+Together, the changes between the different textual witnesses suggest
+that Wilde had a deliberate purpose in revising the first chapter of
+the story. It appears that the revisions work to obscure or diminish
+the homosexual and homoerotic elements by turning Dorian into an
+aesthetic object. They achieve this goal in three ways: first, by
+removing the negative connotations of Basil’s attachment to Dorian,
+particularly the consuming intensity of his devotion; second, by
+easing the tension surrounding his dialogue with Lord Henry, sometimes
+lightening the heavier moments with a touch of comedy; and finally, by
+emphasizing Dorian as an ideal subject for art, expanding his appeal
+from the romantic and the physical toward a spiritual influence that
+inflects his surroundings. In these ways, the revisions turn something
+troubling and potentially fatal into a celebration of ideal beauty.
+
