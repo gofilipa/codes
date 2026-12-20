@@ -1,61 +1,14 @@
-* draft - three
+* Text Preservation
 ** TODO
-TUES
-- [X] intro: start with 'faggot' annotation: homosexual reading which
-  turns to a paean to youth and indulgence
-- [X] bring out underlying arguments about the morals
-- [X] move Lawler and Ruddick to be integrated into the composition
-  history
-- [X] cut down the revisions to focus on the four themes
-
-WEDS-THURS
-- [X] move disid section to after queer encoding
-- [X] remove textual scholarship history
-- [X] move flanders' question to start of queer encoding
-- [X] streamline TEI, queer encoding
-- [X] clarify my departure from Munoz in queer encoding, then
-  introduce Munoz
 - [ ] clarify Beshero Bondar's point about gender
-
-FRI
-- [X] add analysis on disid with "pain"
-- [X] add analysis on disid with "vile"
-- [X] re-frame conclusion around scaling down and handling
-  gaps/silence in other datasets. 
 - [ ] move references to newer work in conclusion.
-- [X] re-outline and order my markup analysis
-- [X] remove example of fatality
-- [X] move privilege and power to just before conclusion
-- [X] move community TEI projects to conclusion
   
-** outline
-- my first reading: reading homosexuality as indulgence
-- Wilde's composition process & scholarship on revisions
-  - selected revisions, organized into themes
-- TEI
-  - markup structure
-  - queer encoding
-- disidentification as an analytic;
-  - combining multiple antagonisms
-  - characterized by loss
-- reading moments of disid in the TEI:
-  - pain
-  - vile
-  - TEI reveals gaps
-- TEI works alongside power and privilege
-- conlcusion
-  - other strategies for revealing gaps: the archive of slavery.
-  - scaling down
-* analog
 ** first reading
 The first time I read /The Picture of Dorian Gray/ was when I was 15
 years old, at an all-girls summer camp. The best time to read was
 during our daily "rest hour," immediately after lunch, the hottest
 time of the Texas summer. We crawled into our wooden bunks in the
-low-ceilinged cabins and ran fans in our faces. I still remember which
-one was mine, a top bunk at the far end of the cabin. I still remember
-what it felt like to read those pages in a hot cabin full of sleeping
-girls--like the words were written directly to me.
+low-ceilinged cabins and ran fans in our faces. 
 
 I wrote many things in the margin during this first reading. Most
 often I wrote selections of quotes from the text, like this quote from
@@ -83,21 +36,19 @@ Would give his soul to stay young. (28)
 #+end_quote
 Conspicuously, the word /faggot/ appears in blue letters next to a
 passage when Basil first meets Dorian. While this term is extremely
-derogatory and offensive for homosexuals, specifically men, it was
-less offensive than the other term that was used to describe
-homosexuality, which was /gay/. In a way that is perhaps hard to
-understand for children who didn't grow up in the 80s, 90s or early
-2000s, /gay/ was the uglier term, more potent and devasastating in its
-meaning. In addition to sexuality, gay connoted a kind of contempt
-deriving from stupidity, distaste, or unbelonging. To say that
-something is "gay" in my early 2000s Texan milieu, was to express
-something that was deeply unwanted, unwelcome, or unnatural. It was a
-powerful .
+offensive for homosexuals, specifically men, it was less offensive
+than the other term that was used to describe homosexuality, which was
+/gay/. In a way that is perhaps hard to understand for children who
+didn't grow up in the 80s, 90s or early 2000s, /gay/ was the uglier
+term, more potent and devasastating in its meaning. In addition to
+sexuality, gay connoted a kind of contempt deriving from distaste or
+unbelonging. To say that someone was "gay" in my early 2000s Texan
+milieu, was a powerful way of express a quality that was deeply
+unwanted, unwelcome, or unnatural.
 
 Faggot, by contrast, was more descriptive than derogatory, at least in
 my adolescent lexicon. It described a certain kind of relationship or
-person, which happened to be homosexual. /Oh, he's a fag/; or, /Oh,
-they're fags/.
+person, which happened to be homosexual. 
 
 While the novel tarries with these same-sex innuendos for a while, it
 soon moves the target, or rather abstracts it into lofty thematics
@@ -119,7 +70,7 @@ to yield to it. Resist it, and your soul grows sick with longing for
 the things it has forbidden to itself, with desire for what its
 monstrous laws have made monstrous and unlawful. (21)
 #+end_quote
-These quotes transmute a problem of an /unnatural/ or hidden
+These quotes transform a problem of an /unnatural/ or hidden
 homosexuality into the more general question of hedonism and
 decadence. They re-work the private pain of the closet into an
 external context, into vague desires that can be expunged through
@@ -144,18 +95,6 @@ all capital letters, next to the words. It gave her a blueprint, not
 for living, for being out, which would have been impossible, but for
 /living fully/.
 
-*** revision of the Basil's first meeting with dorian
-
-
-For example, on page 25, next to the passage where Lord Henry claims,
-"We degenerate into hideous puppets, haunted by the passions of which
-we were too much afraid, and the exquisite temptations that we hadthe
-courage to yield to," I wrote, in all capital letters, /FAV QUOTE/.
-
-
-
-
-
 ** composition history
 The composition history of /Dorian Gray/ begins with a dinner on
 August 30th, 1889. John Marshall Stoddart, an American publisher from
@@ -177,7 +116,7 @@ forethought in preparing his work for Stoddart,” according to Joseph
 Bristow, editor of the /Variorum Edition of Dorian Gray/ (xxxv).
 
 After excising some 500 words from the typescript, Stoddart publishes
-the story on June 20, 1890 (/DG90).[fn:2][fn:1] This initial version
+the story on June 20, 1890 (/DG90).[fn:1][fn:2] This initial version
 of “The Picture of Dorian Gray” runs just over 50,000 words, spanning
 ninety-eight pages and thirteen chapters, and was released
 simultaneously in Philadephia and London.
@@ -204,7 +143,7 @@ Editor of the St James Gazette,” June 26 1890). Additionally, to the
 /Chronicle/, Wilde writes that “the real trouble I experienced in
 writing the story was that of keeping the extremely obvious moral
 subordinate to the artistic and dramatic effect” (“To the Editor of
-the Daily Chronicle” 30 June 1890).[fn:14]
+the Daily Chronicle” 30 June 1890).[fn:4]
 
 A few months later, in the early spring of 1891, Wilde publishes a
 separate “Preface” to /The Picture of Dorian Gray/ in /The Fortnightly
@@ -220,7 +159,7 @@ an art-for-art’s sake position that sever[s] the connection between
 art and society and [...] deny[ing] the moral force of literature”
 (Lecklie 171). Wilde's aim with the "Preface," Lecklie asserts, “is to
 refocus on art and disparage the focus on the reader by saying that
-the reader is the one who makes a work immoral” (173).[fn:13]
+the reader is the one who makes a work immoral” (173).[fn:5]
 
 Wilde extensively revises the story for publication by Ward, Lock &
 Company in April 1891 (/DG91/). This new edition expands the story to
@@ -270,7 +209,7 @@ of content with the main purpose of emphasizing Dorian’s
 responsibility over his own degeneration: “By Wilde’s shifting his
 emphasis... from homosexual passion to aesthetic interest, Basil’s
 culpability is Dorian’s fall from grace is muffled and reduced finally
-to that of the author of the detested painting” (26).[fn:15]
+to that of the author of the detested painting” (26).[fn:6]
 
 Ruddick offers another perspective on Wilde’s treatment of the moral.
 According to Ruddick, there are in fact two morals--what he calls the
@@ -332,7 +271,7 @@ culture" (31). With disidentification, I take an approach to TEI
 editorial processes that emphasizes the gaps of what cannot be marked
 up.
 
-** overview of revisions MS, DG90 & DG91 revisions
+** revision history
 I trace Wilde's revisions across the first two chapters of the
 manusript (/MS/, held Pierpont Morgan Library and Museum) to trace the
 suppression of homosexual content with regard to the morals.
@@ -557,9 +496,7 @@ careless regard for his devotion. In this way, Wilde diminishes the
 serious and destructive effects of Basil’s attachment and instead
 emphasizes Dorian’s oblivious attitude toward him.
 
-* digital
-** TEI queer encoding
-*** tagging for description and search
+** TEI
 The TEI enables researchers to transform print text into a highly
 structured electronic format. In addition to transcribing, the TEI
 enables users to mark up or “tag” aspects relevant to their study,
@@ -579,7 +516,6 @@ top of the markup, so that a user can search all deletions in a text,
 or display relevant text with a strikethrough, creating interactive
 digital interfaces for searching.
 
-*** dominance structure
 All TEI documents resemble a tree structure, with one “root” element
 and several “branches.” The TEI requires that all data be contained as
 discrete components within this bounded structure, and they cannot
@@ -605,420 +541,15 @@ anchor in another element, thus indicating a relationship between
 elements while avoiding overlap. In another section of the
 Guidelines, more suggestions include the “redundant encoding of
 information in multiple forms,” and “the use of empty elements
-to delimit the boundaries of a non-nesting structure.”[fn:9] These
+to delimit the boundaries of a non-nesting structure.”[fn:7] These
 solutions work by severing elements into components that maintain
 their own internal hierarchies which can be later recombined into the
 dominant hierarchy. While they do address the problem of dominance,
 they do so by diluting it rather than eliminating it: they
 bureaucratize the dominance structure, creating a proliferation of
 hierarchies that eventually defer back into the master hierarchy.
-[fn:10] the dominant hierarchy. While they do address the problem of
-dominance, they do so by diluting it rather than eliminating it: they
-bureaucratize the dominance structure, creating a proliferation of
-hierarchies that eventually defer back into the master hierarchy.
 
-Overlapping structures, as As XML researcher Jeni Tennison points out,
-may have relations of dominance and containment. Both often occur in
-literary form, where “syntactic (sentence/phrase) structure overlap
-with the prosodic (stanza/line) structure (Tennison “Overlap,
-Containment, and Dominance”). Tennison distinguishes the difference
-between dominance and containment relationships:
-#+begin_quote
-When you’re talking about overlapping structures, it’s useful to make
-the distinction between structures that contain each other and
-structures that dominate each other. Containment is a happenstance
-relationship between ranges while dominance is one that has a
-meaningful semantic. A page may happen to contain a stanza, but a
-poem dominates the stanzas that it contains. (Tennison 2008,
-“Overlap, Containment, and Dominance”; emphasis original)
-#+end_quote
-The hierarchical nature of the TEI does not allow for the separation
-of containment from dominance relationships. However, Tennison
-proposes an alternative markup language, “The Layered Markup and
-Annotation Language,” (LMNL) that prioritizes containment while
-also suggesting dominance. It uses a series of ranges (indicated by
-various types of brackets) that describe start and stop points for an
-element, rather than nesting elements one inside the other, like in
-the TEI. In the example below, the tags are left open to accommodate
-additional ranges:
-#+begin_quote
-[book [title [lang}en{lang]}Genesis{title]} [chapter} [section
-[title}The creation of the world.{title]} [para} [v}[s}[note}In the
-beginning of creation, when God made heaven and earth,{note [alt}In
-the beginning God created heaven and earth.{alt]]{v] [v}the earth
-was without form and void, with darkness over the face of the abyss,
-[note}and a mighty wind that swept{note [alt}and the spirit of God
-hovering{alt]] over the 63 surface of the waters.{s]{v] [v}[s}God
-said, [quote}[s}Let there be a light{s]{quote], and there was
-light;{v] [v}and God saw that the light was good, and he separated
-the light from darkness.{s]{v] [v}[s}He called the light day, and the
-darkness night. So evening came, and morning came, the first
-day.{s]{v] {para] (“The Layered Markup and Annotation Language
-(LMNL)”)
-#+end_quote
-Tennison’s data model indicates dominance relationships by layering
-certain markers, in which the contents of one element can flow into
-the next, rather than through a tree structure, where all elements
-must be nested. What the data structure gains in flexibility, though,
-it loses in legibility. The overlap of elements makes this document
-considerably harder to read, compared to the TEI, where elements are
-neatly contained within one another.
-
-Jerome McGann's canonical critique against the TEI argues that the
-TEI's structure precludes it from accessing a text's inherent and
-multiple capacity to generate new meanings, what he calls its
-"autopoeitic" capacity. Any single act of segmentation cannot grasp
-the structural relations within the text, which are always shifting,
-always dynamic.
-#+begin_quote
-we instruct the computer to identify (the) basic elements of natural
-language text and we try to ensure that the identification has no
-ambiguities. In natural language, however, the basic unit--—indeed,
-all divisioning of any kind—--is only procedurally determinate. The
-units are arbitrary... Natural language is rife with redundancy and
-ambiguity at every unit and level and throughout its operating
-relations. McGann, "Marking Texts in Many Directions" 92.
-#+end_quote
-The written page is a form that can grasp these kinds of redundancies,
-which may be multiple and in parallel, which he demonstrates with a
-various interpretations and segmentations of a single poem. TEI, by
-contrast, as a "system designed to 'disambiguate'," siphons ambiguity
-into a fixed and determinate encoding schema (McGann 92).
-
-In contrast to manuscript and print, TEI is an /allopoietic/
-technology, which produces something other than itself, which is best
-used a tool for information storage and retrieval.
-#+begin_quote
-TEI is an allopoietic system. Its elements are unambiguously delimited
-and identified a priori, its structure of relations is precisely
-fixed, it is nondynamical, and it is focused on objects that stand
-apart from itself. Indeed, it defines what it marks not only as
-objective, but as objective in exactly the unambiguous terms of the
-system’s a priori categories. This kind of machinery will therefore
-serve only certain, very specific, purposes. The autopoietic
-operations of textual fields—--operations especially pertinent to the
-texts that interest humanities scholars—--lie completely outside the
-range of an order like the TEI. (95-96)
-#+end_quote
-While TEI cannot grasp multiple dimensions of textual meaning, that
-doesn't mean digital tools cannot achieve it. McGann: "We have to
-design and build digital environments for those purposes... the
-deployment of dynamic, topological models for mapping the space of
-digital operations" (96).
-
-*** is TEI queerable?
-This chapter asks, as Julia Flanders puts it, “do we need to queer
-markup, or is markup already queerable?” (“Encoding Identity”).
-According to Flanders, who is the director of the influential Women
-Writers' Project, TEI is inherently queerable through is
-/customizability/. Though the strict tagging structure of the TEI
-forces encoders to organize textual elements as discrete, ordered
-data, it also allows users to create custom tag names to use for
-encoding. This ability of TEI to create unique tags speaks to one of
-its strengths—-its customizability. This customizability, which it
-inherits from its parent language, the eXtensible Markup Language
-(XML), allows users to describe the individual aspects about the text
-that are important to their project. Julia Flanders, who directs The
-Women Writers Project (WWP), frames how TEI’s inherent extensibility
-can be leveraged to address textual ambiguity. According to the WWP:
-#+begin_quote
-Unlike many standardization efforts, the TEI … explicitly
-accommodat[es] variation and debate within its technical framework.
-The TEI Guidelines are designed to be both modular and customizable,
-so that specific projects can choose the relevant portions of the TEI
-and ignore the rest, and can also if necessary create extensions of
-the TEI language to describe facets of the text which the TEI does
-not yet address. (Flanders, “WWP”)
-#+end_quote
-Because TEI is built from a language that allows its users to build
-their own version of that language, it has potential for representing
-the elements necessary for a project by customizing these elements on
-a project-by-project basis.
-
-*** two attempts at queer encoding
-One of these customizations is directly relevant to the encoding of
-queer subject matter, such as the encoding of non-normative genders.
-In /The Diaries of Michael Field/, Marion Thain uses the TEI to mark
-up a complex writing subject, the late 19th-century English poet,
-Michael Field. Michael Field is a pen name for the lesbian couple
-Katharine Bradley and Edith Cooper who, in the diaries, take “the
-assumed names of two separate women, as well as appearing to signify
-one single male identity” (Thain 228). In addition to writing as
-themselves and collectively as Field, the poets take on a number of
-other pen names across the diaries. Fortunately for Thain’s “queer
-encoding” project, the TEI enables the encoding of distinct
-identities:
-#+begin_quote
-[T]he proliferation and slipperiness of names is no mere childish
-caprice but a core part of the articulation of queer: an unhinging of
-“given” or apparently predetermined identity through a strategy that
-articulates identity as constantly shifting, constructed, and
-performative. Text encoding can, in a simple but powerful way, help
-us explore and map this crucial strand of queer identity construction
-across the diary. (233)
-#+end_quote
-Thain’s approach harnesses the hierarchical nature of the TEI to list
-the various references to each personage the ~<persName>~ parent tag.
-The data structure enables the encoding of multiple names for each
-writer within the text, to “render searchable words not in the text
-but intimately tied to it” (Thain 223). As Thain points out, “This is
-not a small issue in a diary in which Katharine Bradley herself is
-referred to by more than 20 different names” (233).
-
-While the hierarchical structure of the TEI allows the customization
-of multiple elements, each that can encode its own identity, elements
-are also limited to one value, that is, to one label. That means that
-each ~<person>~ tag, for example, can contain one value for ~<sex>~.
-While multiple persons, like in the case of Michael Fields’ diary, can
-contain multiple sexual identities across them, individually they are
-constrained by their parent tag.
-
-At the annual TEI Conference and Members Meeting in 2022, Elisa
-Beshero-Bondar and her team ran up against these issues in their
-proposal for a new ~<gender>~ element for the TEI Guidelines. In
-aiming to expand the expressive potential for marking up gender, they
-encountered the possible risks of reifying normative cultural biases:
-#+begin_quote
-Unexpectedly, we found ourselves confronting the Guidelines’
-prioritization of personhood in discussion of sex, likely stemming
-from the conflation of sex and gender in the current version of the
-Guidelines. In revising the technical specifications describing sex,
-we introduced the term ~<organism>~ to broaden the application of sex
-encoding. We leave it to our community to investigate the fluid
-concepts of gender and sex in their textual manifestations of
-personhood and biological life. 
-#+end_quote
-*** TODO verify from the Beshero-Bondar article
-While their new proposed element, ~<gender>~, gives the team some
-capacity to represent gender as distinct from sex, the tagging
-structure nonetheless perpetuates the notion that both “gender” and
-“sex” serve some concept of personhood. Not only that these elements
-are subordinate to personhood in the TEI data model, but to a kind of
-personhood that can only have one value for each. The proposed
-solutions to this problem, which include exchanging ~<person>~ for the
-more capacious ~<organism>~ or even ~<entity>~, as recently proposed
-in the TEI documentation, keep intact the notion that “sex” and
-“gender” are things or aspects that a person contains, that is, sex as
-something belonging to or expressed by a notion of personhood
-(martindholmes 2022).
-
-As queer and gender studies scholars might guess, the hierarchical
-nature of the TEI presents an obstacle for encoding identities that
-are dynamic or plural. In research about demographic data, for
-example, Ruberg and Ruelos point out that information about queer
-lives contain components that do not map neatly into data points. They
-explain that, "allowing users to choose only one out of a list of
-identity options remains insufficient to account for the multiple,
-overlapping experiences of self that often character queer identity."
-(Ruberg and Ruelos 4).
-
-This point turns literal in Pamela Caughie and Sabine Meyer attempt ot
-encode a transgender memoir, /Man Into Woman/. The memoir details the
-life narrative of Danish painter Lili Elbe, who undertook one of the
-first gender affirming surgeries in 1930. The attempt to mark up
-Elbe’s complex gender identities brings Caughie and Meyer against the
-structural limitation of the TEI:
-#+begin_quote
-[T]he deeper we got into mark-up, the more evident it became that
-the categories and hierarchies available to us were inadequate for
-our task… to identify a male subject who at times presents himself as
-masquerading as a woman, at others as being inhabited by one, and who
-eventually becomes a woman, in a life history narrated
-retrospectively from the perspective of Lili Elbe. (231)
-#+end_quote
-Here, the limitations of a ~<sex>~ tag—that it only admits one value
-and is subordinate to one concept of personhood—forces these scholars
-to consider the ways that the TEI effectively reifies the notion of
-sex (not to mention of gender) as singular and essential. Fortunately
-for Caughie and Meyer’s project, the fixity that the TEI structure
-imposes upon Elbe as a queer subject brings to the surface deeper
-questions about gender ontologies. The questioning about the TEI leads
-to a questioning about what they call gender’s “taxonomic chaos,” and
-whether “ontologies can ever capture the complex, multi-layered,
-dynamic nature of gender identities” (230).[fn:16]
-
-Why do Caughie and Meyer struggle to encode Elbe’s identity while
-Thain appears to succeed with Fields’? While a queerness like Fields’
-might be delineated and contained, in Elbe’s there is a quality of
-blending which the markup, by its nature, means to separate and fix.
-Fields’ identity is multiple yet distinct: the diaries proffer “two
-different hands [that] record the experience of two clearly
-differentiated people” (Thain 229). By contrast, Elbe’s identity is
-plural, containing several identities whose relationship to each other
-is ambiguous or continually shifting within one entity. As Caughie and
-Meyer argue, Elbe’s relation to gender is best described
-qualitatively, as one that alternatively “masquerades” or “inhabits”
-simultaneous gender ontologies (Caughie and Meyer 231).
-
-*** to queer markup
-To queer markup means using markup in a way that exposes moments of
-non-hierarchy, where it precisely doesn't fit. In "Queer Digital
-Humanities," Jason Boyd and Bo Ruberg argue,
-#+begin_quote
-Applying TEI’s OHCO (Ordered Hierarchy of Content Objects)-informed
-“nesting” markup to a text paradoxically reveals the often
-non-hierarchical, non-nesting wildness of texts, not just in terms of
-structure, but more profoundly in terms of semantics... A queer DH
-editorial method and edition would embrace and foreground the
-indeterminacy, irresolvability, and artificiality within scholarly
-editing, by exposing its markup in new reading interfaces revealing
-the fluidity of the editorial enterprise (not just the text being
-edited) across time.” (Boyd and Ruberg, 2022, p. 65)
-#+end_quote
-In a Queer DH framing, TEI is not just tool for information processing
-and preservation. Rather, it is a tool for revealing precisely what it
-fails to capture.[fn:17]
-
-My own approach toward markup takes the position that it can be used
-to reveal contours, rather than the content, of what cannot be marked
-up. Here, I draw from Abbie L. DeCamp's own use of the tool for
-marking up interview transcripts, and offered a queered XML schema
-that they call ~XM<LGBT/>~. DeCamp explains that while "The schema
-created for the ~XM<LGBT/>~ method intends to work towards a queer
-tool... it is worth being transparent about the ways it both is and is
-not queer as a final product" (11). They explain that,
-#+begin_quote
-I have not yet wrestled completely with whether turning the queer
-experience into data can ever truly do it justice, or if it is always
-an act of modification, of straightening, of consumption.... Although
-XML is “queerable” and can be made to specifically express the aspects
-of language pertaining to queerness that this research was interested
-in, it is still contained within systems that are explicitly not
-queer, binary systems created within heteronormative societal
-standards. (DeCamp, 2020, p. 11)
-#+end_quote
-The custom encoding schema includes series of tags to denote different
-kinds of queer data, such as ~<disclosure>~ to tag "Personal, sexual,
-trauma, or experience," and ~<marking>~, to tag "Difference,
-authority, knowledge, community" (8). DeCamp draws from Munoz to
-explain how this last tag ~<marking>~ works within a logic of "marking
-difference":
-#+begin_quote
-“I have marked via the various attributes of the marking tag where
-students indicate they are different from another group, when they are
-part of a community, when they have knowledge on a subject, and when
-they indicate they are an authority on a subject... This theory of
-marking difference aligns well with José Esteban Munoz’s (1999) theory
-of disidentification. If students are marking themselves as within or
-without a given community, or as holding certain kinds of knowledge,
-they may also be disidentifying, where they take on certain kinds of
-identities as a survival strategy, holding on to parts of a majority
-identity where they need to and exposing in other ways where that same
-identity is harmful to them.” (DeCamp, 2020, p. 8)
-#+end_quote
-De Camp connects the encoding of the XML with Munoz theory of
-disidentification, which describes identity formation as a process
-that "recycling" or "rethinking" dominant culture into minority
-perspectives (31). It is, Munoz explains, "identity with a difference"
-(PAGE). De Camp explains that encoded meaning operates across two
-levels, of personal/social identification (in which a person ""mark
-the ways they are different and the same from other individuals and
-groups" (8)) and of technical components, the XML language of
-encoding. By using XML to mark the places where subjects experience
-disidentification, then XML can be queered. De Camp explains that
-"~XM<LGBT/>~ itself tries to disidentify from the dominant culture of
-computer codes and logics as a way to give queer realities a chance to
-survive in the world of the computer" (8).
-
-My approach is similar, but with a slight difference. Instead of
-explicitly using XML to mark moments of disidentification, I use XML
-as a tool for revealing /the gaps which constitute disidentification/.
-Like De Camp, I create my own queered schema for marking up the
-content of Wilde's revisions on his manuscript, but I also look to the
-gaps of the schema, to precisely where the structure fails to register
-aspects of his revision. Delineating, without attempting to fill,
-these gaps is an essential way that TEI, drawing from Munoz's theory,
-may be used as a queer tool.
-
-** disidentification
-Disidentification, Muñoz explains, is often prompted by a call. It is
-an Althusserian moment of interpellation, or "failed
-interpellation"---one that has been taken, appropriated, "reformatted"
-for alternative purposes (Muñoz 7, 4).
-
-Muñoz writes about an early experience of disidentification that
-occured when he was a child. Watching a late-night television show
-with his mother, he saw a character that induced a simutaneously
-terrifying and exhilarating reaction. He sees,
-#+begin_quote
-an amazingly queeny Truman Capote describe the work of fellow writer
-Jack Kerouac as not writing but, instead, typing. I am certain that my
-pre-out consciousness was completely terrified by the swishy spectacle
-of Capote's performance. But I also remember feeling a deep pleasure
-in hearing Capote make language, in 'getting' the fantastic bitchiness
-of his quip. (Muñoz 4)
-#+end_quote
-It is not just Capote's dig, but a peculiar quality, its /fantatic
-bitchiness/, which reaches out to Muñoz. The term bitch, traditionally
-meant to insult a malicious or aggressive woman, is here applied to
-the male Capote, and endowed with an allure of the imaginative, the
-spectacular. It is this excessiveness which prompts identification in
-Muñoz, an identification that is both "exhilarating" and
-"terrif[ying]."
-
-And this is an important quality of disidentification: it combines
-feelings, affects, qualities that would otherwise be in conflict. For
-example, it can work through contrasting feelings like power and shame
-in tandem. Muñoz draws from his mentor, Eve Sedgwick who, in "Queer
-Performativity," writes about shame as an "integral" and "residual"
-component of identity, one that is necessary to queer identity
-formation. "[L]ike a melancholic subject holding on to a lost object,"
-Muñoz explains, "a disidentifying subject works to... invest it with
-new life" (12). He continues,
-#+begin_quote
-To disidentify is to read oneself and one's own life narrative in a
-moment, object, or subject that is not culturally coded to 'connect'
-with the disidentifying subject. It is not to pick and choose what one
-takes out of an identification. It is not to willfully evacuate the
-politically dubious or shameful components within an identificatory
-locus. Rather, it is the reworking of those energies that do not elide
-the 'harmful' or contradictory components of any identity. (12)
-#+end_quote
-There is an aspect of taking what is not meant for you, and of also
-holding onto something that must be disavowed. The openly gay literati
-Truman Capote was not culturally coded to connect with the Cuban
-immigrant living in south Florida. Muñoz cannot, at that time, fully
-identify with the "queeny" Capote. What he could do, however, was to
-get his joke. The fantastic bitchiness, the catty, feminine energy of
-it, transmuted queerness into a version that Muñoz could absorbed as
-he parsed it.
-
-The way that disidentification combines conflicting qualities departs
-from other identification processes. To theorize disidentification,
-Muñoz draws from what was was then called Women of Color feminism,
-championed in the writers Norma Alarcón, Cherríe Moraga, Gloria E.
-Anzaldúa, and Chela Sandoval, and in particular the influential
-anthology, /This Bridge Called My Back: Writings by Radical Women of
-Color/, first published in 1981, edited by Moraga and Anzaldúa, and
-containing an essay by Alarcón. Alarcón's concept of
-"identity-in-difference," breaks with the previous paradigm of
-counteridentification, "a stage in feminist discourse in which
-counteridentification with men is the only way in which one became a
-woman" (22). Muñoz explains that "Alarcón identifies the weakness of
-this strategy as its inability to speak to lesbians and women of color
-who must negotiate multiple antagonisms within the social, including
-antagonisms posed by white women" (22). Instead, Alarcón's concept of
-identity-in-difference offers an alternative route, one that moves
-beyond counteridentification into /disidentification/.
-
-
-Disid is a re-formatting of a dominant code to encompass minoritarian
-experience. It "scrambles and reconstructs the encoded message of a
-cultural text" and "proceeds to use this code as raw material for
-representing a disempowered politics or positionality that has been
-rendered unthinkable by the dominant culture" (Muñoz 31).
-
-Disidentification is a process that reveals gaps in what has been
-taken, assimilated, appropriated. There is a holding on to what was
-lost, in a melancholic sense. Muñoz explains that, "Like melancholia,
-disidentification is an ambivalent structure of feeling that works to
-retain the problematic object and tap into the energies that are
-produced by contradictions and ambivalences" (Muñoz 71). In the clash
-between dominant and minority registers, something will have been left
-out.
-
-** marking up DG
-*** disid -> markup
+** marking up the /MS/
 It is these two qualities, that of reformatting and delineating gaps,
 that enables disidentification to influence and reframe markup
 practices. Markup imposes a schema on material. More than that, it
@@ -1037,7 +568,6 @@ demarcated and labelled. The functionality of the TEI for labelling
 data allows me to probe the indeterminate boundaries of queer themes
 in the text.
 
-*** markup process and findings
 To explore the potential of semantic labelling against the TEI’s
 hierarchical structure, I customzed a TEI tagset for marking up the
 first two chapters in Wilde's manuscript. My customization registers
@@ -1049,7 +579,7 @@ with the additional values of “inconclusive,” “unclear” or
 “illegible.” Then, to mark the physical traces of Wilde’s pen as he
 struck out portions of the text, I created the custom attribute
 ~@strokes~ that registers the number of pen strokes through any given
-section of text.[fn:11] Most often, Wilde uses one or two strokes of
+section of text.[fn:8] Most often, Wilde uses one or two strokes of
 his pen, although sometimes, the strokes are too heavy to enumerate.
 In those cases, I set the ~@strokes~ value to “inconclusive.”
 
@@ -1067,7 +597,6 @@ life. Bristow describes these moments as ones that “were in jeopardy
 of fixing too much attention on the nature of the painter’s intense
 fascination with his subject” (xxxvi).
 
-*** close reading: vile and pain
 Below is an example of how the markup applies to a longer passage of
 Wilde’s manuscript. This example shows default elements and
 attributes, such as ~<mod>~, ~<add>~, ~<del>~, ~@rend~, and ~@place~,
@@ -1310,7 +839,6 @@ encompassing a plurality of intentions. My customization of the TEI
 surfaces how these themes work together in ways that cannot be
 captured by its data structure and its need for strict disambiguation.
 
-*** on the moral
 The revisions appear to accord with Lawler and Ruddick's argument that
 Wilde diminished homosexual elements in order to further develop and
 highlight the moral of the story. Though Lawler asserts that the
@@ -1344,7 +872,6 @@ becomes a technique to avoid coming out, it is a strategy of survival.
 The life of excess hides the closeted life. It brings Ruddick's overt
 and covert morals together.
 
-*** power and privilege
 I could, in a similar way, make the argument that Wilde was also
 disidentifying with his own queerness when he was revising his
 manuscript for publication. That he took content displaying intimacy,
@@ -1383,7 +910,7 @@ dimensions of history... both to tell an impossible story and to
 amplify the impossibility of its telling" (Hartman 11). Jessica Marie
 Johnson, who writes histories of Black free women over the time of the
 slave trade, characterizes these gaps as "null values," which she
-draws from Jacob Gaboury[fn:18] (/Wicked Flesh/ 135). Johnson takes an
+draws from Jacob Gaboury[fn:9] (/Wicked Flesh/ 135). Johnson takes an
 approach that magnifies these gaps, indexing where these absences
 exceed the logics of colonial subjectification:
 #+begin_quote
@@ -1410,7 +937,7 @@ history of the Black Atlantic, these null values allow Johnson to
 frame “blackness not as bondage… but as future possibility” (Johnson
 2020, 10).
 
-* conclusion
+** conclusion
 Which is to say, when working with hierarchy, we must always be
 thinking about power. There are spaces of inarticulation in the
 hierarchy that do not carry the same meaning. There is a power
@@ -1485,7 +1012,7 @@ subscription into an oppressive mainstream. It is a political project
 that foregrounds that which cannot be incorporated into the
 mainstream.
 
-** bibliography
+* bibliography
 Boyd, Jason, and Bo Ruberg. “Queer Digital Humanities.” In The
 Bloomsbury Handbook to the Digital Humanities, edited by James
 O’Sullivan. Bloomsbury Publishing, 2022.
@@ -1559,15 +1086,71 @@ Uncensored Edition. Cambridge, Mass., Belknap Press of Harvard
 University Press, 2011.
 
 * Footnotes
-[fn:18] See Gaboury, Jacob. "Becoming NULL: Queer Relations..."
 
-[fn:17] Boyd and Ruberg offer the example from the /Canadian Letters
-and Images Project/, which might use TEI to search words such as
-"'mate' (which also returns such compounds as 'room mate,' 'tent
-mate,' 'bunk mate,' 'bed mate,' and 'hole mate')... to recapture the
-wartime (homo)social and interpersonal contexts in which queer people
-undoubtedly lived, fought, died, connected, and loved" (Boyd and
-Ruberg 66).
+[fn:1] See pp. 40-54 in Nicolas Frankel, /The Picture of Dorian Gray:
+An Annotated, Uncensored Edition/, for a more complete accounting of
+his role in preparing the typescript for publication. In this
+"uncensored" edition, Frankel attempts to reinstate Wilde’s original
+intentions in the typescript, “representing the novel as Wilde
+envisioned it in the spring of 1890, before Stoddart began to work his
+way through the typescript with his pencil and before Wilde’s later
+self-censorship of the novel” (21).
+
+[fn:2] All references to DG90 and DG91 pertain to the Norton Critical
+Edition of The Picture of Dorian Gray, edited by Michael Patrick
+Gillespie.
+
+[fn:3] See the Norton Critical Edition of /The Picture of Dorian
+Gray/, ed. Michael Patrick Gillespie, for a selected list of
+full-length reviews from the /Scot’s Observer/, the /St James Gazette/
+and the /Daily Chronicle/, and Wilde’s responses.
+
+[fn:4] With his characteristic provocatory arrogance, Wilde ends the letter
+to the /Gazette/, “Yes; there is a terrible moral in Dorian Gray—--a
+moral which the prurient will not be able to find in it, but which
+will be revealed to all whose minds are healthy. Is this an artistic
+error? I fear it is. It is the only error in the book” (“To the Editor
+of the St James Gazette,” June 26 1890).
+
+[fn:5] Another scholar, Donald Lawler, similarly argues that the "Preface"
+"hold[s] up aesthetic beauty and artistic effect as the only
+legitimate criteria of critical evaluation” (16). Though Wilde may
+have seen the "Preface" as an opportunity to indict those readers who
+would impose a moral judgement on Dorian, as indeed many of his
+critics had done, it buries its messages in paradox and
+contradictions. The effect would be to confuse and distract some
+readers from realizing that they were the objects of Wilde’s critique.
+
+[fn:6] Lawler’s second explanation behind Wilde’s revisions is more
+superficial. Here, he argues that “in most cases the offensive
+passages shown above in the notes were cut because of their mawkish
+and sentimental writing as much for their affront to contemporary
+moral standards” (65).
+
+[fn:7] See Module 16, on “Linking, Segmentation, and Alignment,” and
+Module 20, “Non-hierarchical Structures,” in the TEI Guidelines.
+
+[fn:8] I am grateful to Jason A. Boyd for making this suggestion.
+
+[fn:9] See Gaboury, Jacob. "Becoming NULL: Queer Relations..."
+
+[fn:10] These changes accord with Bristow’s analysis of Wilde’s
+revisions, “eliminating suggestions of physical intimacy between
+painter and model” (xxxvi).
+
+[fn:11] See Gaboury, Jacob. “Becoming NULL: Queer Relations in the
+Excluded Middle.” Women & Performance: a Journal of Feminist Theory.
+28:2, 2018. pp. 143-158.
+
+[fn:12] Check on these figures, make sure their contributions are
+precisely stated.
+
+[fn:13] Give an example: is there a particular folio that McKerrow
+asserted is the authorial version?
+
+[fn:14] Verify that Tanselle makes this point in his essay.
+
+[fn:15] /Lesbian/, for the record, was hardly used.
 
 [fn:16] In response to this question, Caughie and Meyer maintain that
 the issue of gender ontology should remain unresolved, that some
@@ -1579,66 +1162,410 @@ temporal process and not a snapshot,” expresses Elbe’s gender as
 dynamic and relational, an ontology for gender which the TEI cannot
 handle (238).
 
-[fn:15] Lawler’s second explanation behind Wilde’s revisions is more
-superficial. Here, he argues that “in most cases the offensive
-passages shown above in the notes were cut because of their mawkish
-and sentimental writing as much for their affront to contemporary
-moral standards” (65). 
-[fn:14] With his characteristic provocatory arrogance, Wilde ends the letter
-to the /Gazette/, “Yes; there is a terrible moral in Dorian Gray—--a
-moral which the prurient will not be able to find in it, but which
-will be revealed to all whose minds are healthy. Is this an artistic
-error? I fear it is. It is the only error in the book” (“To the Editor
-of the St James Gazette,” June 26 1890). 
+[fn:17] Boyd and Ruberg offer the example from the /Canadian Letters
+and Images Project/, which might use TEI to search words such as
+"'mate' (which also returns such compounds as 'room mate,' 'tent
+mate,' 'bunk mate,' 'bed mate,' and 'hole mate')... to recapture the
+wartime (homo)social and interpersonal contexts in which queer people
+undoubtedly lived, fought, died, connected, and loved" (Boyd and
+Ruberg 66).
 
-[fn:13] Another scholar, Donald Lawler, similarly argues that the "Preface"
-"hold[s] up aesthetic beauty and artistic effect as the only
-legitimate criteria of critical evaluation” (16). Though Wilde may
-have seen the "Preface" as an opportunity to indict those readers who
-would impose a moral judgement on Dorian, as indeed many of his
-critics had done, it buries its messages in paradox and
-contradictions. The effect would be to confuse and distract some
-readers from realizing that they were the objects of Wilde’s critique. 
-[fn:12] /Lesbian/, for the record, was hardly used.
+[fn:18] the dominant hierarchy. While they do address the problem of
+dominance, they do so by diluting it rather than eliminating it: they
+bureaucratize the dominance structure, creating a proliferation of
+hierarchies that eventually defer back into the master hierarchy.
 
-[fn:11] I am grateful to Jason A. Boyd for making this suggestion.
+Overlapping structures, as As XML researcher Jeni Tennison points out,
+may have relations of dominance and containment. Both often occur in
+literary form, where “syntactic (sentence/phrase) structure overlap
+with the prosodic (stanza/line) structure (Tennison “Overlap,
+Containment, and Dominance”). Tennison distinguishes the difference
+between dominance and containment relationships:
+#+begin_quote
+When you’re talking about overlapping structures, it’s useful to make
+the distinction between structures that contain each other and
+structures that dominate each other. Containment is a happenstance
+relationship between ranges while dominance is one that has a
+meaningful semantic. A page may happen to contain a stanza, but a
+poem dominates the stanzas that it contains. (Tennison 2008,
+“Overlap, Containment, and Dominance”; emphasis original)
+#+end_quote
+The hierarchical nature of the TEI does not allow for the separation
+of containment from dominance relationships. However, Tennison
+proposes an alternative markup language, “The Layered Markup and
+Annotation Language,” (LMNL) that prioritizes containment while
+also suggesting dominance. It uses a series of ranges (indicated by
+various types of brackets) that describe start and stop points for an
+element, rather than nesting elements one inside the other, like in
+the TEI. In the example below, the tags are left open to accommodate
+additional ranges:
+#+begin_quote
+[book [title [lang}en{lang]}Genesis{title]} [chapter} [section
+[title}The creation of the world.{title]} [para} [v}[s}[note}In the
+beginning of creation, when God made heaven and earth,{note [alt}In
+the beginning God created heaven and earth.{alt]]{v] [v}the earth
+was without form and void, with darkness over the face of the abyss,
+[note}and a mighty wind that swept{note [alt}and the spirit of God
+hovering{alt]] over the 63 surface of the waters.{s]{v] [v}[s}God
+said, [quote}[s}Let there be a light{s]{quote], and there was
+light;{v] [v}and God saw that the light was good, and he separated
+the light from darkness.{s]{v] [v}[s}He called the light day, and the
+darkness night. So evening came, and morning came, the first
+day.{s]{v] {para] (“The Layered Markup and Annotation Language
+(LMNL)”)
+#+end_quote
+Tennison’s data model indicates dominance relationships by layering
+certain markers, in which the contents of one element can flow into
+the next, rather than through a tree structure, where all elements
+must be nested. What the data structure gains in flexibility, though,
+it loses in legibility. The overlap of elements makes this document
+considerably harder to read, compared to the TEI, where elements are
+neatly contained within one another.
 
-[fn:10] This is an area for research with the TEI. How does current
-research handle overlapping structures and also dominance?
+Jerome McGann's canonical critique against the TEI argues that the
+TEI's structure precludes it from accessing a text's inherent and
+multiple capacity to generate new meanings, what he calls its
+"autopoeitic" capacity. Any single act of segmentation cannot grasp
+the structural relations within the text, which are always shifting,
+always dynamic.
+#+begin_quote
+we instruct the computer to identify (the) basic elements of natural
+language text and we try to ensure that the identification has no
+ambiguities. In natural language, however, the basic unit--—indeed,
+all divisioning of any kind—--is only procedurally determinate. The
+units are arbitrary... Natural language is rife with redundancy and
+ambiguity at every unit and level and throughout its operating
+relations. McGann, "Marking Texts in Many Directions" 92.
+#+end_quote
+The written page is a form that can grasp these kinds of redundancies,
+which may be multiple and in parallel, which he demonstrates with a
+various interpretations and segmentations of a single poem. TEI, by
+contrast, as a "system designed to 'disambiguate'," siphons ambiguity
+into a fixed and determinate encoding schema (McGann 92).
 
-[fn:9] See Module 16, on “Linking, Segmentation, and Alignment,” and
-Module 20, “Non-hierarchical Structures,” in the TEI Guidelines.
+In contrast to manuscript and print, TEI is an /allopoietic/
+technology, which produces something other than itself, which is best
+used a tool for information storage and retrieval.
+#+begin_quote
+TEI is an allopoietic system. Its elements are unambiguously delimited
+and identified a priori, its structure of relations is precisely
+fixed, it is nondynamical, and it is focused on objects that stand
+apart from itself. Indeed, it defines what it marks not only as
+objective, but as objective in exactly the unambiguous terms of the
+system’s a priori categories. This kind of machinery will therefore
+serve only certain, very specific, purposes. The autopoietic
+operations of textual fields—--operations especially pertinent to the
+texts that interest humanities scholars—--lie completely outside the
+range of an order like the TEI. (95-96)
+#+end_quote
+While TEI cannot grasp multiple dimensions of textual meaning, that
+doesn't mean digital tools cannot achieve it. McGann: "We have to
+design and build digital environments for those purposes... the
+deployment of dynamic, topological models for mapping the space of
+digital operations" (96).
 
-[fn:8] Verify that Tanselle makes this point in his essay.  
+This chapter asks, as Julia Flanders puts it, “do we need to queer
+markup, or is markup already queerable?” (“Encoding Identity”).
+According to Flanders, who is the director of the influential Women
+Writers' Project, TEI is inherently queerable through is
+/customizability/. Though the strict tagging structure of the TEI
+forces encoders to organize textual elements as discrete, ordered
+data, it also allows users to create custom tag names to use for
+encoding. This ability of TEI to create unique tags speaks to one of
+its strengths—-its customizability. This customizability, which it
+inherits from its parent language, the eXtensible Markup Language
+(XML), allows users to describe the individual aspects about the text
+that are important to their project. Julia Flanders, who directs The
+Women Writers Project (WWP), frames how TEI’s inherent extensibility
+can be leveraged to address textual ambiguity. According to the WWP:
+#+begin_quote
+Unlike many standardization efforts, the TEI … explicitly
+accommodat[es] variation and debate within its technical framework.
+The TEI Guidelines are designed to be both modular and customizable,
+so that specific projects can choose the relevant portions of the TEI
+and ignore the rest, and can also if necessary create extensions of
+the TEI language to describe facets of the text which the TEI does
+not yet address. (Flanders, “WWP”)
+#+end_quote
+Because TEI is built from a language that allows its users to build
+their own version of that language, it has potential for representing
+the elements necessary for a project by customizing these elements on
+a project-by-project basis.
 
-[fn:7] Give an example: is there a particular folio that McKerrow
-asserted is the authorial version?
+One of these customizations is directly relevant to the encoding of
+queer subject matter, such as the encoding of non-normative genders.
+In /The Diaries of Michael Field/, Marion Thain uses the TEI to mark
+up a complex writing subject, the late 19th-century English poet,
+Michael Field. Michael Field is a pen name for the lesbian couple
+Katharine Bradley and Edith Cooper who, in the diaries, take “the
+assumed names of two separate women, as well as appearing to signify
+one single male identity” (Thain 228). In addition to writing as
+themselves and collectively as Field, the poets take on a number of
+other pen names across the diaries. Fortunately for Thain’s “queer
+encoding” project, the TEI enables the encoding of distinct
+identities:
+#+begin_quote
+[T]he proliferation and slipperiness of names is no mere childish
+caprice but a core part of the articulation of queer: an unhinging of
+“given” or apparently predetermined identity through a strategy that
+articulates identity as constantly shifting, constructed, and
+performative. Text encoding can, in a simple but powerful way, help
+us explore and map this crucial strand of queer identity construction
+across the diary. (233)
+#+end_quote
+Thain’s approach harnesses the hierarchical nature of the TEI to list
+the various references to each personage the ~<persName>~ parent tag.
+The data structure enables the encoding of multiple names for each
+writer within the text, to “render searchable words not in the text
+but intimately tied to it” (Thain 223). As Thain points out, “This is
+not a small issue in a diary in which Katharine Bradley herself is
+referred to by more than 20 different names” (233).
 
-[fn:6] Check on these figures, make sure their contributions are
-precisely stated.  
+While the hierarchical structure of the TEI allows the customization
+of multiple elements, each that can encode its own identity, elements
+are also limited to one value, that is, to one label. That means that
+each ~<person>~ tag, for example, can contain one value for ~<sex>~.
+While multiple persons, like in the case of Michael Fields’ diary, can
+contain multiple sexual identities across them, individually they are
+constrained by their parent tag.
 
-[fn:5] See Gaboury, Jacob. “Becoming NULL: Queer Relations in the
-Excluded Middle.” Women & Performance: a Journal of Feminist Theory.
-28:2, 2018. pp. 143-158.
+At the annual TEI Conference and Members Meeting in 2022, Elisa
+Beshero-Bondar and her team ran up against these issues in their
+proposal for a new ~<gender>~ element for the TEI Guidelines. In
+aiming to expand the expressive potential for marking up gender, they
+encountered the possible risks of reifying normative cultural biases:
+#+begin_quote
+Unexpectedly, we found ourselves confronting the Guidelines’
+prioritization of personhood in discussion of sex, likely stemming
+from the conflation of sex and gender in the current version of the
+Guidelines. In revising the technical specifications describing sex,
+we introduced the term ~<organism>~ to broaden the application of sex
+encoding. We leave it to our community to investigate the fluid
+concepts of gender and sex in their textual manifestations of
+personhood and biological life. 
+#+end_quote
+While their new proposed element, ~<gender>~, gives the team some
+capacity to represent gender as distinct from sex, the tagging
+structure nonetheless perpetuates the notion that both “gender” and
+“sex” serve some concept of personhood. Not only that these elements
+are subordinate to personhood in the TEI data model, but to a kind of
+personhood that can only have one value for each. The proposed
+solutions to this problem, which include exchanging ~<person>~ for the
+more capacious ~<organism>~ or even ~<entity>~, as recently proposed
+in the TEI documentation, keep intact the notion that “sex” and
+“gender” are things or aspects that a person contains, that is, sex as
+something belonging to or expressed by a notion of personhood
+(martindholmes 2022).
 
-[fn:4] These changes accord with Bristow’s analysis of Wilde’s
-revisions, “eliminating suggestions of physical intimacy between
-painter and model” (xxxvi).
+As queer and gender studies scholars might guess, the hierarchical
+nature of the TEI presents an obstacle for encoding identities that
+are dynamic or plural. In research about demographic data, for
+example, Ruberg and Ruelos point out that information about queer
+lives contain components that do not map neatly into data points. They
+explain that, "allowing users to choose only one out of a list of
+identity options remains insufficient to account for the multiple,
+overlapping experiences of self that often character queer identity."
+(Ruberg and Ruelos 4).
 
-[fn:3] See the Norton Critical Edition of /The Picture of Dorian
-Gray/, ed. Michael Patrick Gillespie, for a selected list of
-full-length reviews from the /Scot’s Observer/, the /St James Gazette/
-and the /Daily Chronicle/, and Wilde’s responses.
+This point turns literal in Pamela Caughie and Sabine Meyer attempt ot
+encode a transgender memoir, /Man Into Woman/. The memoir details the
+life narrative of Danish painter Lili Elbe, who undertook one of the
+first gender affirming surgeries in 1930. The attempt to mark up
+Elbe’s complex gender identities brings Caughie and Meyer against the
+structural limitation of the TEI:
+#+begin_quote
+[T]he deeper we got into mark-up, the more evident it became that
+the categories and hierarchies available to us were inadequate for
+our task… to identify a male subject who at times presents himself as
+masquerading as a woman, at others as being inhabited by one, and who
+eventually becomes a woman, in a life history narrated
+retrospectively from the perspective of Lili Elbe. (231)
+#+end_quote
+Here, the limitations of a ~<sex>~ tag—that it only admits one value
+and is subordinate to one concept of personhood—forces these scholars
+to consider the ways that the TEI effectively reifies the notion of
+sex (not to mention of gender) as singular and essential. Fortunately
+for Caughie and Meyer’s project, the fixity that the TEI structure
+imposes upon Elbe as a queer subject brings to the surface deeper
+questions about gender ontologies. The questioning about the TEI leads
+to a questioning about what they call gender’s “taxonomic chaos,” and
+whether “ontologies can ever capture the complex, multi-layered,
+dynamic nature of gender identities” (230).[fn:16]
 
-[fn:2] See pp. 40-54 in Nicolas Frankel, /The Picture of Dorian Gray:
-An Annotated, Uncensored Edition/, for a more complete accounting of
-his role in preparing the typescript for publication. In this
-"uncensored" edition, Frankel attempts to reinstate Wilde’s original
-intentions in the typescript, “representing the novel as Wilde
-envisioned it in the spring of 1890, before Stoddart began to work his
-way through the typescript with his pencil and before Wilde’s later
-self-censorship of the novel” (21).
+Why do Caughie and Meyer struggle to encode Elbe’s identity while
+Thain appears to succeed with Fields’? While a queerness like Fields’
+might be delineated and contained, in Elbe’s there is a quality of
+blending which the markup, by its nature, means to separate and fix.
+Fields’ identity is multiple yet distinct: the diaries proffer “two
+different hands [that] record the experience of two clearly
+differentiated people” (Thain 229). By contrast, Elbe’s identity is
+plural, containing several identities whose relationship to each other
+is ambiguous or continually shifting within one entity. As Caughie and
+Meyer argue, Elbe’s relation to gender is best described
+qualitatively, as one that alternatively “masquerades” or “inhabits”
+simultaneous gender ontologies (Caughie and Meyer 231).
 
-[fn:1] All references to DG90 and DG91 pertain to the Norton Critical
-Edition of The Picture of Dorian Gray, edited by Michael Patrick
-Gillespie.
+To queer markup means using markup in a way that exposes moments of
+non-hierarchy, where it precisely doesn't fit. In "Queer Digital
+Humanities," Jason Boyd and Bo Ruberg argue,
+#+begin_quote
+Applying TEI’s OHCO (Ordered Hierarchy of Content Objects)-informed
+“nesting” markup to a text paradoxically reveals the often
+non-hierarchical, non-nesting wildness of texts, not just in terms of
+structure, but more profoundly in terms of semantics... A queer DH
+editorial method and edition would embrace and foreground the
+indeterminacy, irresolvability, and artificiality within scholarly
+editing, by exposing its markup in new reading interfaces revealing
+the fluidity of the editorial enterprise (not just the text being
+edited) across time.” (Boyd and Ruberg, 2022, p. 65)
+#+end_quote
+In a Queer DH framing, TEI is not just tool for information processing
+and preservation. Rather, it is a tool for revealing precisely what it
+fails to capture.[fn:17]
+
+My own approach toward markup takes the position that it can be used
+to reveal contours, rather than the content, of what cannot be marked
+up. Here, I draw from Abbie L. DeCamp's own use of the tool for
+marking up interview transcripts, and offered a queered XML schema
+that they call ~XM<LGBT/>~. DeCamp explains that while "The schema
+created for the ~XM<LGBT/>~ method intends to work towards a queer
+tool... it is worth being transparent about the ways it both is and is
+not queer as a final product" (11). They explain that,
+#+begin_quote
+I have not yet wrestled completely with whether turning the queer
+experience into data can ever truly do it justice, or if it is always
+an act of modification, of straightening, of consumption.... Although
+XML is “queerable” and can be made to specifically express the aspects
+of language pertaining to queerness that this research was interested
+in, it is still contained within systems that are explicitly not
+queer, binary systems created within heteronormative societal
+standards. (DeCamp, 2020, p. 11)
+#+end_quote
+The custom encoding schema includes series of tags to denote different
+kinds of queer data, such as ~<disclosure>~ to tag "Personal, sexual,
+trauma, or experience," and ~<marking>~, to tag "Difference,
+authority, knowledge, community" (8). DeCamp draws from Munoz to
+explain how this last tag ~<marking>~ works within a logic of "marking
+difference":
+#+begin_quote
+“I have marked via the various attributes of the marking tag where
+students indicate they are different from another group, when they are
+part of a community, when they have knowledge on a subject, and when
+they indicate they are an authority on a subject... This theory of
+marking difference aligns well with José Esteban Munoz’s (1999) theory
+of disidentification. If students are marking themselves as within or
+without a given community, or as holding certain kinds of knowledge,
+they may also be disidentifying, where they take on certain kinds of
+identities as a survival strategy, holding on to parts of a majority
+identity where they need to and exposing in other ways where that same
+identity is harmful to them.” (DeCamp, 2020, p. 8)
+#+end_quote
+De Camp connects the encoding of the XML with Munoz theory of
+disidentification, which describes identity formation as a process
+that "recycling" or "rethinking" dominant culture into minority
+perspectives (31). It is, Munoz explains, "identity with a difference"
+(PAGE). De Camp explains that encoded meaning operates across two
+levels, of personal/social identification (in which a person ""mark
+the ways they are different and the same from other individuals and
+groups" (8)) and of technical components, the XML language of
+encoding. By using XML to mark the places where subjects experience
+disidentification, then XML can be queered. De Camp explains that
+"~XM<LGBT/>~ itself tries to disidentify from the dominant culture of
+computer codes and logics as a way to give queer realities a chance to
+survive in the world of the computer" (8).
+
+My approach is similar, but with a slight difference. Instead of
+explicitly using XML to mark moments of disidentification, I use XML
+as a tool for revealing /the gaps which constitute disidentification/.
+Like De Camp, I create my own queered schema for marking up the
+content of Wilde's revisions on his manuscript, but I also look to the
+gaps of the schema, to precisely where the structure fails to register
+aspects of his revision. Delineating, without attempting to fill,
+these gaps is an essential way that TEI, drawing from Munoz's theory,
+may be used as a queer tool.
+
+Disidentification, Muñoz explains, is often prompted by a call. It is
+an Althusserian moment of interpellation, or "failed
+interpellation"---one that has been taken, appropriated, "reformatted"
+for alternative purposes (Muñoz 7, 4).
+
+Muñoz writes about an early experience of disidentification that
+occured when he was a child. Watching a late-night television show
+with his mother, he saw a character that induced a simutaneously
+terrifying and exhilarating reaction. He sees,
+#+begin_quote
+an amazingly queeny Truman Capote describe the work of fellow writer
+Jack Kerouac as not writing but, instead, typing. I am certain that my
+pre-out consciousness was completely terrified by the swishy spectacle
+of Capote's performance. But I also remember feeling a deep pleasure
+in hearing Capote make language, in 'getting' the fantastic bitchiness
+of his quip. (Muñoz 4)
+#+end_quote
+It is not just Capote's dig, but a peculiar quality, its /fantatic
+bitchiness/, which reaches out to Muñoz. The term bitch, traditionally
+meant to insult a malicious or aggressive woman, is here applied to
+the male Capote, and endowed with an allure of the imaginative, the
+spectacular. It is this excessiveness which prompts identification in
+Muñoz, an identification that is both "exhilarating" and
+"terrif[ying]."
+
+And this is an important quality of disidentification: it combines
+feelings, affects, qualities that would otherwise be in conflict. For
+example, it can work through contrasting feelings like power and shame
+in tandem. Muñoz draws from his mentor, Eve Sedgwick who, in "Queer
+Performativity," writes about shame as an "integral" and "residual"
+component of identity, one that is necessary to queer identity
+formation. "[L]ike a melancholic subject holding on to a lost object,"
+Muñoz explains, "a disidentifying subject works to... invest it with
+new life" (12). He continues,
+#+begin_quote
+To disidentify is to read oneself and one's own life narrative in a
+moment, object, or subject that is not culturally coded to 'connect'
+with the disidentifying subject. It is not to pick and choose what one
+takes out of an identification. It is not to willfully evacuate the
+politically dubious or shameful components within an identificatory
+locus. Rather, it is the reworking of those energies that do not elide
+the 'harmful' or contradictory components of any identity. (12)
+#+end_quote
+There is an aspect of taking what is not meant for you, and of also
+holding onto something that must be disavowed. The openly gay literati
+Truman Capote was not culturally coded to connect with the Cuban
+immigrant living in south Florida. Muñoz cannot, at that time, fully
+identify with the "queeny" Capote. What he could do, however, was to
+get his joke. The fantastic bitchiness, the catty, feminine energy of
+it, transmuted queerness into a version that Muñoz could absorbed as
+he parsed it.
+
+The way that disidentification combines conflicting qualities departs
+from other identification processes. To theorize disidentification,
+Muñoz draws from what was was then called Women of Color feminism,
+championed in the writers Norma Alarcón, Cherríe Moraga, Gloria E.
+Anzaldúa, and Chela Sandoval, and in particular the influential
+anthology, /This Bridge Called My Back: Writings by Radical Women of
+Color/, first published in 1981, edited by Moraga and Anzaldúa, and
+containing an essay by Alarcón. Alarcón's concept of
+"identity-in-difference," breaks with the previous paradigm of
+counteridentification, "a stage in feminist discourse in which
+counteridentification with men is the only way in which one became a
+woman" (22). Muñoz explains that "Alarcón identifies the weakness of
+this strategy as its inability to speak to lesbians and women of color
+who must negotiate multiple antagonisms within the social, including
+antagonisms posed by white women" (22). Instead, Alarcón's concept of
+identity-in-difference offers an alternative route, one that moves
+beyond counteridentification into /disidentification/.
+
+Disidentification is a re-formatting of a dominant code to encompass
+minoritarian experience. It "scrambles and reconstructs the encoded
+message of a cultural text" and "proceeds to use this code as raw
+material for representing a disempowered politics or positionality
+that has been rendered unthinkable by the dominant culture" (Muñoz
+31).
+
+Disidentification is a process that reveals gaps in what has been
+taken, assimilated, appropriated. There is a holding on to what was
+lost, in a melancholic sense. Muñoz explains that, "Like melancholia,
+disidentification is an ambivalent structure of feeling that works to
+retain the problematic object and tap into the energies that are
+produced by contradictions and ambivalences" (Muñoz 71). In the clash
+between dominant and minority registers, something will have been left
+out.

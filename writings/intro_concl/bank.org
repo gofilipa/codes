@@ -1,0 +1,184 @@
+*** bostock
+Outline
+- "small gestures"
+  - what Alito and Thomas's angrily worded dissent call "brazen abuse"
+    of authority, referring to as a "pirate ship" of interpretation.
+  - what Kavanaugh describes as an issue of ordinary meaning. 
+- the two justices have a difference of interpreting Title VII
+  - Title VII quote
+  - Gorsuch argues that the individual phrases of the statute protect
+    sexual orientation via protecting sex.
+    - wouldn't happen in the other sex.
+    - takes apart phrasing to prove this is the right reading.
+- Does sex protect orientation?
+  - it depends on how you read it.
+  - In the way that Gorsuch reads it, yes.
+  - But Kavanaugh argues that it's not what the law means in the way it
+    was written.
+    - qoute: It can only read that way if it is taken apart and put
+      back together again.
+    - What Gorsuch is doing a kind of /queering of the law as
+      written/. He is taking it apart, wiggling and tapping each word,
+      and then putting it back together again.
+- I agree with Kavanaugh, that it's reading it not how it's meant to
+  be read. That its a queer reading of Title VII.
+  - But I also think that queer readings are necessary.
+    - "small gestures," as Gorsuch writes, "have unexpected
+      consequences" (Gorsuch 2).
+
+Alito and Thomas dissent, 54 pages
+#+begin_quote
+"There is only one word for what the Court has done today:
+legislation." (Alito and Thomas 1).
+
+"A more brazen abuse of our authority to interpret statutes is hard to
+recall" (Alito and Thomas 3).
+
+"The Court’s opinion is like a pirate ship. It sails under a
+textualist flag, but what it actually represents is a theory of
+statutory interpretation that Justice Scalia excoriated––the theory
+that courts should “update” old statutes so that they better reflect
+the current values of society" (Alito and Thomas 3).
+
+"The discharged employees have one thing in common. It is not
+biological sex, attraction to men, or attraction to women. It is
+attraction to members of their own sex—-in a word, sexual
+orientation.... The Court tries to prove that “it is impossible to
+discriminate against a person for being homosexual or transgender
+without discriminating against that individual based on sex,” ante, at
+9, but as has been shown, it is entirely possible for an employer to
+do just that." (Alito and Thomas 17).
+
+"In 1964, ordinary Americans reading the text of Title VII would not
+have dreamed that discrimination because of sex meant discrimination
+because of sexual orientation, much less gender identity" (Alito and
+Thomas 25).
+
+"Justice Scalia was perfectly clear on this point. The words of a law,
+he insisted, “mean what they conveyed to reasonable people at the
+time.” Reading Law, at 16 (emphasis added)." (Alito and Thomas 23)
+#+end_quote
+
+Gorsuch opinion
+#+begin_quote
+"Sometimes, small gestures have unexpected consequences." (Gorsuch,
+majority opinion, 2).
+
+"An employer who fired an individual for being homosexual or
+transgender fires taht person for traits or actions it would not have
+questioned in members of the opposite sex.... exactly what Title VII
+forbids." (Gorsuch, majority opinion, 2).
+
+"We must determine the ordinary public meaning of Title VII’s command
+that it is “unlawful . . . for an employer to fail or refuse to hire
+or to discharge any individual, or otherwise to discriminate against
+any individual with respect to his compensation, terms, conditions, or
+privileges of employment, because of such individual’s race, color,
+religion, sex, or national origin.” §2000e–2(a)(1)." (Gorsuch 4).
+
+First, "sex" is written in a way that enables it to be a factor, but
+not by necessity the primary one, in discrimination. The phase
+"because of sex" is what Gorsuch calls a "but-for" cause, "but-for
+test directs us to change one thing at a time and see if the outcome
+changes. If it does, we have found a but-for cause." (Gorsuch 5).
+
+Second, "discriminate against any individual," means that the
+discrimination cannot be generalized to groups, but pertains to
+individuals. An employer, then, who singles out a particular quality
+of a particular person, can be liable even if they tend to treat the
+group a person is from favorably. For example, "So an employer who
+fires a woman, Hannah, because she is insufficiently feminine and also
+fires a man, Bob, for being insufficiently masculine may treat men and
+women as groups more or less equally. But in both cases the employer
+fires an individual in part because of sex." (Gorsuch 9).
+
+"From the ordinary public meaning of the statute’s language at the
+time of the law’s adoption, a straightforward rule emerges: An
+employer violates Title VII when it intentionally fires an individual
+employee based in part on sex" (Gorsuch, majority opinion, 9).
+#+end_quote
+
+Kavanaugh dissent
+#+begin_quote
+"This case boils down to one fundamental question: Who decides?"
+(Kavanaugh 1).
+
+"We are judges, not Members of Congress" (Kavanaugh 2).
+
+"the plaintiffs here... have advanced a novel and creative argument...
+[that] discrimination because of sexual orientation always qualifies
+as discrimination because of sex" (kavanaugh 5).
+
+Ordinary vs literal:
+- "A statutory ban on “vehicles in the park” would literally encompass
+  a baby stroller. But no good judge would interpret the statute that
+  way because the word “vehicle,” in its ordinary meaning, does not
+  encompass baby strollers" (Kavanaugh 7).
+
+"this Court’s precedents and longstanding principles of statutory
+interpretation teach a clear lesson: Do not simply split statutory
+phrases into their component words, look up each in a dictionary, and
+then mechanically put them together again, as the majority opinion
+today mistakenly does." (Kavanaugh 11).
+
+"Bostock and Zarda were fired because they were gay, not because they
+were men." (Kavanaugh 12).
+
+"It also rewrites history. Seneca Falls was not Stonewall. The women’s
+rights movement was not (and is not) the gay rights movement, although
+many people obviously support or participate in both. So to think that
+sexual orientation discrimination is just a form of sex discrimination
+is not just a mistake of language and psychology, but also a mistake
+of history and sociology." (Kavanaugh 13).
+#+end_quote
+*** Ruha Benjamin asserts that “the road to inequity is paved with technical fixes,” where newer
+technologies reproduce bias and discrimination under the guise of
+objectivity and progressivism (7). Benjamin’s work surfaces how
+innovations in tracking, labelling, and monetizing data extend racist
+paradigms into new tools, such as databases for financial services
+that associate “black names” with criminality (Benjamin 5).3 The
+assumption of neutrality obscures the principles driving tool
+development, as well as those who design and carry out those
+principles. Benjamin explains that, “bias enters through the backdoor
+of design optimization in which the humans who create the algorithms
+are hidden from view” (5-6).
+*** Deformance, coined by Jerome McGann and Lisa Samuels, describes the
+act of distorting, disordering, or re-assembling literary material,
+with the goal of estranging the reader from their familiarity of the
+text. McGann and Samuels explain that while electronic formats reduce
+complex literary elements into to computable components, they also
+confront the reader with new opportunities for analysis. By
+continually subscribing the text to new configurations, digital tools
+can expose the semantic potentialities of the text’s latent aspects,
+a quality that McGann refers to as a text’s “quantum poetics,”
+explaining that, “Aesthetic space is organized like quantum space,
+where the ‘identity’ of the elements making up the space
+are perceived to shift and change, even reverse themselves, when
+measures of attention move across discrete quantum levels” (McGann
+183).
+*** Gloria Anzaldúa describes as el choque, a bodily experience of
+collision between two opposing forces. In the experience of the
+choque, “The ambivalence from the clash of voices results in mental
+and emotional states of perplexity… de un alma atrapado entre
+el mundo del espiritu y el mundo de la técnica” (Anzaldúa 78).
+*** rawness
+
+In addition to neutrality, this dissertation unpacks an assumption
+about data, that it can be gathered or processed in a “raw” or
+unaltered state. Because data always undergoes a transformation from
+real-world objects and phenomena into electronic format (like CSV,
+JSON, and XML),4 some complexity and nuance is always compromised,
+and data structures represent data that has already been reduced in
+some way. As Johanna Drucker explains, each piece of data carries
+with it the result of many interpretive decisions. To highlight the
+reductions of data, a term that deceptively connotes that which is
+“given,” Drucker proposes thinking of data as “capta,” suggesting
+that which is captured or taken. Moreover, she argues, the visual
+display of data obscures its observer-dependant origins: “the
+graphical presentation of supposedly selfevident information…
+conceals these complexities, and the interpretative factors that bring
+the numerics into being, under a guise of graphical legibility” (par.
+23). To dissolve these assumptions of raw data, Drucker experiments
+with turning graphical metrics like lines and bars on a graph from
+discrete entities into expressive forms that break, blur, or bleed
+into one another.

@@ -5,8 +5,7 @@ This chapter proposes a new reading method under Sedgwickian logics of
 reparative to read the proliferation of transphobic language online
 and in public life.
 
-** draft
-*** introduction
+** introduction
 Over 25 years ago, Eve Kosofsky Sedgwick has a conversation with her
 friend, Cindy Patton, about the governmental neglect in response to
 the AIDs pandemic. Sedgwick asks Patton, an AIDs historian, what might
@@ -56,7 +55,7 @@ computational workflows, I gather and analyze a custom dataset of
 transphobic text, which I then read for evidence of what transphobia
 does, how it operates as galvanizing force in conservative discourse.
 
-*** paranoia and capture
+** paranoia and capture
 Paranoia, according to Sedgwick, is characterized by five qualities.
 Paranoia, in turn,
 
@@ -411,7 +410,7 @@ individual expression. That language can be a form or structure
 distinct from content, from materiality. This launders language
 expression into an immaterial form.
 
-*** web scraping
+** web scraping
 I now turn to web scraping to examine how it works programmatically
 upon language according to a scaled-up ethos.
 
@@ -559,7 +558,7 @@ stores its database of article information.
 In the next section, I explore reparative reading as a paradigm that
 might help re-think web scraping practices. 
 
-*** reparative reading
+** reparative reading
 The shift from paranoid to reparative reading pivots around knowledge;
 from an orientation around knowledge as /content/ to knowledge as
 /practice/. It takes literally Sedgwick's question, "what does
@@ -1046,7 +1045,7 @@ code of gender, but an individual. In other words, the conservative
 position proceeds, it is a personal sense of gender which gender
 non-conforming people appropriate as personal.
 
-*** conclusion
+** conclusion
 Queer persons, Sedgwick explains, are indelibly structured through
 their encounters with shame.
 #+begin_quote
@@ -1355,8 +1354,7 @@ Laws for Neural Language Models.” arXiv:2001.08361. Preprint, arXiv,
 January 23, 2020. https://doi.org/10.48550/arXiv.2001.08361.
 
 [fn:3] “From Googlebot to GPTBot: Who’s Crawling Your Site in
-2025.” The Cloudflare Blog, 1 July 2025,
-https://blog.cloudflare.com/from-googlebot-to-gptbot-whos-crawling-your-site-in-2025/.
+2025.” The Cloudflare Blog, 1 July 2025.
 
 [fn:4] Chandrasekhar, Ramya. Legal Frictions for Data Openness:
 Reflections from a Case-Study on Re-Use of the Open Web for AI

@@ -1,0 +1,75 @@
+
+* conclusion
+** components
+- hook
+  - Judith Butler's S&F 2026 keynote: about "incit[ing] our own
+    passions"
+  - People's AI Assembly, focus on humanizing as method of resistance.
+    - Dehumanization is a strong tool for conscripting people into
+      narratives of AI heaven or hell. 
+- main takeaways from each chapter.
+- where the end brings us; what matters now?
+- what comes next?
+
+** draft
+*** chapter takeaways
+
+From chapter one, Sedgwick's reparative reading shows how one might
+take techniques of text capture use them otherwise. That rather than
+use text capture for accumulating content, one might use it for
+reading movement, for understanding how certain gender phobias are
+incited and mobilized. A scaled down, slow approach to reading allows
+one to go deep into something that may be denigrating or oppressive in
+order to find something sustaining.
+
+/Add to chapter one:/
+- The /outrage/ surrounding the transphobic discourse reveals an
+  overflow of contradictory feelings around gender; that it subscribes
+  to a public code until the moment that code is violated, when it
+  becomes personal. This shows not only how the accuser is attached to
+  the very allegations that she commits to the "other side"; but more
+  deeply, that gender is something which /is/ simultaneously and
+  irresolvably public and private. And more quietly, it suggests that
+  those who queer gender might luxuriate in the terms of subjectivity.
+
+Chapter two draws from Butler's gender performativity in order to
+propose an iterative text analysis practice that builds multiplicity
+from binary gender terms. While the analysis maintains the binary
+form, it fills that space with different terms. Femininity is
+associated with passion and power, while masculinity is associated
+with division and despair. Binary gender thus takes on a fluidity that
+continually shifts depending on what direction one takes.
+
+/Add to chapter two:/
+- The binary form is maintained, but it is filled with different
+  terms.
+- There are distinct associations that occur with Orlando as a man and
+  as a woman, but these don't bear out existing stereotypes about
+  masculinity and femininity.
+
+Chapter three draws from disidentification to use markup into a
+strategy for outlining, rather than filling in, information. It
+becomes a tool for tracing the edge, figuring the contour, showing the
+gaps of what cannot be pinned down. Applying this strategy to Oscar
+Wilde's manuscript of /The Picture of Dorian Gray/, which he revised
+heavily to remove or obscure homosexual references and innuendos,
+shows that reworking or "re-formatting" identity always involves loss,
+something which cannot be figured into the domimant schema. For
+Wilde's text, this loss is the cruisey and histrionic dimensions of
+queer desire that he suppresses from the manuscript. This loss, which
+was necessary in order for Wilde's text to pass the censors, allows
+queerness to retain that cannot be relinquished to dominant schemas.
+
+Chapter four draws from Black feminist theorizing on the flesh to read
+materiality into seemingly immaterial digital forms---the various
+surfaces of software that lead to the final illusion of highly
+manipulable, ephemeral, even vulnerable objects on the computer
+screen. It finds that these supposedly immaterial layers contain
+elements of formal materiality that can sustain seemingly irresolvable
+differences between self and other.
+
+Chapter five draws from trans studies theorizing on body dysphoria to
+read experiences of the same in machine learning generated text. It
+shows how ML tools, as mechanisms that reduce language expressions to
+a statistical mean, are ideal for studying common and shared elements
+of particularly normative investments. 

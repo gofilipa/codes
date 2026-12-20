@@ -1,4 +1,4 @@
-% Created 2026-12-09 Wed 18:57
+% Created 2026-12-18 Fri 12:44
 % Intended LaTeX compiler: pdflatex
 \documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
@@ -26,35 +26,31 @@
 
 \tableofcontents
 
-\section{CHAPTER TWO "Text Analysis"}
-\label{sec:orga58192f}
+\section{Text Analysis}
+\label{sec:orgf21b1f1}
 
 \subsection{Doubt}
-\label{sec:org32392ea}
-1
-
+\label{sec:org4f30b8d}
 The novel \emph{Orlando: A Biography} (1928), by Virginia Woolf, famously
 opens with an assertive gender designation followed by an immediate
 qualification:
 
 \begin{quote}
-He---\emph{for there could be no doubt of his sex}, though the fashion of
-the time did something to disguise it--- (italics mine, 11)
+He---for there could be no doubt of his sex, though the fashion of the
+time did something to disguise it--- (11)
 \end{quote}
-
-2
 
 In order to perform quantitative text analysis on this text, the
 standard tasks of "pre-processing" or "cleaning" would evacuate this
-sentence of its gender qualification. Cleaning the first sentence not
-only would strip it of its pronouns, including the gender assertion in
+sentence of its gender qualification. Not only would cleaning the
+sentence strip it of its pronouns, including the gender assertion in
 the first word, "He," it would also cut the em dash immediately
-following "He," signaling the entrance of the narrator and his
-conspicuous certitude, "---for there could be no doubt of his sex."
+following "He," a dash that signals the entrance of the narrator and
+his conspicuous certitude, "\emph{---for there could be no doubt of his
+sex}."
+
 After cleaning, the first setnence would appear as the following list
 of words:
-
-3
 
 \begin{quote}
 ‘could’, ‘doubt’, ‘sex’, ‘though’, ‘fashion’, ‘time’, ‘something’,
@@ -71,38 +67,29 @@ substantial features like nouns, verbs, adverbs, and adjectives. Text
 analysis requires removing such "minor" elements of language in order
 to find connections among more apparently substantial terms.
 
-4
-
-However, the word "He," and the em dash following and accentuating
-that "He," is hardly minor in a text that interrogates gender
-differences and whose protagonist experiences their own shift in
-gender. Indeed, as Pamela Caughie puts it, the pronoun and punctuation
-in the first sentence effectively announces the book's investment in
-subverting gender norms: "immediately our doubt is aroused\ldots{} The
-emphasis on an innocent pronoun makes it suspect" ("Double Discourse"
-42).
-
-5
+However, such elements are hardly minor in a text whose protagonist
+experiences their own shift in gender. Indeed, as Pamela Caughie puts
+it, the pronoun and punctuation in the first sentence effectively
+announces the book's investment in subverting gender norms; "the
+emphasis on an innocent pronoun makes it suspect", "immediately our
+doubt is aroused" ("Double Discourse" 42).
 
 This chapter examines how quantitative text analysis might be used to
 analyze gender, using Woolf’s \emph{Orlando} as a test case. It explores an
 experimental approach to text analysis that draws from computer
-programming and gender theory, Judith Butler's theory of gender
-performativity. This analysis surfaces a mechanism, specifically a
-technical constraint, common to both text analysis and gender
-performativity, which is \emph{iteration}. I demonstrate that the logic of
+programming and Judith Butler's theory of gender performativity. This
+analysis surfaces a mechanism common to both text analysis and gender
+performativity, which is \emph{iteration}. I argue that the logic of
 repetition that drives iteration can be re-worked into a new text
 analysis procedure that brings previously suppressed details about
 gender, and the gender binary, to the surface. The final section of
-the chapter thus illustrates a text analysis method that re-signifies
-the meaning of binary gender terms, of "man" and "woman." It works
-within the constraining structure of iteration in order to destabilize
-the binary from the inside.
+the chapter illustrates this argument in a text analysis method that
+re-signifies the meaning the term "man" and "woman." It works within
+the constraining structure of iteration in order to destabilize the
+these terms, and the binary that holds them, from the inside.
 
 \subsection{Falsifiable}
-\label{sec:org9a72c45}
-1
-
+\label{sec:orgaa7aa9f}
 The history of text analysis as a practice has been traced to many
 origins.\footnote{One rendition traces this lineage to Roberto Busa, an Italian
 Jesuit priest who authored the first digital condordance, the \emph{Index
@@ -118,8 +105,6 @@ Distant reading, by Moretti's account, involves counting up textual
 features to derive textual patterns and make inferences. It is an
 analytical perspective where "distance," he explains, "is a condition
 of knowledge" (\emph{Distant Reading} 48).
-
-2
 
 Shortly after the publication of a \emph{New York Times} profile of the
 scholar, three of his former students came forward to accuse him of
@@ -138,11 +123,9 @@ remained silent for all these years because I was in academia"
 \end{quote}
 When the women came forward, Stanford went no further than claiming
 they would review the cases. There has been no record of an inquiry,
-investigation, or any repercussions for Moretti (Liu, Knowles,
-"Harassment, assault allegations against Moretti span three
-campuses"). He remains an Emeritus Professor at Stanford.
-
-3
+investigation, or any repercussions for Moretti, and he remains
+Professor Emeritus at the same institution (Liu, Knowles, "Harassment,
+assault allegations against Moretti span three campuses"). 
 
 At the time of the alleged assault, Moretti was riding his first wave
 of academic celebrity. Invited to teach at Berkeley, he had just
@@ -177,8 +160,6 @@ Volume 75, 2017, Pages 284-298, ISSN 0167-739X
 alternative interpretations by supplying conclusions that are, in
 Moretti's words, “coherent, univocal, and complete” (“Soul” 21).
 
-4
-
 Twenty years later, falsifiable criticism finds an ideal toolset in
 quantitative practices. Rather than close attention to individual
 samples, quantification counts patterns of specific features across
@@ -189,15 +170,9 @@ interpreptations. As Moretti explains, "If we want to understand the
 system in its entirety, we must accept losing something. We always pay
 a price for theoretical knowledge" (\emph{Distant Reading} 49).
 
-5
-
 As a graduate student, I found Moretti's writing both striking and
 alluring. He is an assertive writer, using mostly short sentences that
-give his prose a plucky rhythm. Moreover, despite drawing from
-disparate fields of knowledge, such as evolutionary theory, systems
-theory, and Marxism, his arguments seem to circle methodically around
-a drain so that, as long as you're following him, there appears to be
-no alternative. Paragraphs begin with sentences like,
+give his prose a plucky rhythm. Paragraphs begin with sentences like,
 
 \begin{quote}
 So, the market selects the canon. (69)
@@ -242,8 +217,6 @@ vastly different views on the role of quantitative methods for
 studying literature, Da and Moretti appear to agree that these methods
 ought to provide results that are, at the very least, reproducible.}
 
-6
-
 In one of the more famous essays from \emph{Distant Reading}, "Style, Inc.:
 Reflections on 7000 Titles (British Novels, 1740-1850)" Moretti uses
 text analysis to study the market for British novels from 1740 - 1850.
@@ -266,13 +239,35 @@ moves at each stage of his analysis: “try to explain,” “suggest,”
 "make a little attempt." As Stephen Ramsay points out, "data is
 presented to us\ldots{} not as something that is also in need of
 interpretation" (Ramsay, \emph{Reading Machines} 5). Proffering his
-insights as a description of reality, Moretti misrepresents the role
-that inferential thinking plays in his analysis, which contain
-provocative conclusions, for example, that titles function as a proxy
-for market forces, as "a code, in the market\ldots{} where the novel as
-language meets the novel as commodity" (\emph{Distant Reading} 181).
+insights as a description of reality, Moretti underplays the role that
+inferential thinking plays in his analysis, which contain provocative
+conclusions, for example, that titles function as a proxy for market
+forces, as "a code, in the market\ldots{} where the novel as language meets
+the novel as commodity" (\emph{Distant Reading} 181).
 
-8
+\begin{quote}
+ADD ON RAMSAY
+
+When we say that some data “confirms” a hypothesis, we are collapsing
+the computational procedure with rhetoric. We are saying that the
+data, the diagram, graph, etc., makes an argument, which data never
+does on its own.
+
+In fact, the algorithmic critical act is a process, which includes the
+question (provided from the critic), the input of data, by the critic,
+the assembly or generation of data by the computer, the inferences
+drawn by the critic.
+
+The analysis always contains a rhetorical component:
+
+“The understanding promised us by the critical act arises not from a
+presentation of facts, but from the elaboration of a gestalt, and it
+rightfully includes the vague reference, the conjectured similitude,
+the ironic twist, and the dramatic turn. In the spirit of inventio,
+the critic freely employs the rhetorical acts of conjecture---not so
+that a given matter can be settled, but in order that the matter might
+become richer, deeper, and ever more complicated” (16).
+\end{quote}
 
 Crucially, as Lauren Klein points out, distant reading can overlook
 details which are necessary to cultural critique. In a talk titled
@@ -301,26 +296,21 @@ slavery today" (665). Her work demonstrates that sometimes, entire
 lives are deeply deeply distributed text, and require close and
 careful reading. 
 
-10
+Indeed, the faith in the falsifiable may be a proxy for not only
+avoiding certain kinds of cultural critique, but for amplifying and
+valorizing of what is seemingly objective---in particular, the
+counting of words. With word counts and their resulting graphs and
+charts doing the work of analysis, one finally closes down the pesky,
+subjective interpretations asssociated with close reading. As Moretti
+says, "we know how to read texts, now let's learn how \emph{not} to read
+them" (\emph{Distant Reading} 48).
 
-Indeed, the faith in the falsifiable may be a proxy for avoiding
-certain kinds of cultural critique. More than avoidant, I want to
-argue, fasifiable criticism is intellectually coercive. It functions
-through an amplification and valorization of what is seemingly
-objective---in particular, the counting of words. With word counts and
-their resulting graphs and charts doing the work of analysis, one
-finally closes down the pesky, subjective interpretations asssociated
-with close reading. As Moretti says, "we know how to read texts, now
-let's learn how \emph{not} to read them" (\emph{Distant Reading} 48).
-
-But more than that, it can also be a way of silencing less prominent
-or otherwise inconvenient views. As an imposition of a view from the
-top, it functions like other hierarchies of power, like academic
-prestige. Like when an older, accomplished male professor gets away
-with telling a young, female graduate student that "You American girls
-say No when you mean Yes".
-
-11
+It is, in other words, a way of silencing less prominent or otherwise
+inconvenient views. As an imposition of a view from the top, it
+functions like other hierarchies of power, like academic prestige.
+Like when an older, accomplished male professor gets away with telling
+a young, female graduate student that "You American girls say No when
+you mean Yes".
 
 Since Moretti, however, there have been many liteary scholars that
 push back against the apparent objectivity of reproducible methods.
@@ -343,32 +333,28 @@ terms like "meant," "kissed," "tone." The results, which Underwood
 presents in a visual chart showing two diagonals crossed in
 opposition, dramatizes a perspectival shift between the two genders.
 
-12
-
 In this example, the reinscription of the "binary structure" happens
 not only in the choice of model, a classification (i.e. binary) model
 which makes predictions on a yes/no or, in this case, a male/femal
 scale. It also happens with the choice in visualizing the results in a
-way that places male and female genders in opposition. The diagonal
-reinforce a stereotypical active/passive binary (among other binaries)
-between men and women and, although based on agreement between the
-genders and their relationships to themselves, nonetheless imposes an
-\emph{opposition} between how male and female authors describe each other.
+way that places male and female genders in opposition. The diagonal in
+Underwood's visualization reinforces a stereotypical active/passive
+binary (among other binaries) between men and women. Although based on
+agreement between the genders and their relationships to themselves,
+the diagram nonetheless imposes an \emph{opposition} between how male and
+female authors describe each other. When explaining the visualization,
+Underwood himself admits that "gender theorists will be frustrated by
+the binary structure\ldots{} I needed a simple picture, frankly, in order
+to explain how a quantitative model can be said to represent a
+perspective" (“Machine Learning and Human Perspective” 98).
 
-When explaining the diagram, Underwood himself admits that "gender
-theorists will be frustrated by the binary structure of the diagram\ldots{}
-I needed a simple picture, frankly, in order to explain how a
-quantitative model can be said to represent a perspective" (“Machine
-Learning and Human Perspective” 98). Beyond this reification of the
-gender binary, however, Underwood's visualization effectively deploys
-the binary \emph{as a model} for proving the value of quantitative methods.
-In order for his experiment to take place, the gender binary is a
-necessary presumption, a "ground truth," that makes the choice of a
-classification model appear appropriate. In other words, before he
-even constructs the diagram, gender roles have been already
-manufactured into opposition.
-
-14
+Beyond this reification of the gender binary, however, Underwood's
+visualization effectively deploys the binary \emph{as a model} for proving
+the value of quantitative methods. In order for his experiment to take
+place, the gender binary is a necessary presumption, a "ground truth,"
+that makes the choice of a classification model appear appropriate. In
+other words, before he even constructs the diagram, gender roles have
+been already manufactured into opposition.
 
 Posing one gender against another is not, I believe, as provocative as
 work that explicitly deconstruct these categories (and categorization)
@@ -378,8 +364,6 @@ draw gender into genre. She creates doubly refracted categories like,
 "men writing as men," "women writing as women," "women writing as
 men," "men writing as women."\footnote{Mandell, Laura. "Gender and Cultural Analytics:: Finding or
 Making Stereotypes?" par. 35.}
-
-15
 
 Applying text analysis to racial categories, Edwin Roland and Richard
 Jean So explore whether a machine can correctly identify the race of a
@@ -413,8 +397,6 @@ their analysis to connect gender to race: “the moment David develops a
 troubled relationship to normative masculinity [as] also the moment he
 becomes ‘White’” (71).
 
-16
-
 Like Underwood, So and Roland began with the binary form, the binary
 categories of Black/White. But unlike Underwood, they ended with its
 fracturing. This fracturing, evident in the computer's
@@ -429,9 +411,7 @@ back at the critic. It brings us closer to the methodology that I
 outline in the next section, \emph{iteration}.
 
 \subsection{Iteration in gender}
-\label{sec:org7f7104e}
-2
-
+\label{sec:orgf3d68e1}
 I now turn to Judith Butler's theory of gender performativity,\footnote{Some text analysis projects take the language of performance
 and qualities of the performative to describe and conceptualize their
 methodologies. For example, Mandell's project takes the behavioral
@@ -471,12 +451,11 @@ explains that gender performativity is a pre-determined procedure that
 gender\ldots{}. on the contrary, gender is part of what decides the
 subject" (ix).
 
-In Butler's theory, iteration is a \emph{perpetual re-creation of norms},
+In Butler's theory, iteration is a perpetual re-creation of norms,
 which effectively \emph{produces and re-produces power}. As Butler
 explains, "performativity must be understood not as a singular or
 deliberate 'act,' but, rather, as the reiterative and citational
 practice by which discourse produces the effects that it names" (xii).
-
 For example, according to Butler, it is through performativity that
 "sexed" bodies emerge. They explain that "'Sex' is not a simple fact
 or static condition of a body, but a process whereby regulatory norms
@@ -485,12 +464,11 @@ reiteration of those norms" (xii). What appears as physical or
 biological category is actually a discursive "sedimentation," formed
 through continual repetition.
 
-Despite this compulsive repetition, performativity can be subverted,
-according to Butler. Subversion is possible through manipulating the
-iterative process. This manipulation brings something something
-unexpected and extraneous into performativiy, while nonetheless
-staying within the boundary of the permissable.
-
+Despite this compulsive repetition, performativity can be subverted.
+Subversion is possible through manipulating the iterative process.
+This manipulation brings something something unexpected and extraneous
+into performativiy, while nonetheless staying within the boundary of
+the permissable.
 
 To theorize what is permissable and what is not, Butler draws from
 poststructuralist feminist theorist Luce Irigaray's theory of the
@@ -508,14 +486,14 @@ from which the Male/Female binary comes into intelligibility: "The
 economy that claims to include the feminine as the subordinate term in
 a binary opposition of masculine/feminine excludes the feminine,
 produces the feminine as that which must be excluded for that economy
-to operate" (10). As it happens, Butler refers to the excluded
-feminine as a \emph{matrix}. With its etymological associations to
-"mother," "mater," and the "womb," the matrix is a generative force,
-"an inscriptional space that\ldots{} designates the constitutive outside of
-the Platonic economy; it is what must be excluded for that economy to
-posture as internally coherent" (12-13).
+to operate" (10). Butler refers to the excluded feminine as a
+\emph{matrix}. With its etymological associations to "mother," "mater," and
+the "womb," the matrix is a generative force, "an inscriptional space
+that\ldots{} designates the constitutive outside of the Platonic economy;
+it is what must be excluded for that economy to posture as internally
+coherent" (12-13).
 
-It is not possible, according to Butler (following Irigary), to invoke
+It is not possible, according to Butler, following Irigary, to invoke
 the excluded feminine outside of masculine parameters. However,
 subversion is possible by breaking open performativity processes,
 specifically, the process of iteration. For performativity, whereby
@@ -533,9 +511,7 @@ identifications which are effectively rejected when one makes a claim
 to identity. Gender identity must be, through iteration, stabilized
 repeatedly throguh a field of potential exclusions.
 
-8
-
-Ant it is the material of the excluded which can come back, Butler
+And it is the material of the excluded which can come back, Butler
 says, as a "troubling return" (xxx). As Butler explains, every
 "identification takes place through a repudiation which produces a
 domain of abjection" (xiii). These repudiated, disavowed identities
@@ -543,8 +519,6 @@ offer "a field of disruptive possibillities," where terms may draw
 from rejected meanings to be resignified. Such resignfications
 "threaten to expose the self-grounding presumptions of the sexed
 subject" (xiii).
-
-9
 
 Butler offers an example with the term "queer," which is a term that
 harnesses its own history of repudiation for political purposes. The
@@ -561,7 +535,7 @@ may be the paradoxical condition by which a certain agency---not
 linked to a fiction of the ego as master of circumstance---is derived
 from the impossibility of choice. (183)
 \end{quote}
-It is through the repetition of repudiated meanings, which necessarily
+It is through repetition that repudiated meanings, which necessarily
 draw from insulting and/or painful pasts, come to alchemize new
 significations. If a repudiated meaning, a "troubling return," is
 repeated enough times, Butler argues, the stability of the original
@@ -569,16 +543,14 @@ identity will be brought into question. The paradox is that what
 appears to be a cyclical or even robotic behavior takes on an agentic
 capacity.
 
-10
-
-Returning to Irigaray, Butler explains that Irigaray achieves a kind
-of subversion of the masculinist system of representation by "mim[ing]
-philosophy\ldots{} and, in the mime, tak[ing] on a language that
-effectively cannot belong to her" (12). Butler cites a passage where
-Irigaray "mimes" the style of Plato. By taking on Plato's language,
-Irigaray "performs a repetition and displacement of the phallic
-economy" (Butler 18). In an interesting double inhabitation, where
-Butler mimicks Irigaray mimicking Plato, Butler writes,
+Butler explains that Irigaray achieves a kind of subversion of the
+masculinist system of representation by "mim[ing] philosophy\ldots{} and,
+in the mime, tak[ing] on a language that effectively cannot belong to
+her" (12). Butler cites a passage where Irigaray "mimes" the style of
+Plato. By taking on Plato's language, Irigaray "performs a repetition
+and displacement of the phallic economy" (Butler 18). In an
+interesting double inhabitation, where Butler mimicks Irigaray
+mimicking Plato, Butler writes,
 \begin{quote}
 I will not be a poor copy in your system, but I will resemble you
 nevertheless by miming the textual passages through which you
@@ -600,43 +572,35 @@ place, not to assume it, but to show that it is \emph{occupiable}\ldots{} a kind
 of overreading which mimes and exposes the speculative excesses in
 Plato (emphasis original, 11).
 
-11
-
 This iteration between the internal and external (repudiated) feminine
 is another place where Butler's theory is often misunderstood. For
-example, one text analysis project, cited above, argues that
-"subversion" may occur through straight characters that employ
-queer-coded language. Analyzing the transcripts of a popular TV show,
-\emph{The Big Bang Theory}, the authors claim that "an undercurrent of
-emotional intimacy and dependency\ldots{} challenges the rigid boundaries
-of what is considered acceptable" (Chang et al., 10). However, the
-characters in question remain within heterosexual relationships, with
-their admittedly romantic language being relegated to punchlines. Like
-some comedies which feature crossdressing (\emph{Some Like It Hot},
-\emph{Tootsie}), which Butler describes as "drag as high het
-entertainment," this show "produce[s] and contain[s] the homosexual
-excess" in a way that ends up propping up the heterosexual regime
-(85). Rather than the excluded or repudiated queerness, it is closer
-to what Irigaray describes as a "domesticated" queerness.
+example, one text analysis project argues that "subversion" may occur
+through straight characters that employ queer-coded language.
+Analyzing the transcripts of a popular TV show, \emph{The Big Bang Theory},
+the authors claim that "an undercurrent of emotional intimacy and
+dependency\ldots{} challenges the rigid boundaries of what is considered
+acceptable" (Chang et al., 10). However, the characters in question
+remain within heterosexual relationships, with their admittedly
+romantic language being relegated to punchlines. Like some comedies
+which feature crossdressing (\emph{Some Like It Hot}, \emph{Tootsie}), which
+Butler describes as "drag as high het entertainment," this show
+"produce[s] and contain[s] the homosexual excess" in a way that ends
+up propping up the heterosexual regime (85). Rather than the excluded
+or repudiated queerness, it is closer to what Irigaray describes as a
+"domesticated" queerness.
 
-12
-
-Subversion then, works toward displacement through occupation and
+Subversion works toward displacement through occupation and
 resemblance. One way that it occurs is through iteration, as Irigaray
 does with her mimicry of Plato's style. Through the iterative process,
 one brings back again and again the repudiated meaning: through
 subservience, insubordination; and through resemblance, deception.
 
 \subsection{Iteration in python}
-\label{sec:org4760ab9}
-
-1
+\label{sec:orgb0923e4}
 
 As with gender theory, iteration is a core concept in programming.
 Iteration means repeating the same action to each bit of data in a
 collection of data.
-
-2
 
 To prepare a text for analysis, one uses iteration to process the
 text, one word at at time. Typically this involves "cleaning" textual
@@ -652,14 +616,12 @@ like plural forms (endings in "s") and tenses ('walked', 'walks' or
 'walking') are converted into a root form.} Using a loop, a program \emph{iterates} through each
 word in a text, checks whether it needs to be "cleaned," and then
 perform a set of cleaning actions.
-
 \begin{verbatim}
 clean = [] 
 for word in text:
     if word.isalpha():
         clean.append(word.lower())
 \end{verbatim}
-
 The first line of code here creates an empty placeholder, \texttt{clean},
 where words will be saved in their clean form. Then, the next line
 begins the \texttt{for loop}, which specifies a series of actions to execute
@@ -679,25 +641,18 @@ alphabetic and lowercased letters.
 
 Below is the first sentence of the novel with all words in are
 lowercase and no punctuation.
-
-
 \begin{verbatim}
 ['he', 'for', 'there', 'could', 'be', 'no' 'doubt', 'of', 'his' 'sex',
  'though', 'the' 'fashion', 'of', 'the' 'time', 'did', 'something',
  'to', 'disguise', 'it']
 \end{verbatim}
 
-
-
-3
-
 The next step in cleaning is to remove overly frequent words called
 "stop words." These words consist of prepositions, articles, pronouns,
 and auxiliary verbs---all of which are deemed to be semantically
 insubstantial relative to their frequency.
-
 \begin{verbatim}
-stop-words = ["i", "me", "my", "myself", "we", "our", "ours",
+stop_words = ["i", "me", "my", "myself", "we", "our", "ours",
               "ourselves", "you", "your", "yours", "yourself",
               "yourselves", "he", "him", "his", "himself", "she",
               "her", "hers", "herself", "it", "its", "itself", "they",
@@ -718,22 +673,18 @@ stop-words = ["i", "me", "my", "myself", "we", "our", "ours",
               "can", "will", "just", "don", "should", "now"]
 
 \end{verbatim}
-
 This step can be added as an additional filter to the above loop.
 After passing the filter that checks for alphabetic text, the loop
 will then check for stop words. If the word is \emph{not} a stop word, it
 will pass to the next line to be lowercased and added to the list
 \texttt{clean}.
-
 \begin{verbatim}
 clean = [] 
   for word in text:
       if word.isalpha():
-          if word not in stop-words:
+          if word not in stop_words:
               clean.append(word.lower())
 \end{verbatim}
-
-4
 
 The following words now remain from the first sentence of Orlando:
 
@@ -741,8 +692,6 @@ The following words now remain from the first sentence of Orlando:
 ['could', 'doubt', 'sex', 'though', 'fashion', 'time', 'something',
  'disguise']
 \end{verbatim}
-
-5
 
 The final step of cleaning is to get each word's root form, the
 "lemma," so as to avoid counting the same word as instances of
@@ -758,16 +707,14 @@ Christiane Fellbaum (1998, ed.) WordNet: An Electronic Lexical
 Database. Cambridge, MA: MIT Press.} In the python code,
 the lemmatizer function \texttt{lemmatize()} is called from the
 \texttt{WordNetLemmatizer} module.
-
 \begin{verbatim}
 clean = [] 
     for word in text:
         if word.isalpha():
-            if word not in stop-words:
+            if word not in stop_words:
                 lemma = WordNetLemmatizer.lemmatize(word)
                     clean.append(lemma.lower())
 \end{verbatim}
-
 The above code iterates through the text, passes it through filters
 for punctuation/numbers and stop words. If the word passes those
 filters, it then feeds it into the \texttt{lemmatize()} function, a kind of
@@ -775,8 +722,6 @@ dictionary that looks up the word's root form. The root is saved to
 the variable \texttt{lemma}, which is finally lowercased and appended to
 \texttt{clean}. After iterating through every word in the no-stops list, and
 lemmatizing each one by one, the text is ready for analysis.
-
-6
 
 Text analysis is, at a most basic level, about counting words. From
 counting how frequently a word appears, one can start to derive
@@ -810,8 +755,6 @@ and longer full prying old woman said stared one face bumpt
 ce melt heat pity poor old woman natural mean thawing must  
 \end{verbatim}
 
-11
-
 The task is then to count these remains to find patterns. To
 demonstrate this process, another NLTK function, called \texttt{similar()}
 displays words that are used in similar contexts of the target word.
@@ -834,14 +777,11 @@ following:
 'table', 'book', 'queen', 'king']
 \end{verbatim}
 
-12
-
 In this sense, word meaning is understood as related to word
-similarity, which is computed by counting words and their neighbors.\footnote{Importantly, the computer does not understand or impute
-\emph{meaning} to the words. Rather, it only counts each word as a string,
-that is, as a piece of data composed of alphanumeric sequences.}
-
-13
+similarity, which is computed by counting words and their neighbors.
+Importantly, the computer does not understand or impute \emph{meaning} to
+the words. Rather, it only counts each word as a string, that is, as a
+piece of data composed of alphanumeric sequences.
 
 In fact, the simple act of counting words is also how \emph{deep learning}
 methods work. Deep learning methods, like those that drive Large
@@ -946,8 +886,6 @@ Much like Ted Underwood's graph which only understands gender when it
 is placed into an oppositional relationship, gender here is the
 \emph{model} which shows the algorithm to be true.
 
-16
-
 The goal, for the following text analysis, will not be to re-draw the
 matrix. Rather, it will be, in Butler's words, "to show that it is
 occupiable" (11). In the next section, I use iteration as a
@@ -957,9 +895,7 @@ to dispel or revise the terms of the binary, but to show that these
 terms are \emph{already} inhabited by that which they seek to exclude.
 
 \subsection{Fluidity}
-\label{sec:org1e79ce6}
-1
-
+\label{sec:org8d81c6d}
 Subtitled \emph{A Biography}, the novel \emph{Orlando} takes real life as its
 source material. First, English literary history is reproduced and
 satirized, with each chapter of the novel taking a different period,
@@ -1023,8 +959,6 @@ Champ Numérique}, 3(2). DOI: \url{http://doi.org/10.16995/dscn.236}}
 In the text analysis event that follows, my personal inclination, as
 well as curiosity, will be essential to divert the expected path of
 gender's ostensible reproducibility.
-
-3
 
 I begin with two gender terms from the novel, "woman" and "man,"
 represented as vectors, or points in graphical space. I then use a
@@ -1123,15 +1057,12 @@ withholding and, eventually, yielding. Yet, despite this passivity, it
 not totally submissive: it implies a kind of power, the power of
 refusal.
 
-What else is contained by this word, delicious? I decide to run
-another similarity search with "delicious" as the target word. The top
-result (the word most related to "delicious" in the text) is
-"culpable."
-
-This term occurs in the same scene as above. Its appearance, however,
-is more conspicuous than the former: it emerges in a sentence where
-Orlando is considering her sexuality explicitly---indeed, one of the
-very few references in the novel to sexuality.
+Running another similarity search with "delicious" as the target word,
+yields the word "culpable." This term occurs in the same scene as
+above. Its appearance, however, is more conspicuous than the former:
+it emerges in a sentence where Orlando is considering her sexuality
+explicitly---indeed, one of the very few references in the novel to
+sexuality.
 \begin{quote}
 And as all Orlando’s loves had been women, now, through the \emph{culpable}
 laggardry of the human frame to adapt itself to convention, though she
@@ -1295,7 +1226,7 @@ interior experience to the extradeigetic layer of the narration, and
 signals a larger conflict with language and storytelling.
 
 \subsection{Conclusion}
-\label{sec:orga8ff4e0}
+\label{sec:orgdd2f69f}
 
 The discursivity of gender, however, has a major blindspot---the body.
 Trans Studies scholar Jay Prosser, argues that Queer Studies in
